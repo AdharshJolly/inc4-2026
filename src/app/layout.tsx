@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import Script from "next/script";
 import "./globals.css";
 import { Providers } from "@/components/common/Providers";
@@ -157,7 +158,11 @@ export default function RootLayout({
         <Providers>
           <ConditionalLayout>
             <SchemaOrg />
-            {gaId ? <Analytics /> : null}
+            {gaId ? (
+              <Suspense fallback={null}>
+                <Analytics />
+              </Suspense>
+            ) : null}
             <ContentWrapper>
               <main>{children}</main>
             </ContentWrapper>
