@@ -5,19 +5,10 @@ import Image from "next/image";
 import { Reveal } from "@/components/common/Reveal";
 import { getPhotoUrl } from "@/lib/photoMigration";
 import { isExternalUrl } from "@/lib/utils";
-import { createClient } from '@/utils/supabase/server';
-import { cookies } from 'next/headers';
+import { getSpeakers } from '@/lib/data';
 
-export const SpeakersSection = async () => {
-  const cookieStore = await cookies();
-  const supabase = createClient(cookieStore);
-  const { data: dbSpeakers } = await supabase
-    .from('speakers')
-    .select()
-    .order('order_index')
-    .limit(4);
-
-  const speakers = (dbSpeakers || []).map(s => ({
+export const SpeakersSection = () => {
+  const speakers = getSpeakers().slice(0, 4).map(s => ({
     name: s.name,
     role: s.role,
     affiliation: s.affiliation,

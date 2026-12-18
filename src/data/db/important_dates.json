@@ -1,0 +1,62 @@
+[
+  {
+    "id": "45c1d1df-2f23-47c2-a5e2-0393cd8b4230",
+    "event": "Submission Deadline",
+    "event_date": "2026-05-20",
+    "is_highlight": false,
+    "description": "Final deadline to submit full papers to InC4 2026 (online submission). Ensure formatting and anonymization are correct before uploading. Submissions close at 23:59 local time; late submissions are not accepted.",
+    "action_text": "Submit Paper",
+    "action_url": "https://ic4.co.in/important-dates",
+    "order_index": 0
+  },
+  {
+    "id": "d902f7a4-cd25-4245-b298-4ee7fee836cd",
+    "event": "Acceptance Notification",
+    "event_date": "2026-07-01",
+    "is_highlight": false,
+    "description": "Acceptance decisions and reviewer feedback for InC4 2026 will be available today (online notification). Check your email and submission portal for your decision and next steps.",
+    "action_text": null,
+    "action_url": null,
+    "order_index": 1
+  },
+  {
+    "id": "093d1516-601b-4ddf-bb05-b4abfb3621d5",
+    "event": "Early Bird Registration Deadline",
+    "event_date": "2026-07-06",
+    "is_highlight": false,
+    "description": "Final day to register at early-bird rates for InC4 2026 (online registration). Prices increase after today—secure your ticket now.",
+    "action_text": "Register Now",
+    "action_url": "https://ic4.co.in/registration",
+    "order_index": 2
+  },
+  {
+    "id": "58555b89-593b-49e3-b0a3-ac8d384e6438",
+    "event": "Registration Hard Deadline",
+    "event_date": "2026-07-15",
+    "is_highlight": false,
+    "description": "Registration closes today for InC4 2026 (online registration). Complete your registration to secure access to sessions and conference materials.",
+    "action_text": "Register Now",
+    "action_url": "https://ic4.co.in/registration",
+    "order_index": 3
+  },
+  {
+    "id": "2ecf2b80-fc30-4089-938b-73aa541fa3e2",
+    "event": "Camera Ready Submission",
+    "event_date": "2026-07-30",
+    "is_highlight": false,
+    "description": "Submit final camera-ready papers with all reviewer fixes applied (online submission). Verify formatting, author list, and metadata. Missing this deadline may affect inclusion in proceedings.",
+    "action_text": "Submit Final",
+    "action_url": "https://ic4.co.in/crc-submissions",
+    "order_index": 4
+  },
+  {
+    "id": "4598fa82-d15e-4a25-b89e-408be9854542",
+    "event": "Conference Date",
+    "event_date": "2026-08-07",
+    "is_highlight": true,
+    "description": "InC4 2026 runs across two days with keynotes, technical sessions, and networking opportunities at CHRIST University, Kengeri Campus, Bangalore.",
+    "action_text": "View Schedule",
+    "action_url": "https://ic4.co.in/schedule",
+    "order_index": 5
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "37defb7d-713d-44d7-9495-31b35e730bfe",
+    "name": "Western Michigan University",
+    "country": "USA",
+    "link": "https://wmich.edu/",
+    "image_url": "/images/partners/western-michigan-university.png",
+    "white_logo": false,
+    "order_index": 0
+  },
+  {
+    "id": "5267cd14-cc3c-464f-911d-d273883ce2c3",
+    "name": "De La Salle University Manila",
+    "country": "Philippines",
+    "link": "https://www.dlsu.edu.ph/",
+    "image_url": "/images/partners/dlsu.png",
+    "white_logo": false,
+    "order_index": 1
+  },
+  {
+    "id": "e58b8790-25a6-440a-ac39-70c60cb1fd46",
+    "name": "Binghamton University",
+    "country": "USA",
+    "link": "https://www.binghamton.edu/",
+    "image_url": "/images/partners/Binghamton University.png",
+    "white_logo": false,
+    "order_index": 2
+  },
+  {
+    "id": "3c84404b-3038-4cae-b20e-914421eaf8b0",
+    "name": "James Cook University",
+    "country": "Australia",
+    "link": "https://www.jcu.edu.au/cadsi",
+    "image_url": "/images/partners/cadsi.png",
+    "white_logo": true,
+    "order_index": 3
+  },
+  {
+    "id": "cc26d8b9-a92d-433b-acdd-eaa56e3cc6d8",
+    "name": "Universidade Federal de Santa Catarina",
+    "country": "Brazil",
+    "link": "https://labsec.ufsc.br/",
+    "image_url": "/images/partners/labsec.png",
+    "white_logo": false,
+    "order_index": 4
+  },
+  {
+    "id": "d7bc688c-b104-4e38-baca-c27c3c606bc9",
+    "name": "University of Applied Sciences Würzburg-Schweinfurt",
+    "country": "Germany",
+    "link": "https://www.thws.de/en/",
+    "image_url": "/images/partners/thws.png",
+    "white_logo": true,
+    "order_index": 5
+  },
+  {
+    "id": "41ac04d5-df0f-43d9-ac16-d216c2e4e699",
+    "name": "Synabl Technologies Pvt Ltd",
+    "country": "Bangalore, India",
+    "link": "https://synabl.ai/",
+    "image_url": "/images/partners/synabl.png",
+    "white_logo": false,
+    "order_index": 6
+  },
+  {
+    "id": "f9ac7a98-831b-45c8-a7eb-1e644df277c4",
+    "name": "ISEP",
+    "country": "France",
+    "link": "https://www.isep.fr/",
+    "image_url": "/images/partners/isep.png",
+    "white_logo": false,
+    "order_index": 7
+  },
+  {
+    "id": "7f0ff01a-6127-49c5-81e6-1b9b18f5b5c2",
+    "name": "Google",
+    "country": "India",
+    "link": "https://google.com",
+    "image_url": "/images/partners/google.png",
+    "white_logo": false,
+    "order_index": 8
+  },
+  {
+    "id": "cedd1a66-2a14-4944-a958-df97b8650dd8",
+    "name": "IBM",
+    "country": "Global",
+    "link": "https://www.ibm.com/in-en",
+    "image_url": "/images/partners/ibm.png",
+    "white_logo": false,
+    "order_index": 9
+  },
+  {
+    "id": "20c93817-1199-4c97-a63c-e8993dfe88c2",
+    "name": "Junia",
+    "country": "France",
+    "link": "https://www.junia.com/en/",
+    "image_url": "/images/partners/junia.png",
+    "white_logo": true,
+    "order_index": 10
+  },
+  {
+    "id": "dff8ac3b-816d-419b-8e69-bed66b2d5832",
+    "name": "University of St. Thomas",
+    "country": "USA",
+    "link": "https://www.stthomas.edu/",
+    "image_url": "/images/partners/uni_st_thomas.png",
+    "white_logo": true,
+    "order_index": 11
+  },
+  {
+    "id": "e94f9465-0da3-45b8-9455-be34ddccb322",
+    "name": "NJIT Ying Wu College of Computing",
+    "country": "USA",
+    "link": "https://computing.njit.edu/",
+    "image_url": "/images/partners/njit.png",
+    "white_logo": false,
+    "order_index": 12
+  },
+  {
+    "id": "b223f193-71dd-4e45-b1a0-9b5060f6cc3b",
+    "name": "Ball State University",
+    "country": "U.S.A",
+    "link": "https://www.bsu.edu/",
+    "image_url": "/images/partners/1782383131735-hqc38n.png",
+    "white_logo": false,
+    "order_index": 13
+  },
+  {
+    "id": "3747b3f5-7bd8-4fa6-be9d-0367edf1d6cc",
+    "name": "UST Digital Transformation Solutions Company",
+    "country": "USA",
+    "link": "https://www.ust.com/",
+    "image_url": "/images/partners/1782383224460-jd5bng.png",
+    "white_logo": true,
+    "order_index": 14
+  },
+  {
+    "id": "cf37fcae-59c9-42fc-b710-f52b0d7926d2",
+    "name": "The Catholic University of America",
+    "country": "USA",
+    "link": "https://www.catholic.edu/",
+    "image_url": "/images/partners/Catholic_univ_america_full_logo.png",
+    "white_logo": false,
+    "order_index": 15
+  },
+  {
+    "id": "b63e862b-afb9-499c-a7e1-6d96d59e53e7",
+    "name": "University of Arizona",
+    "country": "USA",
+    "link": "https://www.arizona.edu/",
+    "image_url": "/images/partners/UAG-arizona univeristy.png",
+    "white_logo": false,
+    "order_index": 16
+  },
+  {
+    "id": "01100fdc-7da6-47ae-93be-a3427f09f6f1",
+    "name": "Intel Unnati",
+    "country": "India",
+    "link": "https://www.intel.in/content/www/in/en/corporate-responsibility/unnati.html",
+    "image_url": "/images/partners/intel-unnati.png",
+    "white_logo": false,
+    "order_index": 17
+  },
+  {
+    "id": "1ff5ebc4-191e-4f88-9410-d5bca3520be7",
+    "name": "FH Münster",
+    "country": "Germany",
+    "link": "https://www.fh-muenster.de/en/",
+    "image_url": "/images/partners/fh-munster.png",
+    "white_logo": true,
+    "order_index": 18
+  },
+  {
+    "id": "fba48605-ff64-414a-9549-742cfcc301e0",
+    "name": "Salesforce",
+    "country": "India",
+    "link": "https://www.salesforce.com/in/",
+    "image_url": "/images/partners/salesforce.png",
+    "white_logo": false,
+    "order_index": 19
+  }
+]

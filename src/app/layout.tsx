@@ -3,7 +3,6 @@ import Script from "next/script";
 import "./globals.css";
 import { Providers } from "@/components/common/Providers";
 import { SchemaOrg } from "@/components/common/SchemaOrg";
-import { PreviewModeBanner } from "@/components/common/PreviewModeBanner";
 import { ContentWrapper } from "@/components/layout/ContentWrapper";
 import { Analytics } from "@/components/common/Analytics";
 import { ConditionalLayout } from "@/components/layout/ConditionalLayout";
@@ -159,7 +158,6 @@ export default function RootLayout({
           <ConditionalLayout>
             <SchemaOrg />
             {gaId ? <Analytics /> : null}
-            <PreviewModeBanner />
             <ContentWrapper>
               <main>{children}</main>
             </ContentWrapper>

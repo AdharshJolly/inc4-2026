@@ -1,33 +1,10 @@
 import { Metadata } from "next";
-import { createClient } from "@supabase/supabase-js";
+import { getCommitteeCategoryIds } from "@/lib/data";
 
-export const revalidate = 60;
+export const dynamicParams = false;
 
-export async function generateStaticParams() {
-  try {
-    const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
-    const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
-
-    if (!supabaseUrl || !supabaseKey) {
-      return [];
-    }
-
-    const supabase = createClient(supabaseUrl, supabaseKey);
-    const { data, error } = await supabase
-      .from("committee_members")
-      .select("category_id");
-
-    if (error || !data) {
-      return [];
-    }
-
-    const uniqueCategories = Array.from(
-      new Set(data.map((m: any) => m.category_id))
-    );
-    return uniqueCategories.map((category) => ({ category }));
-  } catch {
-    return [];
-  }
+export function generateStaticParams() {
+  return getCommitteeCategoryIds().map((category) => ({ category }));
 }
 
 export const metadata: Metadata = {

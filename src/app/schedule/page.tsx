@@ -1,12 +1,10 @@
 import { Metadata } from "next";
-import { cookies } from "next/headers";
-import { createClient } from "@/utils/supabase/server";
+import { getSchedule } from "@/lib/data";
 
 import ScheduleClient from "./ScheduleClient";
 import { PageTitle } from "@/components/common/PageTitle";
 import { Reveal } from "@/components/common/Reveal";
 import { Calendar, MapPin, Clock } from "lucide-react";
-import type { ScheduleDay, ScheduleEvent, SchedulePaper } from "@/types/data";
 
 export const metadata: Metadata = {
   title: "Conference Schedule | InC4 2026",
@@ -25,21 +23,8 @@ export const metadata: Metadata = {
   },
 };
 
-export const dynamic = 'force-dynamic';
-
-export default async function SchedulePage() {
-  const cookieStore = cookies();
-  const supabase = createClient(cookieStore);
-
-  const [daysRes, eventsRes, papersRes] = await Promise.all([
-    supabase.from("schedule_days").select("*").order("sort_order"),
-    supabase.from("schedule_events").select("*").order("sort_order"),
-    supabase.from("schedule_papers").select("*").order("sort_order"),
-  ]);
-
-  const days = (daysRes.data as ScheduleDay[]) || [];
-  const events = (eventsRes.data as ScheduleEvent[]) || [];
-  const papers = (papersRes.data as SchedulePaper[]) || [];
+export default function SchedulePage() {
+  const { days, events, papers } = getSchedule();
 
   return (
     <ScheduleClient

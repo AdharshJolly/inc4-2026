@@ -1,0 +1,4502 @@
+[
+  {
+    "id": "3218161b-827c-437e-911b-f1cf12b20219",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr Manjeet",
+    "role": "",
+    "affiliation": "University of St. Thomas USA",
+    "photo_url": "",
+    "order_index": 0
+  },
+  {
+    "id": "e7a20b3e-3706-43ea-8c2a-7af4eab9357c",
+    "category_id": "chief-patron",
+    "name": "Dr Fr Joseph C C",
+    "role": "Vice Chancellor",
+    "affiliation": "CHRIST (Deemed to be University), Bangalore, India",
+    "photo_url": "/images/committee/dr_fr_joseph_c_c.jpg",
+    "order_index": 0
+  },
+  {
+    "id": "6d718d3d-7c61-4337-a895-6a93d0773039",
+    "category_id": "patrons",
+    "name": "Dr Fr Viju P D CMI",
+    "role": "Pro-Vice Chancellor",
+    "affiliation": "CHRIST (Deemed to be University), Bangalore, India",
+    "photo_url": "/images/committee/dr_fr_viju_p_d_cmi.jpg",
+    "order_index": 1
+  },
+  {
+    "id": "e7b94ba6-407b-44f5-8869-83401bb2fa05",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sandeep Kumar",
+    "role": "",
+    "affiliation": "CHRIST (Deemed to be University), Bangalore",
+    "photo_url": "",
+    "order_index": 1
+  },
+  {
+    "id": "bd8b6d18-1fdd-413c-aa06-6154957ce192",
+    "category_id": "patrons",
+    "name": "Dr Fr Jiby Jose E",
+    "role": "Director, School of Engineering and Technology",
+    "affiliation": "CHRIST (Deemed to be University), Bangalore, India",
+    "photo_url": "/images/committee/dr_fr_jiby_jose_e.jpg",
+    "order_index": 2
+  },
+  {
+    "id": "e1296956-d02d-48de-b078-31e29fd26786",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sujatha A Kokatnoor",
+    "role": "",
+    "affiliation": "CHRIST (Deemed to be University)",
+    "photo_url": "",
+    "order_index": 2
+  },
+  {
+    "id": "0018ce0e-56ff-474f-972e-e31ac3236f9a",
+    "category_id": "honorary-chairs",
+    "name": "Dr Raghunandan Kumar",
+    "role": "Dean, School of Engineering and Technology",
+    "affiliation": "CHRIST (Deemed to be University), Bangalore, India",
+    "photo_url": "/images/committee/dr_raghunandan_kumar.jpg",
+    "order_index": 3
+  },
+  {
+    "id": "055d1e96-9d03-44cc-bb6d-77ccec2c071a",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Jayapandian N",
+    "role": "",
+    "affiliation": "Christ University",
+    "photo_url": "",
+    "order_index": 3
+  },
+  {
+    "id": "66521875-b02b-452d-84a5-b5536afc565f",
+    "category_id": "honorary-chairs",
+    "name": "Dr Abhishek Mahesh Appaji",
+    "role": "Chair, 2026",
+    "affiliation": "IEEE Computer Society Bangalore Chapter",
+    "photo_url": "/images/committee/dr_abhishek_mahesh_appaji.jpg",
+    "order_index": 4
+  },
+  {
+    "id": "c9e96ef8-bc9a-4bb1-bc2e-ec7393f8d39b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr Jyothi Mandala",
+    "role": "",
+    "affiliation": "Christ University",
+    "photo_url": "",
+    "order_index": 4
+  },
+  {
+    "id": "202171ee-cfc1-40c8-801f-057cc7dbc1a3",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Rathi Devi T",
+    "role": "",
+    "affiliation": "Jadhavpur University, Christ University",
+    "photo_url": "",
+    "order_index": 5
+  },
+  {
+    "id": "995449b7-6158-46b3-b479-313270c4c0d6",
+    "category_id": "honorary-chairs",
+    "name": "Dr Sunil Kumar Vuppala",
+    "role": "Immediate Past Chair, 2025",
+    "affiliation": "IEEE Computer Society Bangalore Chapter",
+    "photo_url": "/images/committee/dr_sunil_kumar_vuppala.jpg",
+    "order_index": 5
+  },
+  {
+    "id": "3bf6da15-faa2-4c7e-a0d8-1d7724e70e65",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. Manjunatha Swamy C",
+    "role": "",
+    "affiliation": "Dept. of AIMLDS, Christ Deemed To Be University.",
+    "photo_url": "",
+    "order_index": 6
+  },
+  {
+    "id": "fe94dfab-723a-44a5-ba94-c3efbad24e4b",
+    "category_id": "general-chairs",
+    "name": "Dr Mary Anita EA",
+    "role": null,
+    "affiliation": "CHRIST (Deemed to be University), Bangalore, India",
+    "photo_url": "/images/committee/dr_mary_anita_ea.jpg",
+    "order_index": 6
+  },
+  {
+    "id": "321caa12-9ceb-4d85-a8dd-4831006c1077",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Shamanth N",
+    "role": "",
+    "affiliation": "Christ (Deemed to be University)",
+    "photo_url": "",
+    "order_index": 7
+  },
+  {
+    "id": "989dca78-e9ea-46d2-a557-e6d8e79c3e9a",
+    "category_id": "general-chairs",
+    "name": "Dr Sourav Kanti Addya",
+    "role": null,
+    "affiliation": "NITK, Surathkal",
+    "photo_url": "/images/committee/dr_sourav_kanti_addya.jpg",
+    "order_index": 7
+  },
+  {
+    "id": "4b602539-6db1-4148-a8bd-ca2794588455",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Mausumi Goswami",
+    "role": "",
+    "affiliation": "CHRIST (Deemed to be University), Bangalore 560074, India",
+    "photo_url": "",
+    "order_index": 8
+  },
+  {
+    "id": "61fce4f1-5fd0-49dc-9406-06a69c57784b",
+    "category_id": "general-chairs",
+    "name": "Dr Sandeep Kumar",
+    "role": null,
+    "affiliation": "IEEE Computer Society Bangalore Chapter",
+    "photo_url": "/images/committee/dr_sandeep_kumar.jpg",
+    "order_index": 8
+  },
+  {
+    "id": "750b764e-ff45-4477-8fe0-5f38a4d480d6",
+    "category_id": "general-co-chairs",
+    "name": "Dr Balamurugan M",
+    "role": "HoD, Department of Computer Science and Engineering",
+    "affiliation": "CHRIST (Deemed to be University), Bangalore, India",
+    "photo_url": "/images/committee/dr_balamurugan_m.jpg",
+    "order_index": 9
+  },
+  {
+    "id": "f9e6d03a-7b65-4080-a806-1cc77f4e6397",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Aditya Rautaray",
+    "role": "",
+    "affiliation": "CVS Healthcare",
+    "photo_url": "",
+    "order_index": 9
+  },
+  {
+    "id": "2f50ea6d-4018-4c26-9057-d90d5369b3a7",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Alpha Vijayan",
+    "role": "",
+    "affiliation": "Christ University",
+    "photo_url": "",
+    "order_index": 10
+  },
+  {
+    "id": "3f0f062c-7e82-4312-a1b9-a2c835b2bc9f",
+    "category_id": "general-co-chairs",
+    "name": "Dr Michael Moses T",
+    "role": "HoD, Department of Artificial Intelligence and Data Science Engineering",
+    "affiliation": "CHRIST (Deemed to be University), Bangalore, India",
+    "photo_url": "/images/committee/dr_michael_moses_t.jpg",
+    "order_index": 10
+  },
+  {
+    "id": "a5bb8a58-193e-4209-9210-0a717b7c47c4",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ambily Balaram",
+    "role": "",
+    "affiliation": "Christ University, Kengeri Campus",
+    "photo_url": "",
+    "order_index": 11
+  },
+  {
+    "id": "bb0ddb8e-5cc7-4938-acd3-b91529cf6763",
+    "category_id": "steering",
+    "name": "Abhishek Mahesh Appaji",
+    "role": "Chair",
+    "affiliation": "IEEE Computer Society Bangalore Chapter",
+    "photo_url": "/images/committee/abhishek_mahesh_appaji.jpg",
+    "order_index": 11
+  },
+  {
+    "id": "b705d230-00ac-4d78-a9f5-80bcdd06540f",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Abhishek Vangipuram",
+    "role": "",
+    "affiliation": "McKenna Consulting LLC",
+    "photo_url": "",
+    "order_index": 12
+  },
+  {
+    "id": "f941b53f-d7fa-4717-a2bd-41baa77754d5",
+    "category_id": "steering",
+    "name": "Alok Ranjan",
+    "role": "Chair-Elect",
+    "affiliation": "IEEE Computer Society Bangalore Chapter",
+    "photo_url": "/images/committee/alok_ranjan.jpg",
+    "order_index": 12
+  },
+  {
+    "id": "07ed4879-cb24-4471-9d42-6c8eedcef8f7",
+    "category_id": "steering",
+    "name": "Dilip Kumar Dalei",
+    "role": "Vice Chair",
+    "affiliation": "IEEE Computer Society Bangalore Chapter",
+    "photo_url": "/images/committee/dilip_kumar_dalei.jpg",
+    "order_index": 13
+  },
+  {
+    "id": "0d4ad1c5-1de0-4358-8e10-0774c8456c97",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ajay K Punia",
+    "role": "",
+    "affiliation": "Citizens Bank",
+    "photo_url": "",
+    "order_index": 13
+  },
+  {
+    "id": "250142d7-12b1-479d-80e8-68d9cfac98e5",
+    "category_id": "steering",
+    "name": "Rohit Verma",
+    "role": "Secretary",
+    "affiliation": "IEEE Computer Society Bangalore Chapter",
+    "photo_url": "/images/committee/rohit_verma.jpg",
+    "order_index": 14
+  },
+  {
+    "id": "8d7087e3-ff36-4472-8423-f43cda8dea7d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Bhanu Singh",
+    "role": "",
+    "affiliation": "ameren services company",
+    "photo_url": "",
+    "order_index": 14
+  },
+  {
+    "id": "ab8f22c5-8f31-439c-a501-7490b5a43879",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Bhaskar Chaganti",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 15
+  },
+  {
+    "id": "d7a192bc-59a6-4da6-923b-c7faa41d241d",
+    "category_id": "steering",
+    "name": "Sandeep Kumar",
+    "role": "Treasurer",
+    "affiliation": "IEEE Computer Society Bangalore Chapter",
+    "photo_url": "/images/committee/sandeep_kumar.jpg",
+    "order_index": 15
+  },
+  {
+    "id": "3bbf0f6b-b4d9-4ec2-8362-b5e2c2113eb4",
+    "category_id": "volunteers",
+    "name": "Piyush Kumar",
+    "role": "Student Chair",
+    "affiliation": "IEEE Computer Society - Christ University Student Branch Chapter",
+    "photo_url": "/images/committee/piyush_kumar.jpg",
+    "order_index": 16
+  },
+  {
+    "id": "480f7bf6-b192-4b11-9478-bfc43572761d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Janvi Vijaykumar Saddi",
+    "role": "",
+    "affiliation": "Astreya Partners LLC",
+    "photo_url": "",
+    "order_index": 16
+  },
+  {
+    "id": "5397e015-7d98-4afa-9ed5-d21327b75452",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Kuljeet Kaur",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 17
+  },
+  {
+    "id": "70997c72-7e3b-45c6-a503-57d86022e21f",
+    "category_id": "volunteers",
+    "name": "Canice Robert Norenj",
+    "role": "Student Vice Chair",
+    "affiliation": "IEEE Computer Society - Christ University Student Branch Chapter",
+    "photo_url": "/images/committee/canice_robert_norenj.jpg",
+    "order_index": 17
+  },
+  {
+    "id": "4d4e3b6e-0927-4733-ab2f-01372f8c880f",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Kunal Arya",
+    "role": "",
+    "affiliation": "Progressive Leasing",
+    "photo_url": "",
+    "order_index": 18
+  },
+  {
+    "id": "7751432f-34b0-4bef-b2dc-177f94048e5d",
+    "category_id": "volunteers",
+    "name": "Priyanshu Bisht",
+    "role": "Secretary",
+    "affiliation": "IEEE Computer Society - Christ University Student Branch Chapter",
+    "photo_url": "/images/committee/priyanshu_bisht.jpg",
+    "order_index": 18
+  },
+  {
+    "id": "3438e695-5cfd-4986-9984-57d3feb2b6c8",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Mayank Sethi",
+    "role": "",
+    "affiliation": "Group1001",
+    "photo_url": "",
+    "order_index": 19
+  },
+  {
+    "id": "f39a650a-fe4c-429d-82d2-f1c6da6e0ac3",
+    "category_id": "volunteers",
+    "name": "Kshitiz Kumar",
+    "role": "Treasurer",
+    "affiliation": "IEEE Computer Society - Christ University Student Branch Chapter",
+    "photo_url": "/images/committee/kshitiz_kumar.jpg",
+    "order_index": 19
+  },
+  {
+    "id": "53b8b896-ce62-4011-840e-5dc2ebd024b5",
+    "category_id": "volunteers",
+    "name": "Adharsh Jolly",
+    "role": "Webmaster",
+    "affiliation": "IEEE Computer Society - Christ University Student Branch Chapter",
+    "photo_url": "/images/committee/adharsh_jolly.jpg",
+    "order_index": 20
+  },
+  {
+    "id": "5a0c48cd-6a19-48ea-aea7-81258e97392b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Mrugesh D Kharwar",
+    "role": "",
+    "affiliation": "Jala Bapa Hospitality LLC",
+    "photo_url": "",
+    "order_index": 20
+  },
+  {
+    "id": "8d43cc4f-a718-426f-9a2a-bf426674ac72",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Padmanabham Venkiteela",
+    "role": "",
+    "affiliation": "Trellix",
+    "photo_url": "",
+    "order_index": 21
+  },
+  {
+    "id": "538db2d3-9d94-4bcd-8e60-176efcb9f1cb",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Paras Patel",
+    "role": "",
+    "affiliation": "Rakuten",
+    "photo_url": "",
+    "order_index": 22
+  },
+  {
+    "id": "87871904-9ef4-4af8-ac2a-d0c915b3a22c",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Pranay Kammari",
+    "role": "",
+    "affiliation": "Independent researcher",
+    "photo_url": "",
+    "order_index": 23
+  },
+  {
+    "id": "94041fa4-b0b9-4e4f-949d-c4170870e30d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Pratik Khedekar",
+    "role": "",
+    "affiliation": "Coca Cola Southwest Beverages",
+    "photo_url": "",
+    "order_index": 24
+  },
+  {
+    "id": "993d2b26-c218-4d9a-987f-70f1edc1bfbc",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Rahul Chawla",
+    "role": "",
+    "affiliation": "Google",
+    "photo_url": "",
+    "order_index": 25
+  },
+  {
+    "id": "bcb662ff-3599-47da-9ea3-87c69c88a010",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Rakesh K Mali",
+    "role": "",
+    "affiliation": "Mphasis Corp USA, Independent Researcher",
+    "photo_url": "",
+    "order_index": 26
+  },
+  {
+    "id": "68ff80b7-93a6-439b-b38d-718f068d842f",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ranjith Singhu Ganapathy",
+    "role": "",
+    "affiliation": "Arch Insurance",
+    "photo_url": "",
+    "order_index": 27
+  },
+  {
+    "id": "a2ed9d7d-20f6-4b2d-a40d-782c1cad6434",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Rohit Kumar Shaw",
+    "role": "",
+    "affiliation": "Infrastructure Engineer",
+    "photo_url": "",
+    "order_index": 28
+  },
+  {
+    "id": "7af4ced8-5b1a-4ced-918c-498947356548",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sandipkumar Patel",
+    "role": "",
+    "affiliation": "United Techno Solutions",
+    "photo_url": "",
+    "order_index": 29
+  },
+  {
+    "id": "a927ccb4-167b-4dd5-97a8-2d5504c5c99f",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Saurav Kant Kumar",
+    "role": "",
+    "affiliation": "University of the Cumberlands",
+    "photo_url": "",
+    "order_index": 30
+  },
+  {
+    "id": "4cb06e03-edde-4769-92d8-299fdcb0180c",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sidharth Choudhary",
+    "role": "",
+    "affiliation": "PJ National LLC",
+    "photo_url": "",
+    "order_index": 31
+  },
+  {
+    "id": "27eeeaef-52e7-48a5-9d36-cc3a41b2994b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Suresh Kumar Ganapathy",
+    "role": "",
+    "affiliation": "Truist Financial Corporation",
+    "photo_url": "",
+    "order_index": 32
+  },
+  {
+    "id": "1b6d63fb-2865-46f6-a73e-7829db6010a8",
+    "category_id": "technical-and-advisory-committee",
+    "name": "TARUN VALLABHANENI",
+    "role": "",
+    "affiliation": "Self",
+    "photo_url": "",
+    "order_index": 33
+  },
+  {
+    "id": "b1e4ad08-b697-4ac7-8971-64174c7bc5de",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Utpal Das",
+    "role": "",
+    "affiliation": "Knitwell Group",
+    "photo_url": "",
+    "order_index": 34
+  },
+  {
+    "id": "b4ec965d-1144-44ff-86fa-73bae01cb410",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Vamshi Krishna Jakkula",
+    "role": "",
+    "affiliation": "Code Ace Solutions Inc",
+    "photo_url": "",
+    "order_index": 35
+  },
+  {
+    "id": "aca9c784-456c-4dfe-b67a-f096b0444299",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ajay Pandey",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 36
+  },
+  {
+    "id": "b1637039-4c05-494e-91da-8b33b66745bd",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Anjani Haritha Sannidhanam",
+    "role": "",
+    "affiliation": "IEEE",
+    "photo_url": "",
+    "order_index": 37
+  },
+  {
+    "id": "422d21db-2b4f-4509-965f-6a3ee6f8f91c",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ashish Garg",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 38
+  },
+  {
+    "id": "dea078de-e1da-48c3-b38c-becbb235e13b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr Sengole Merlin Vijay Antony",
+    "role": "",
+    "affiliation": "Strategic Education Inc",
+    "photo_url": "",
+    "order_index": 39
+  },
+  {
+    "id": "8ea913d5-57a4-4017-9d2b-8a683f4f9a0a",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Kartik Subramaniam",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 40
+  },
+  {
+    "id": "f2928c6f-5eef-48d6-abf2-80e41370fb03",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Naveen Vaduguru",
+    "role": "",
+    "affiliation": "Self",
+    "photo_url": "",
+    "order_index": 41
+  },
+  {
+    "id": "52e314b5-6cc8-46b1-9cb8-780cf1fc5149",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Niraj J Shrikhande",
+    "role": "",
+    "affiliation": "Salesforce",
+    "photo_url": "",
+    "order_index": 42
+  },
+  {
+    "id": "45e19dd8-a52b-4cc6-822f-b1ee7bf9e720",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Puneet Thakkar",
+    "role": "",
+    "affiliation": "Google",
+    "photo_url": "",
+    "order_index": 43
+  },
+  {
+    "id": "20ef5ab4-a4d7-4ff4-a17d-68863a1c8b86",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Shyalendar Reddy Allala",
+    "role": "",
+    "affiliation": "Global Atlantic Financial Group",
+    "photo_url": "",
+    "order_index": 44
+  },
+  {
+    "id": "e3cfe0e2-dd78-4cfa-afc5-a3eba33286d9",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sravan Reddy Kathi",
+    "role": "",
+    "affiliation": "SAP",
+    "photo_url": "",
+    "order_index": 45
+  },
+  {
+    "id": "6c5bd74d-5425-4d6e-b557-af43cc1eda90",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Yogesh Sabnis",
+    "role": "",
+    "affiliation": "University Of the Cumberlands",
+    "photo_url": "",
+    "order_index": 46
+  },
+  {
+    "id": "926719e2-d096-45ef-a029-8b9bcde5cbe1",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Mohammed Mujahid",
+    "role": "",
+    "affiliation": "Walmart Inc",
+    "photo_url": "",
+    "order_index": 47
+  },
+  {
+    "id": "d520dec6-2536-4133-bc97-e579140044f6",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Harish kumar Krishnamurthy Sukumar",
+    "role": "",
+    "affiliation": "ltimindtree",
+    "photo_url": "",
+    "order_index": 48
+  },
+  {
+    "id": "40efc4da-4562-472d-bcf0-5c8ea9fb6323",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Pareshkumar Gandhi",
+    "role": "",
+    "affiliation": "Amazon",
+    "photo_url": "",
+    "order_index": 49
+  },
+  {
+    "id": "be7ed74c-0d55-4ec9-a37c-28993848f9c3",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Rajesh Balaji",
+    "role": "",
+    "affiliation": "Costco Wholesale Corporation",
+    "photo_url": "",
+    "order_index": 50
+  },
+  {
+    "id": "d5ce8cd2-84db-4125-a2f6-12a421d71541",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Amirtharaj Sathees Chandran",
+    "role": "",
+    "affiliation": "IQVIA INC",
+    "photo_url": "",
+    "order_index": 51
+  },
+  {
+    "id": "325fab3c-7892-4b6c-8168-d0463637f8ab",
+    "category_id": "technical-and-advisory-committee",
+    "name": "ARUNA S K",
+    "role": "",
+    "affiliation": "CHRIST(Deemed to be University)",
+    "photo_url": "",
+    "order_index": 52
+  },
+  {
+    "id": "afda92b6-d6ba-497b-a04b-31ab5671e272",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Aneri Shah",
+    "role": "",
+    "affiliation": "Amazon",
+    "photo_url": "",
+    "order_index": 53
+  },
+  {
+    "id": "fd14f58e-c834-4a13-bc38-a2f3a471e370",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Raji R Abbadi",
+    "role": "",
+    "affiliation": "GE Aerospace",
+    "photo_url": "",
+    "order_index": 54
+  },
+  {
+    "id": "53519bcf-e019-4510-ba18-57863f1d27b6",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Prashant Singh Rana",
+    "role": "",
+    "affiliation": "THAPAR University",
+    "photo_url": "",
+    "order_index": 55
+  },
+  {
+    "id": "1db6a23a-11ec-4015-94a6-aac087cfa599",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Deven Chawla",
+    "role": "",
+    "affiliation": "Oracle",
+    "photo_url": "",
+    "order_index": 56
+  },
+  {
+    "id": "869f84f6-bfc8-4e99-b8d4-2493adb96757",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Abdellatif Semmouri",
+    "role": "",
+    "affiliation": "Faculty of Sciences and Techniques, Sultan Moulay Slimane University, Mghilla Campus, Beni Mellal.",
+    "photo_url": "",
+    "order_index": 57
+  },
+  {
+    "id": "629f13f5-233f-497d-83c3-a217ca2264b0",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Abhi Desai",
+    "role": "",
+    "affiliation": "Independent Researcher, Applied AI & Decision Intelligence",
+    "photo_url": "",
+    "order_index": 58
+  },
+  {
+    "id": "3d87c700-cc08-4353-a2c6-e644eadf6591",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Abhirup Mazumder",
+    "role": "",
+    "affiliation": "Amazon",
+    "photo_url": "",
+    "order_index": 59
+  },
+  {
+    "id": "6328f9f1-f7a4-4824-817d-06c0ecf70103",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Abhishek Agwekar",
+    "role": "",
+    "affiliation": "Bansal Group of Institutes Bhopal",
+    "photo_url": "",
+    "order_index": 60
+  },
+  {
+    "id": "a81c31ea-87d0-4d8f-86e3-111a31352101",
+    "category_id": "technical-and-advisory-committee",
+    "name": "ABHISHEK KUMAR SHUKLA",
+    "role": "",
+    "affiliation": "Gudsky Research Foundation",
+    "photo_url": "",
+    "order_index": 61
+  },
+  {
+    "id": "b1dff21a-a2a5-4861-9be6-f4c4dc3edeb4",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Abhishek Vyas",
+    "role": "",
+    "affiliation": "IEEE",
+    "photo_url": "",
+    "order_index": 62
+  },
+  {
+    "id": "b47d76b7-e10a-4787-947e-bfa2f73a1a86",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Addagatla Prashanth",
+    "role": "",
+    "affiliation": "Marri Laxman Reddy Institute of Technology and Management Dundigal,Hyderabad.",
+    "photo_url": "",
+    "order_index": 63
+  },
+  {
+    "id": "0dfb4cc1-07a7-4fec-af81-8798d46f84fd",
+    "category_id": "technical-and-advisory-committee",
+    "name": "ADIL HUSAIN RATHER",
+    "role": "",
+    "affiliation": "CGC University Mohali",
+    "photo_url": "",
+    "order_index": 64
+  },
+  {
+    "id": "cbb7f58b-4539-4029-af0b-557530996739",
+    "category_id": "technical-and-advisory-committee",
+    "name": "ADITYA DUBEY",
+    "role": "",
+    "affiliation": "National Forensic Sciences University, Jaipur",
+    "photo_url": "",
+    "order_index": 65
+  },
+  {
+    "id": "5e849d72-4b18-48d1-b74c-4af1e2b4de02",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Aditya Gudimella",
+    "role": "",
+    "affiliation": "Microsoft",
+    "photo_url": "",
+    "order_index": 66
+  },
+  {
+    "id": "4ef090d5-3ddd-4b40-a366-a77fdea76da6",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ahongsangbam Dorendro",
+    "role": "",
+    "affiliation": "Manipur University",
+    "photo_url": "",
+    "order_index": 67
+  },
+  {
+    "id": "b29b34d8-55e1-4828-88d1-5a9d20bb8002",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ajay Guyyala",
+    "role": "",
+    "affiliation": "Meta",
+    "photo_url": "",
+    "order_index": 68
+  },
+  {
+    "id": "6eac2260-b10b-4704-90e9-4a1b55de8834",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ajay Nellipudi",
+    "role": "",
+    "affiliation": "Esri",
+    "photo_url": "",
+    "order_index": 69
+  },
+  {
+    "id": "c9bb8760-0999-4aad-b4c0-d3d805063956",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Akash K Agarwal",
+    "role": "",
+    "affiliation": "Albertsons Companies Inc",
+    "photo_url": "",
+    "order_index": 70
+  },
+  {
+    "id": "abd1aa1a-5bc9-47fe-b98b-b96a5205c7c3",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Alwyn Rajiv S",
+    "role": "",
+    "affiliation": "Kamaraj College of Engineering and Technology",
+    "photo_url": "",
+    "order_index": 71
+  },
+  {
+    "id": "2aefb877-3c72-4f3d-812f-1cb6cb64fff2",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Amit Gupta",
+    "role": "",
+    "affiliation": "Sagesure",
+    "photo_url": "",
+    "order_index": 72
+  },
+  {
+    "id": "5c826fb5-2564-4ea5-9ce5-0801f14fcf9e",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Amrutha k",
+    "role": "",
+    "affiliation": "CHRIST University",
+    "photo_url": "",
+    "order_index": 73
+  },
+  {
+    "id": "4e4f3405-e96a-442d-9939-329926962c9d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Anand Nayyar",
+    "role": "",
+    "affiliation": "Duy Tan University, Vietnam",
+    "photo_url": "",
+    "order_index": 74
+  },
+  {
+    "id": "b2e77020-18f7-431b-bcd4-9c727093bd10",
+    "category_id": "technical-and-advisory-committee",
+    "name": "ANANDAKUMAR K",
+    "role": "",
+    "affiliation": "PERIYAR UNIVERSITY",
+    "photo_url": "",
+    "order_index": 75
+  },
+  {
+    "id": "b20e31fa-4aba-4a7a-8c47-5773eb07aae1",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Anil Mandloi",
+    "role": "",
+    "affiliation": "American Express",
+    "photo_url": "",
+    "order_index": 76
+  },
+  {
+    "id": "7880e7e9-80a8-47c9-a14d-81cb696260aa",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ankur Mahida",
+    "role": "",
+    "affiliation": "Barclays",
+    "photo_url": "",
+    "order_index": 77
+  },
+  {
+    "id": "b7204d72-1c58-4494-bc01-e675228a1710",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ann Baby",
+    "role": "",
+    "affiliation": "Rajagiri College of Social Sciences (Autonomous)",
+    "photo_url": "",
+    "order_index": 78
+  },
+  {
+    "id": "5f2f50f7-9812-435f-8d87-aa075a77c299",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Anoosha Cherukuri",
+    "role": "",
+    "affiliation": "Oracle",
+    "photo_url": "",
+    "order_index": 79
+  },
+  {
+    "id": "8c0834a6-dff9-49cb-81b9-57317c83589e",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Anshul Sharma",
+    "role": "",
+    "affiliation": "Cisco Systems",
+    "photo_url": "",
+    "order_index": 80
+  },
+  {
+    "id": "387d1215-e314-4a51-a4dd-96e0f1f062d5",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Anuj Tyagi",
+    "role": "",
+    "affiliation": "RingCentral Inc",
+    "photo_url": "",
+    "order_index": 81
+  },
+  {
+    "id": "5b5ad8a7-d169-4cc0-a378-4556d0a13815",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Anupkumar Ghogare",
+    "role": "",
+    "affiliation": "Abbott Laboratories",
+    "photo_url": "",
+    "order_index": 82
+  },
+  {
+    "id": "c854db22-28e2-4dd0-b807-2b7706f61430",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Anurag Ekkati",
+    "role": "",
+    "affiliation": "Palo Alto Networks Inc",
+    "photo_url": "",
+    "order_index": 83
+  },
+  {
+    "id": "55722045-e576-471e-bdac-575b22783873",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Anushree Nagvekar",
+    "role": "",
+    "affiliation": "AEye Inc",
+    "photo_url": "",
+    "order_index": 84
+  },
+  {
+    "id": "41772d52-55c1-4088-a1e2-fc8b4431633b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Aparna Krishna Bhat",
+    "role": "",
+    "affiliation": "EY (Ernst & Young), USA",
+    "photo_url": "",
+    "order_index": 85
+  },
+  {
+    "id": "17bb8138-0352-421d-8455-4333ac2b589e",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Arfi Siddik Mollashaik",
+    "role": "",
+    "affiliation": "Securiti.ai",
+    "photo_url": "",
+    "order_index": 86
+  },
+  {
+    "id": "3f0a249e-8b27-48cb-b8c9-77b302a708ac",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Arpana Sinhal",
+    "role": "",
+    "affiliation": "Manipal University Jaipur",
+    "photo_url": "",
+    "order_index": 87
+  },
+  {
+    "id": "5546aae1-2460-4bfb-9d72-d8d65fa07d44",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Arpit Mittal",
+    "role": "",
+    "affiliation": "University of Southern California",
+    "photo_url": "",
+    "order_index": 88
+  },
+  {
+    "id": "bd10ebd1-4435-4ca8-a2a8-1730c36a42e3",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Arpita Soni",
+    "role": "",
+    "affiliation": "Ieee",
+    "photo_url": "",
+    "order_index": 89
+  },
+  {
+    "id": "b7a9508d-5a59-4c63-9947-757ffde62ed1",
+    "category_id": "technical-and-advisory-committee",
+    "name": "ARUL Easwaramoorthy",
+    "role": "",
+    "affiliation": "Coimbatore Institute of Technology,Coimbatore",
+    "photo_url": "",
+    "order_index": 90
+  },
+  {
+    "id": "b5f0360b-0d7b-4dae-9a40-b66225900c48",
+    "category_id": "technical-and-advisory-committee",
+    "name": "ARUL VENKATACHALAM",
+    "role": "",
+    "affiliation": "Christ (Deemed to Be University)",
+    "photo_url": "",
+    "order_index": 91
+  },
+  {
+    "id": "c970aae5-34d2-49fd-bcb7-7a67eada4868",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Arun Ganapathi",
+    "role": "",
+    "affiliation": "Oracle",
+    "photo_url": "",
+    "order_index": 92
+  },
+  {
+    "id": "b6e20d49-82ce-46ef-a6b4-9a0d6d7a4c78",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Arun Krishnakumar",
+    "role": "",
+    "affiliation": "Delta Air Lines Inc.",
+    "photo_url": "",
+    "order_index": 93
+  },
+  {
+    "id": "2768e47b-8fa3-4a31-8768-b4af64b565bd",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Arunkumar Amaran",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 94
+  },
+  {
+    "id": "cffd4486-4fff-45cf-9a58-b26c1c1f1d85",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Arvind Reddy Toorpu",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 95
+  },
+  {
+    "id": "25efd715-b3cb-4944-8775-2d1ece963b5c",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Arvind Kumar Akula",
+    "role": "",
+    "affiliation": "Guaranteed rate",
+    "photo_url": "",
+    "order_index": 96
+  },
+  {
+    "id": "211d0d6e-572f-4fe1-9b2c-3e8237e1f146",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ashmeet Kaur",
+    "role": "",
+    "affiliation": "S.C.D Government College",
+    "photo_url": "",
+    "order_index": 97
+  },
+  {
+    "id": "02996836-6985-4455-9e5c-5e81c06c8baa",
+    "category_id": "technical-and-advisory-committee",
+    "name": "ASHOK P",
+    "role": "",
+    "affiliation": "SYMBIOSIS INSTITUTE OF DIGITAL AND TELECOM MANAGEMENT",
+    "photo_url": "",
+    "order_index": 98
+  },
+  {
+    "id": "61f97669-0746-41cb-a6ec-be6eaaf51333",
+    "category_id": "technical-and-advisory-committee",
+    "name": "ASHOKA CHAKRAVARTHI MAHIPATHI",
+    "role": "",
+    "affiliation": "Christ University",
+    "photo_url": "",
+    "order_index": 99
+  },
+  {
+    "id": "17501c47-d776-465c-8e67-e845ee60eef4",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ashwini N. Mandale",
+    "role": "",
+    "affiliation": "Rajarambapu Institute of Technology",
+    "photo_url": "",
+    "order_index": 100
+  },
+  {
+    "id": "d049062c-4622-4cb7-b526-18864e501516",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Aswathnarayan Muthukrishnan Kirubakaran",
+    "role": "",
+    "affiliation": "Meta",
+    "photo_url": "",
+    "order_index": 101
+  },
+  {
+    "id": "eb9152dd-7b22-46a3-8766-c7aa3c53f111",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Athraa Jani",
+    "role": "",
+    "affiliation": "Al-Nahrain University",
+    "photo_url": "",
+    "order_index": 102
+  },
+  {
+    "id": "d867b3fd-aa05-4cb2-abb6-d9f523cfa6c7",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Bahaa Eddine ELBAGHAZAOUI",
+    "role": "",
+    "affiliation": "Sultan Moulay Slimane University",
+    "photo_url": "",
+    "order_index": 103
+  },
+  {
+    "id": "8d8e4b04-ad4a-430a-bb2d-5b1bd2577757",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Balaji Singaram",
+    "role": "",
+    "affiliation": "Compunnel Inc.,",
+    "photo_url": "",
+    "order_index": 104
+  },
+  {
+    "id": "21a1cbc0-0a6a-4f91-94f2-93ed2fc738a5",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Balakrishna Pothineni",
+    "role": "",
+    "affiliation": "JPMorgan Chase & Co",
+    "photo_url": "",
+    "order_index": 105
+  },
+  {
+    "id": "cb14e98f-5cfb-47e5-b0c1-1a30782eece4",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Balu Chavan",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 106
+  },
+  {
+    "id": "d4256689-cf79-420b-8c7a-460de5de6f92",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Benita J",
+    "role": "",
+    "affiliation": "KALASALINGAM ACADEMY OF RESEARCH AND EDUCATION",
+    "photo_url": "",
+    "order_index": 107
+  },
+  {
+    "id": "600e617a-8f86-45e1-916e-990590b42154",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Bhaskar Manchuri",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 108
+  },
+  {
+    "id": "045aeb60-06df-44f7-86af-98948d6667ed",
+    "category_id": "technical-and-advisory-committee",
+    "name": "bindhia joji",
+    "role": "",
+    "affiliation": "christ university",
+    "photo_url": "",
+    "order_index": 109
+  },
+  {
+    "id": "94b93eb7-6c13-483a-92d9-0f47ffddf50e",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Brajesh Kumar Shrivastava",
+    "role": "",
+    "affiliation": "Nutanix Inc",
+    "photo_url": "",
+    "order_index": 110
+  },
+  {
+    "id": "08b44627-8294-4e57-a4ca-a67d85f06c06",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Chaitanya Kulkarni",
+    "role": "",
+    "affiliation": "Oracle America Inc",
+    "photo_url": "",
+    "order_index": 111
+  },
+  {
+    "id": "bbfd9682-ad25-4ea8-b13b-4fe493417fd4",
+    "category_id": "technical-and-advisory-committee",
+    "name": "CHANDANI SHARMA",
+    "role": "",
+    "affiliation": "Amity School of Engg & Tech, Amity University, Punjab Sector 82-A, Mohali, 140306",
+    "photo_url": "",
+    "order_index": 112
+  },
+  {
+    "id": "c28b593c-bf38-4047-9cd4-757b3e75d1b0",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Chandrashekhar Medicherla",
+    "role": "",
+    "affiliation": "Salesforce, Inc",
+    "photo_url": "",
+    "order_index": 113
+  },
+  {
+    "id": "1b0dd1ca-d241-4626-bd8b-8834f08a95d8",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Chetan Prakash Ratnawat",
+    "role": "",
+    "affiliation": "Capgemini America Inc, USA",
+    "photo_url": "",
+    "order_index": 114
+  },
+  {
+    "id": "d4b8e686-30ee-42d0-9bd4-76ecc8085633",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Chintan A Patel",
+    "role": "",
+    "affiliation": "Indian Institute of Management",
+    "photo_url": "",
+    "order_index": 115
+  },
+  {
+    "id": "a8262ff6-e960-45c1-bc7c-4cf7c0a5cf6a",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Chirag Agrawal",
+    "role": "",
+    "affiliation": "IEEE",
+    "photo_url": "",
+    "order_index": 116
+  },
+  {
+    "id": "24079c1a-9d94-4c4e-8773-5bc20a547737",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Chiranjeevi pandi",
+    "role": "",
+    "affiliation": "ACE ENGINEERING COLLEGE",
+    "photo_url": "",
+    "order_index": 117
+  },
+  {
+    "id": "937abdb4-1465-4230-b244-4bf48726ade5",
+    "category_id": "technical-and-advisory-committee",
+    "name": "D Peter Augustine",
+    "role": "",
+    "affiliation": "Christ University",
+    "photo_url": "",
+    "order_index": 118
+  },
+  {
+    "id": "e2ec3e90-3726-4aca-9fe0-1bfa62546cab",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Deepak Kaul",
+    "role": "",
+    "affiliation": "Marriott International",
+    "photo_url": "",
+    "order_index": 119
+  },
+  {
+    "id": "9e1c2775-4b94-4627-a662-ee67e25d40b7",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Deepak Kumar Lnu",
+    "role": "",
+    "affiliation": "Synopsys, Inc.",
+    "photo_url": "",
+    "order_index": 120
+  },
+  {
+    "id": "ed93404c-3e7c-40c7-a7f3-7a4e525cae1f",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Devika Rajhamundry",
+    "role": "",
+    "affiliation": "Keck Medicine of USC",
+    "photo_url": "",
+    "order_index": 121
+  },
+  {
+    "id": "9b68a9b9-7f62-4f61-b343-5e368de968d7",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dharminder Dr. Chaudhary",
+    "role": "",
+    "affiliation": "Amrita Vishwa Vidyapeetham",
+    "photo_url": "",
+    "order_index": 122
+  },
+  {
+    "id": "39c57bc8-64ea-400b-a1dc-4003f83dbba7",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dheeraj Kumar Bansal",
+    "role": "",
+    "affiliation": "Wipro",
+    "photo_url": "",
+    "order_index": 123
+  },
+  {
+    "id": "d1f4f0dc-241c-4a4e-98f0-9a9b3acb3c3b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dinesh Eswararaj",
+    "role": "",
+    "affiliation": "Compunnel Inc",
+    "photo_url": "",
+    "order_index": 124
+  },
+  {
+    "id": "c89399d4-dd1b-4a0d-bc7e-6d4e39536364",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Divya Valsala Saratchandran",
+    "role": "",
+    "affiliation": "Bath and Body Works Inc.",
+    "photo_url": "",
+    "order_index": 125
+  },
+  {
+    "id": "d144485a-b8eb-49d5-8190-b2a9a7e906bf",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr Asha Joseph",
+    "role": "",
+    "affiliation": "New Horizon College of Engineering",
+    "photo_url": "",
+    "order_index": 126
+  },
+  {
+    "id": "4d515892-ac93-440a-b416-6efe7c5e5ac6",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr Ganesh Kumar R",
+    "role": "",
+    "affiliation": "CHRIST (Deemed to be University), Mysore Road, Kanmanike, Kumbalgodu. Bangalore – 560 074.",
+    "photo_url": "",
+    "order_index": 127
+  },
+  {
+    "id": "80b5fc09-5d75-48f7-98be-7daeb0d54038",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr Gokula Krishnan V",
+    "role": "",
+    "affiliation": "Easwari Engineering College, (A Unit of SRM Group of Institutions - Ramapuram), Ramapuram, Chennai, Tamil Nadu, India - 600089.",
+    "photo_url": "",
+    "order_index": 128
+  },
+  {
+    "id": "fa95c108-8c7a-406a-9f32-fe45d0e24053",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr Karukriti Ghosh",
+    "role": "",
+    "affiliation": "IIT Guwahati",
+    "photo_url": "",
+    "order_index": 129
+  },
+  {
+    "id": "42f233b6-48ec-4900-9bbc-e3435e0a55a8",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr Preeti Nandwal",
+    "role": "",
+    "affiliation": "SVIMS Indore",
+    "photo_url": "",
+    "order_index": 130
+  },
+  {
+    "id": "9341884e-eb86-4d20-a910-60aff77f8054",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr SUMALATHA MADUGULA",
+    "role": "",
+    "affiliation": "SHRI VISHNU ENGINEERING COLLEGE FOR WOMEN,BHIMAVARAM,A.P",
+    "photo_url": "",
+    "order_index": 131
+  },
+  {
+    "id": "01f8edaf-abc0-4eb3-8f0e-fd89d1124fd1",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. Amit Jaykumar Chinchawade",
+    "role": "",
+    "affiliation": "D. Y. Patil Agriculture And Technical University, Talsande, Kolhapur – Maharashtra, INDIA. PIN – 416112.",
+    "photo_url": "",
+    "order_index": 132
+  },
+  {
+    "id": "92f0e22e-cb1d-424b-bd38-2fb2947e7e4d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. Animesh Giri",
+    "role": "",
+    "affiliation": "PES UNIVERSITY",
+    "photo_url": "",
+    "order_index": 133
+  },
+  {
+    "id": "d8dd3c9c-8911-4251-9105-c55ea5dc7c7d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. Ankur Sisodia",
+    "role": "",
+    "affiliation": "Noida Institute of Engineering and Technology Greater Noida",
+    "photo_url": "",
+    "order_index": 134
+  },
+  {
+    "id": "52e2bdad-cf7b-4398-b7fc-4000fa5a2f41",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. Kalpesh A Popat",
+    "role": "",
+    "affiliation": "Marwadi University",
+    "photo_url": "",
+    "order_index": 135
+  },
+  {
+    "id": "d72305c8-11a1-4d6e-abc5-fc4d65a65c1e",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. KIRUBA BURI R",
+    "role": "",
+    "affiliation": "Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology, Avadi, Chennai -62",
+    "photo_url": "",
+    "order_index": 136
+  },
+  {
+    "id": "9001413a-492c-4b28-8f2c-6eac4e69f272",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. Kumar Debi Prasad",
+    "role": "",
+    "affiliation": "GIFT Autonomous Bhubaneswar",
+    "photo_url": "",
+    "order_index": 137
+  },
+  {
+    "id": "2a239879-1d51-4468-a4f2-7779f4cddd91",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. Kumbham Bhargavi",
+    "role": "",
+    "affiliation": "Keshav Memorial Institute of technology",
+    "photo_url": "",
+    "order_index": 138
+  },
+  {
+    "id": "abc24f47-2e0b-4363-a91b-a9da9e911367",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. Maitri Patel",
+    "role": "",
+    "affiliation": "School of Computing and Technology, Institute of Advanced Research",
+    "photo_url": "",
+    "order_index": 139
+  },
+  {
+    "id": "704d34b1-18da-4b87-8956-cfe36a933d78",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. Mehul P. Barot",
+    "role": "",
+    "affiliation": "L.D.R.P Institute of Technology and Research",
+    "photo_url": "",
+    "order_index": 140
+  },
+  {
+    "id": "c63372b5-2d60-42e3-9cfc-b5f23266fd53",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. Nafees Akhter Farooqui",
+    "role": "",
+    "affiliation": "Department of Computer Application, Integral University, Lucknow, Uttar Pradesh, India",
+    "photo_url": "",
+    "order_index": 141
+  },
+  {
+    "id": "140e6d2a-05c6-451d-9394-8fb56e503e5f",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. Rahul Soni",
+    "role": "",
+    "affiliation": "Navrachana University, Vadodara, Gujarat, India",
+    "photo_url": "",
+    "order_index": 142
+  },
+  {
+    "id": "bc927e62-b745-472c-8dd5-126576fc4a75",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. Sivaprakash P",
+    "role": "",
+    "affiliation": "Rathinam Technical Campus",
+    "photo_url": "",
+    "order_index": 143
+  },
+  {
+    "id": "68151f68-69a6-4aaf-9d04-3871e481fbc5",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr.amrit Kaur",
+    "role": "",
+    "affiliation": "TIET",
+    "photo_url": "",
+    "order_index": 144
+  },
+  {
+    "id": "552345c1-bfb4-4be0-a390-566a1c7877a1",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr.Kannadhasan Suriyan",
+    "role": "",
+    "affiliation": "Study World College of Engineering",
+    "photo_url": "",
+    "order_index": 145
+  },
+  {
+    "id": "a865554b-f499-4956-81ba-ca13ca0a08ad",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr.SHWETA DWIVEDI",
+    "role": "",
+    "affiliation": "INTEGRAL UNIVERSITY, LUCKNOW",
+    "photo_url": "",
+    "order_index": 146
+  },
+  {
+    "id": "94630ad8-808b-41e3-a64f-50a8682d49fc",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr.Soumya T R",
+    "role": "",
+    "affiliation": "Prathyusha Engineering College",
+    "photo_url": "",
+    "order_index": 147
+  },
+  {
+    "id": "0c1b950a-3ef1-43fd-85b1-e3aaa3c10a65",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Durgaraman Maruthavanan",
+    "role": "",
+    "affiliation": "TATA CONSULTANCY SERVICES",
+    "photo_url": "",
+    "order_index": 148
+  },
+  {
+    "id": "507d70d0-0b8c-4c87-bfb9-36ac3700269d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Elavarasi Kesavan",
+    "role": "",
+    "affiliation": "Cognizant",
+    "photo_url": "",
+    "order_index": 149
+  },
+  {
+    "id": "bc0f7d5b-ce03-41d5-a46e-0852e9b49b00",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Eleni G. Makri",
+    "role": "",
+    "affiliation": "Unicaf",
+    "photo_url": "",
+    "order_index": 150
+  },
+  {
+    "id": "3fefd09d-cc70-48d2-94fe-3f1549277028",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Farhana Sharmin",
+    "role": "",
+    "affiliation": "United International University",
+    "photo_url": "",
+    "order_index": 151
+  },
+  {
+    "id": "371b96ec-a4a0-4be1-8319-5ff01d0eb744",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Gaurav Krishan Ohri",
+    "role": "",
+    "affiliation": "University of Texas System",
+    "photo_url": "",
+    "order_index": 152
+  },
+  {
+    "id": "a3e898fa-e77f-4fc4-a65f-d9329883631c",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Gautam Nandkishore Nayak",
+    "role": "",
+    "affiliation": "Meta",
+    "photo_url": "",
+    "order_index": 153
+  },
+  {
+    "id": "d7f94c73-b5b5-4077-842b-f13632c21d2f",
+    "category_id": "technical-and-advisory-committee",
+    "name": "GAYATHRI DILI",
+    "role": "",
+    "affiliation": "COCHIN UNIVERSITY OF SCIENCE AND TECHNOLOGY",
+    "photo_url": "",
+    "order_index": 154
+  },
+  {
+    "id": "fb06d89e-b0bc-4cc7-9fe3-ecc1e7619065",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Gokul Pandy",
+    "role": "",
+    "affiliation": "IEEE Senior Member",
+    "photo_url": "",
+    "order_index": 155
+  },
+  {
+    "id": "32e67a5e-ccbb-4eb7-be7a-697cf2d5ac62",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Gokulram Krishnan",
+    "role": "",
+    "affiliation": "IEEE Senior",
+    "photo_url": "",
+    "order_index": 156
+  },
+  {
+    "id": "aaa1ab8f-d57e-4838-8f8d-977c561ba29b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "GOLLAVILLI SWATHI",
+    "role": "",
+    "affiliation": "DADI INSTITUTE OF ENGINEERING & TECHNOLOGY",
+    "photo_url": "",
+    "order_index": 157
+  },
+  {
+    "id": "7596f52e-dd7f-4af4-a06a-e055304423df",
+    "category_id": "technical-and-advisory-committee",
+    "name": "GOPALAKRISHNAN MARIMUTHU",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 158
+  },
+  {
+    "id": "a3b1c978-d5b1-440d-aac9-4a2be80dd25c",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Hemanth Chandra N",
+    "role": "",
+    "affiliation": "University Visvesvaraya College of Engineering, Bangalore",
+    "photo_url": "",
+    "order_index": 159
+  },
+  {
+    "id": "80249b53-599f-46d2-9c5a-afb3fb121274",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Himaja Sabbineni",
+    "role": "",
+    "affiliation": "Expedia Group",
+    "photo_url": "",
+    "order_index": 160
+  },
+  {
+    "id": "5e146991-0f39-4f52-b643-588ab9ff759e",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Honey Kumar",
+    "role": "",
+    "affiliation": "Maharishi Dayanand University",
+    "photo_url": "",
+    "order_index": 161
+  },
+  {
+    "id": "89202e0d-4062-4344-8f1d-0040dd56f3d0",
+    "category_id": "technical-and-advisory-committee",
+    "name": "huda mariyam",
+    "role": "",
+    "affiliation": "KLE Tech",
+    "photo_url": "",
+    "order_index": 162
+  },
+  {
+    "id": "d9c041e3-521d-431d-845f-08fee46388ca",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Hung Thanh Bui",
+    "role": "",
+    "affiliation": "Data Science Laboratory, Industrial University of Ho Chi Minh city",
+    "photo_url": "",
+    "order_index": 163
+  },
+  {
+    "id": "bd68886e-8619-47c0-9b70-2cd7e262ff1c",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Isak Karabegović",
+    "role": "",
+    "affiliation": "Academy of Sciences and Arts of Bosnia and Herzegovina",
+    "photo_url": "",
+    "order_index": 164
+  },
+  {
+    "id": "5e226383-ee93-4e0e-971e-4a3e06cb0f3d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Jasleen Singh Saini",
+    "role": "",
+    "affiliation": "KLA Corporation",
+    "photo_url": "",
+    "order_index": 165
+  },
+  {
+    "id": "f79d90a1-a0f8-452d-9be1-28e131c96ed6",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Jayabhaduri Radhakrishnan",
+    "role": "",
+    "affiliation": "Alliance University",
+    "photo_url": "",
+    "order_index": 166
+  },
+  {
+    "id": "6180b92a-9ff2-4212-a0e4-1c07e0cd0c37",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Jayakumar Ramalingam",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 167
+  },
+  {
+    "id": "b10d200f-d05c-48bc-8adf-5491685921ba",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Jaydeep R Ramani",
+    "role": "",
+    "affiliation": "B.H.Gardi College of Engineering & Technology Rajkot",
+    "photo_url": "",
+    "order_index": 168
+  },
+  {
+    "id": "bd2879ff-9c1b-46cf-84f7-7399349587c4",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Jishnu Hari Nair",
+    "role": "",
+    "affiliation": "Meta",
+    "photo_url": "",
+    "order_index": 169
+  },
+  {
+    "id": "0a8461c5-9d30-4b17-9561-5a9593d91760",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Jitendrakumar Bhikhalal Upadhyay",
+    "role": "",
+    "affiliation": "Shrimad Rajchandra Institute of Management and Computer Application",
+    "photo_url": "",
+    "order_index": 170
+  },
+  {
+    "id": "35a16abf-2126-4d7d-965f-90f57f128a01",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Joseph Chakravarthi Dr Chavali",
+    "role": "",
+    "affiliation": "Consultant self",
+    "photo_url": "",
+    "order_index": 171
+  },
+  {
+    "id": "8e31d1c7-4c2e-462c-889e-6eba38a02e3f",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Jyoti Singh",
+    "role": "",
+    "affiliation": "Kamla Nehru",
+    "photo_url": "",
+    "order_index": 172
+  },
+  {
+    "id": "f295e0a8-4e54-438d-b068-76208ddf7fe4",
+    "category_id": "technical-and-advisory-committee",
+    "name": "KALAISELVI C M",
+    "role": "",
+    "affiliation": "SONA COLLEGE OF TECHNOLOGY",
+    "photo_url": "",
+    "order_index": 173
+  },
+  {
+    "id": "ef2f0269-ce5f-4454-af4e-39aa4658f1f7",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Karthik Bodducherla",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 174
+  },
+  {
+    "id": "dc8a0fff-4717-4925-9171-c3a77b17c5ee",
+    "category_id": "technical-and-advisory-committee",
+    "name": "KARTHIKSAI CHENNA",
+    "role": "",
+    "affiliation": "Bloomer Chocolate",
+    "photo_url": "",
+    "order_index": 175
+  },
+  {
+    "id": "91254dad-f9fb-4f13-ac12-2565d7cf556b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Karuppusamy Gopalan",
+    "role": "",
+    "affiliation": "Cognizant Technology Solutions Corp USA",
+    "photo_url": "",
+    "order_index": 176
+  },
+  {
+    "id": "515cb1e4-7d0a-443c-a2dd-c0c7381e15aa",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Kaushik Velapa Reddy",
+    "role": "",
+    "affiliation": "Microsoft corporation",
+    "photo_url": "",
+    "order_index": 177
+  },
+  {
+    "id": "d73b59ec-daf7-40c5-9a76-7d7087a8ddd5",
+    "category_id": "technical-and-advisory-committee",
+    "name": "kawaljeet singh chadha",
+    "role": "",
+    "affiliation": "Beacon Hill",
+    "photo_url": "",
+    "order_index": 178
+  },
+  {
+    "id": "4d0eb638-5004-4e2c-835b-ce80b3d3c820",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ketan Gulati",
+    "role": "",
+    "affiliation": "Meta Platforms, Inc.",
+    "photo_url": "",
+    "order_index": 179
+  },
+  {
+    "id": "e20adeaf-ccc2-4cca-a292-8917d81fa230",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Kevin Shah",
+    "role": "",
+    "affiliation": "Comcast",
+    "photo_url": "",
+    "order_index": 180
+  },
+  {
+    "id": "621aa2a2-8763-40cd-8496-fa1218e202e3",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Khandakar Rabbi Ahmed",
+    "role": "",
+    "affiliation": "International University of Business Agriculture and Technology",
+    "photo_url": "",
+    "order_index": 181
+  },
+  {
+    "id": "637bbe80-e16b-4557-9579-bc1c9551d881",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Kinjal K Gandhi",
+    "role": "",
+    "affiliation": "Parul University",
+    "photo_url": "",
+    "order_index": 182
+  },
+  {
+    "id": "0ee94d98-b933-42e2-b0c2-6ea5cea61285",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Krunal Manilal Gala",
+    "role": "",
+    "affiliation": "Microsoft Corporation",
+    "photo_url": "",
+    "order_index": 183
+  },
+  {
+    "id": "0ad6ab60-9b99-48c0-94f4-89ac2365f30f",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Krupa Satya Prakash Karey",
+    "role": "",
+    "affiliation": "T-Mobile",
+    "photo_url": "",
+    "order_index": 184
+  },
+  {
+    "id": "e5f84d4b-ab0e-4252-895f-feca3a01f383",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Krupal Gangapatnam",
+    "role": "",
+    "affiliation": "Ingram Micro",
+    "photo_url": "",
+    "order_index": 185
+  },
+  {
+    "id": "14665f68-315a-4a3f-8c3a-2d9f8ead3417",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Kuldeep A Hule",
+    "role": "",
+    "affiliation": "Army Institute of Technology, Pune",
+    "photo_url": "",
+    "order_index": 186
+  },
+  {
+    "id": "836d8bbd-7140-456d-b6f4-f0386402c9b0",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Kuppusamy Vellamadam Palavesam",
+    "role": "",
+    "affiliation": "Mastercard",
+    "photo_url": "",
+    "order_index": 187
+  },
+  {
+    "id": "c1935316-ef1a-4e34-8c09-f47290b8d4f3",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Lakshmana Rao Koppada",
+    "role": "",
+    "affiliation": "pricewaterhousecoopers",
+    "photo_url": "",
+    "order_index": 188
+  },
+  {
+    "id": "f2de0cae-2ef8-45de-924f-ba063d5be32e",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Lakshmi Srinivasa Rao Gogula",
+    "role": "",
+    "affiliation": "Fortune 500 Retail company IT",
+    "photo_url": "",
+    "order_index": 189
+  },
+  {
+    "id": "cc8e385f-78dd-47c9-af0d-d599772ed1fe",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Lakshmojee Koduru",
+    "role": "",
+    "affiliation": "Google",
+    "photo_url": "",
+    "order_index": 190
+  },
+  {
+    "id": "45b04cec-f569-407b-bc8b-266c725f2579",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Levna Chacko",
+    "role": "",
+    "affiliation": "CHRIST (Deemed to be University)",
+    "photo_url": "",
+    "order_index": 191
+  },
+  {
+    "id": "84fa2205-2581-40e0-becd-287456b4d45e",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Madan Mohan Ganapam",
+    "role": "",
+    "affiliation": "Industry Researcher",
+    "photo_url": "",
+    "order_index": 192
+  },
+  {
+    "id": "b71b181e-edf5-44e1-85d2-5ae79d441afc",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Madhu Arora",
+    "role": "",
+    "affiliation": "Symbiosis Institute of Computer Studies and Research, Symbiosis International (Deemed University)",
+    "photo_url": "",
+    "order_index": 193
+  },
+  {
+    "id": "11fcc96d-967e-4bb9-885d-d8a4e50c632e",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Madhulika Yarlagadda",
+    "role": "",
+    "affiliation": "Amity School of Engineering & Technology, Amity University, Hyderabad",
+    "photo_url": "",
+    "order_index": 194
+  },
+  {
+    "id": "3dbbdd4e-e7e2-405e-8450-aba5609caa0c",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Madhushree Kumari",
+    "role": "",
+    "affiliation": "Visa Inc.",
+    "photo_url": "",
+    "order_index": 195
+  },
+  {
+    "id": "aaa2370a-7a2c-4e1d-b6d1-126cf7f4c3bf",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Madhusudan Sharma Vadigicherla",
+    "role": "",
+    "affiliation": "Purdue University",
+    "photo_url": "",
+    "order_index": 196
+  },
+  {
+    "id": "68768dde-dae8-4c6b-bd92-c366632d4944",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Malika Acharya",
+    "role": "",
+    "affiliation": "central university of Rajasthan",
+    "photo_url": "",
+    "order_index": 197
+  },
+  {
+    "id": "8b0dd7a6-aad1-4cbe-9cd7-eb8d8c57b75f",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Manikandan Ramachandran",
+    "role": "",
+    "affiliation": "SASTRA Deemed University",
+    "photo_url": "",
+    "order_index": 198
+  },
+  {
+    "id": "e4215d08-6472-4437-8435-36d635774dc0",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Manimekala B",
+    "role": "",
+    "affiliation": "Christ University",
+    "photo_url": "",
+    "order_index": 199
+  },
+  {
+    "id": "e5e69154-62b8-452b-a605-a5ebe9af755d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Manish Kumar Mr. Gupta",
+    "role": "",
+    "affiliation": "Centre for Development of Advanced Computing (C-DAC)",
+    "photo_url": "",
+    "order_index": 200
+  },
+  {
+    "id": "bd527caa-57ad-4f3f-81e7-b62c472e29f9",
+    "category_id": "technical-and-advisory-committee",
+    "name": "MANJUNATH RAMANNA LAMANI",
+    "role": "",
+    "affiliation": "Moodlakatte Institute of Technology Kundapura",
+    "photo_url": "",
+    "order_index": 201
+  },
+  {
+    "id": "293a747e-d1ef-4e99-b0a8-6d3e0bb65a2b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Margaret Savitha",
+    "role": "",
+    "affiliation": "Christ University",
+    "photo_url": "",
+    "order_index": 202
+  },
+  {
+    "id": "ba45f28f-d76e-4b99-bbff-9d433ab37344",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Mayank Choubey",
+    "role": "",
+    "affiliation": "Ushur",
+    "photo_url": "",
+    "order_index": 203
+  },
+  {
+    "id": "12d9353d-f851-4a62-a048-a4b799ac29a5",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Meghjeet Vartak",
+    "role": "",
+    "affiliation": "TransUnion",
+    "photo_url": "",
+    "order_index": 204
+  },
+  {
+    "id": "50301e2d-bd62-42c7-a26f-3c4d009c73aa",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Milan Parikh",
+    "role": "",
+    "affiliation": "Cytel",
+    "photo_url": "",
+    "order_index": 205
+  },
+  {
+    "id": "ba07323b-e37f-4343-8d7c-83d4622bffd0",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Mithra Venkatesan",
+    "role": "",
+    "affiliation": "D.Y.Patil Institute of Technology Pimpri Pune 411018",
+    "photo_url": "",
+    "order_index": 206
+  },
+  {
+    "id": "6a4198e5-c769-4b12-95ee-1c6a2f75884b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Mohit Jha",
+    "role": "",
+    "affiliation": "Meta",
+    "photo_url": "",
+    "order_index": 207
+  },
+  {
+    "id": "29b05663-e4c4-4182-a129-f8294972e22a",
+    "category_id": "technical-and-advisory-committee",
+    "name": "MOHIT MITTAL",
+    "role": "",
+    "affiliation": "IEEE",
+    "photo_url": "",
+    "order_index": 208
+  },
+  {
+    "id": "6faec451-3825-4989-acd5-b834b0d07b30",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Mohit Tiwari",
+    "role": "",
+    "affiliation": "Bharati Vidyapeeth’s College of Engineering, Delhi",
+    "photo_url": "",
+    "order_index": 209
+  },
+  {
+    "id": "27ea6c3b-a52f-4014-ab1a-21a0bbd3dca7",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Moinak Niyogi",
+    "role": "",
+    "affiliation": "Chandigarh University",
+    "photo_url": "",
+    "order_index": 210
+  },
+  {
+    "id": "066667ee-a045-4fe6-a7a3-9235cfa2c65f",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Monica Dutta",
+    "role": "",
+    "affiliation": "GLA University",
+    "photo_url": "",
+    "order_index": 211
+  },
+  {
+    "id": "b1930b26-5f02-4798-8ede-b6da7fd4d93e",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Mrinalini Rana",
+    "role": "",
+    "affiliation": "Lovely Professional University",
+    "photo_url": "",
+    "order_index": 212
+  },
+  {
+    "id": "13c0b44a-e64e-4d15-b8ae-100ac987eef8",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Mudita .",
+    "role": "",
+    "affiliation": "School of Computer Science and Engineering, IILM University Greater Noida, UP",
+    "photo_url": "",
+    "order_index": 213
+  },
+  {
+    "id": "86ef61d1-f726-4437-a643-2d91df853b4d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Muralidharan Lakshmanan",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 214
+  },
+  {
+    "id": "60ebb44a-94a0-4ef2-aff4-cead3b60a7a5",
+    "category_id": "technical-and-advisory-committee",
+    "name": "MURTADHA ALI NSAIF SHUKUR",
+    "role": "",
+    "affiliation": "Lecture at Al-Furat Al-Awsat Technical University- PhD student at Universiti Sains Malaysia (USM)",
+    "photo_url": "",
+    "order_index": 215
+  },
+  {
+    "id": "cab8e5e2-1b3a-4760-84f4-7b60b1058eab",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Muthukrishnan Manoharan",
+    "role": "",
+    "affiliation": "Arista Networks",
+    "photo_url": "",
+    "order_index": 216
+  },
+  {
+    "id": "786177c9-21f8-4419-84de-d949254b18fa",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Muthusamy Arumugam",
+    "role": "",
+    "affiliation": "Kongu Engineering College",
+    "photo_url": "",
+    "order_index": 217
+  },
+  {
+    "id": "9ddc5f0f-8c19-47e9-b560-a59cdfc21a32",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Muzeeb Mohammad",
+    "role": "",
+    "affiliation": "JPMorgan Chase and Co",
+    "photo_url": "",
+    "order_index": 218
+  },
+  {
+    "id": "4555e6d6-417b-4c75-b0af-b6c3990dc341",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Nachiappan Chockalingam",
+    "role": "",
+    "affiliation": "Meta Platforms Inc",
+    "photo_url": "",
+    "order_index": 219
+  },
+  {
+    "id": "f0966787-52dc-4225-81b8-10147342bc03",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Naga Harini Kodey",
+    "role": "",
+    "affiliation": "Independent research",
+    "photo_url": "",
+    "order_index": 220
+  },
+  {
+    "id": "91e90f09-d323-4acc-b107-010bb2bdaeb5",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Nancy Deborah R",
+    "role": "",
+    "affiliation": "Velammal College of Engineering and Technology",
+    "photo_url": "",
+    "order_index": 221
+  },
+  {
+    "id": "523e3b21-bf80-48f3-8659-9d75d031b020",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Nanditha Muralidhar",
+    "role": "",
+    "affiliation": "Vellore Institute of Technology",
+    "photo_url": "",
+    "order_index": 222
+  },
+  {
+    "id": "c4abbcb4-496c-4229-9ec6-a0fa284081b8",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Narasimha Rao Alugoju",
+    "role": "",
+    "affiliation": "Peraton",
+    "photo_url": "",
+    "order_index": 223
+  },
+  {
+    "id": "b11da432-9601-4078-8927-35c7df5aff83",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Narasimha Rao Vanaparthi",
+    "role": "",
+    "affiliation": "State Street Corporation",
+    "photo_url": "",
+    "order_index": 224
+  },
+  {
+    "id": "0eb5fca8-28a3-4da1-8d6c-6714c6b3f6ca",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Naresh Dr. Kumar",
+    "role": "",
+    "affiliation": "University of Nizwa",
+    "photo_url": "",
+    "order_index": 225
+  },
+  {
+    "id": "08fa3a92-391c-48fb-a716-bcad64bbbc0f",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Nareshkumar Soundarajan",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 226
+  },
+  {
+    "id": "d540a9c8-ff1d-4072-a27c-712f18ef862f",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Natarajan K",
+    "role": "",
+    "affiliation": "CHRIST (Deemed to be University)",
+    "photo_url": "",
+    "order_index": 227
+  },
+  {
+    "id": "aea00a14-e730-4450-af43-cde1f80a9b92",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Naveen Kumar",
+    "role": "",
+    "affiliation": "Chandigarh University, Mohali",
+    "photo_url": "",
+    "order_index": 228
+  },
+  {
+    "id": "a4cf81d0-c2af-4534-8b11-fc286758e9f4",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Nebojsa Bacanin",
+    "role": "",
+    "affiliation": "Singidunum University",
+    "photo_url": "",
+    "order_index": 229
+  },
+  {
+    "id": "72d62419-3279-4d5c-a02f-6d4f1c9f9be0",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Neeraj Aggarwal",
+    "role": "",
+    "affiliation": "Infosys Limited",
+    "photo_url": "",
+    "order_index": 230
+  },
+  {
+    "id": "bc6837be-efc0-4de5-9240-dc2589587430",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Nikhat Fatma Mumtaz Husain Shaikh",
+    "role": "",
+    "affiliation": "Sardar Patel Institute of Technology, Andheri",
+    "photo_url": "",
+    "order_index": 231
+  },
+  {
+    "id": "98ae339a-d351-488a-abf8-4762437b9637",
+    "category_id": "technical-and-advisory-committee",
+    "name": "NIKHIL SHARMA",
+    "role": "",
+    "affiliation": "Delhi Technological University Govt of NCT of Delhi",
+    "photo_url": "",
+    "order_index": 232
+  },
+  {
+    "id": "62c5a507-b6f7-461f-ab57-f4035f2031b3",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Nikita Kothari",
+    "role": "",
+    "affiliation": "Salesforce Inc",
+    "photo_url": "",
+    "order_index": 233
+  },
+  {
+    "id": "ebb3b4af-de09-4aee-add7-99df1f97b585",
+    "category_id": "technical-and-advisory-committee",
+    "name": "NIRMALA DEVI M",
+    "role": "",
+    "affiliation": "THIAGARAJAR COLLEGE OF ENGINEERING",
+    "photo_url": "",
+    "order_index": 234
+  },
+  {
+    "id": "cf9f6213-3808-4797-8f8f-9a7f7d761f48",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Nishant Jain",
+    "role": "",
+    "affiliation": "Apple Inc",
+    "photo_url": "",
+    "order_index": 235
+  },
+  {
+    "id": "9b0a6935-8f8d-4c80-b52f-ac53cac3ac23",
+    "category_id": "technical-and-advisory-committee",
+    "name": "NIVETHA S",
+    "role": "",
+    "affiliation": "PERIYAR UNIVERSITY",
+    "photo_url": "",
+    "order_index": 236
+  },
+  {
+    "id": "512d66c2-de46-46a8-bc62-6da20afd2141",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Omprakash Og Gurrapu",
+    "role": "",
+    "affiliation": "Volvo",
+    "photo_url": "",
+    "order_index": 237
+  },
+  {
+    "id": "8bfb3cd0-7827-47a2-9ded-bcf9de9d07bf",
+    "category_id": "technical-and-advisory-committee",
+    "name": "P Anjaneyulu",
+    "role": "",
+    "affiliation": "Aditya Institute of Technology and Management",
+    "photo_url": "",
+    "order_index": 238
+  },
+  {
+    "id": "b0802e89-ca98-472d-98a1-e705bbddb5f0",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Pallavi Reddy ReddyGari",
+    "role": "",
+    "affiliation": "G.Narayanamma Institute of Technology and Science For Women",
+    "photo_url": "",
+    "order_index": 239
+  },
+  {
+    "id": "2bcf4108-3798-43ef-9e50-7d354ea48b65",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Panneer Selvam Viswanathan",
+    "role": "",
+    "affiliation": "Red Oak Technologies, Inc.",
+    "photo_url": "",
+    "order_index": 240
+  },
+  {
+    "id": "9734ff11-5d71-4197-ba34-5c42a4e84aa3",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Pape Elhadji Abdoulaye gueye",
+    "role": "",
+    "affiliation": "Alioune Diop University of Bambey",
+    "photo_url": "",
+    "order_index": 241
+  },
+  {
+    "id": "85f38cc8-152a-4f2a-a549-5b48408a3cad",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Pavan M",
+    "role": "",
+    "affiliation": "Jain University",
+    "photo_url": "",
+    "order_index": 242
+  },
+  {
+    "id": "12202279-3770-45c1-ac7d-3b39ef1c211f",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Pavlo Maruschak",
+    "role": "",
+    "affiliation": "Ternopil National Ivan Puluj Technical University",
+    "photo_url": "",
+    "order_index": 243
+  },
+  {
+    "id": "16f3a106-63fd-4c7c-b85a-ff9d8f3e9dc7",
+    "category_id": "technical-and-advisory-committee",
+    "name": "pemmadi sravana lakshmi",
+    "role": "",
+    "affiliation": "Vignan institute of information technology",
+    "photo_url": "",
+    "order_index": 244
+  },
+  {
+    "id": "7b50aef1-5e0c-4bdd-9b79-5a50c36cdc4e",
+    "category_id": "technical-and-advisory-committee",
+    "name": "PK Verma",
+    "role": "",
+    "affiliation": "Rajkiya Engineering College, Sonbhadra (UP)",
+    "photo_url": "",
+    "order_index": 245
+  },
+  {
+    "id": "0113441d-5c37-4263-a66e-5e4a51f6f5cd",
+    "category_id": "technical-and-advisory-committee",
+    "name": "POOJA CHATURVEDI",
+    "role": "",
+    "affiliation": "Institute of Technology Nirma University",
+    "photo_url": "",
+    "order_index": 246
+  },
+  {
+    "id": "8760c05f-b08d-4370-9772-a68403f07964",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Pooja Tejura",
+    "role": "",
+    "affiliation": "Walmart Global Tech",
+    "photo_url": "",
+    "order_index": 247
+  },
+  {
+    "id": "9fb85400-efa0-4f12-935f-5bcf93808f97",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Porkodi S",
+    "role": "",
+    "affiliation": "Vellore Institute of Technology",
+    "photo_url": "",
+    "order_index": 248
+  },
+  {
+    "id": "a39173e5-939e-4675-bd4b-326d2a601f76",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Pr. Aziz HANTEM",
+    "role": "",
+    "affiliation": "Ibn Zohr University",
+    "photo_url": "",
+    "order_index": 249
+  },
+  {
+    "id": "23207e50-fcb6-4f3f-82f9-552f1ffdc532",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Prachi Dr Rajarapollu",
+    "role": "",
+    "affiliation": "MIT Academy of Engineering",
+    "photo_url": "",
+    "order_index": 250
+  },
+  {
+    "id": "0bb0440e-c3d3-473e-9c0a-d7862d013a0d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Pramod Muppala",
+    "role": "",
+    "affiliation": "Bank of America",
+    "photo_url": "",
+    "order_index": 251
+  },
+  {
+    "id": "de3a2256-ab20-4d00-af07-9f726ef2c7c0",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Prashant Sharma",
+    "role": "",
+    "affiliation": "Optum ( UnitedHealth Group )",
+    "photo_url": "",
+    "order_index": 252
+  },
+  {
+    "id": "03f6d783-2af4-4358-9c8c-feb77c88d70a",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Praveen Payili",
+    "role": "",
+    "affiliation": "Horizon Soft Solutions, Inc",
+    "photo_url": "",
+    "order_index": 253
+  },
+  {
+    "id": "f9c5acef-228d-4d26-afcf-ffd360c0890f",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Prema K Veerapaneni",
+    "role": "",
+    "affiliation": "JPMorgan Chase(Contractor)",
+    "photo_url": "",
+    "order_index": 254
+  },
+  {
+    "id": "84e89f92-61e1-4676-9d50-2a1ed432eb09",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Priyanka Bharti",
+    "role": "",
+    "affiliation": "REVA University",
+    "photo_url": "",
+    "order_index": 255
+  },
+  {
+    "id": "30b72174-3f9a-4b98-b246-c8cadfc5ba58",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Prof. (Dr.) Shipra Arora",
+    "role": "",
+    "affiliation": "DPG DEGREE COLLEGE, GURUGRAM",
+    "photo_url": "",
+    "order_index": 256
+  },
+  {
+    "id": "8a2f73f0-d0d1-4b9b-b02d-b38274a72b9d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Prof. K Thamizhmaran",
+    "role": "",
+    "affiliation": "GCE, Bodinayakkanur (deputed from Annamalai University)",
+    "photo_url": "",
+    "order_index": 257
+  },
+  {
+    "id": "b9375514-ce70-4d63-8020-ba9d82a7ffb8",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Prof. Venkata Subrahmanyam Vampugani",
+    "role": "",
+    "affiliation": "School of Computer and Information Sciences, Indira Gandhi National Open University (IGNOU)",
+    "photo_url": "",
+    "order_index": 258
+  },
+  {
+    "id": "e25ba2ff-4acd-4572-bdd0-c21a6b7cfb58",
+    "category_id": "technical-and-advisory-committee",
+    "name": "PRUDHVI UPPALURI",
+    "role": "",
+    "affiliation": "Liveramp",
+    "photo_url": "",
+    "order_index": 259
+  },
+  {
+    "id": "3e633d6a-ab27-40cc-9cb3-25240eae386d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Puneet Kumar Himthani",
+    "role": "",
+    "affiliation": "MANIT, Bhopal",
+    "photo_url": "",
+    "order_index": 260
+  },
+  {
+    "id": "e1f7f3cf-19fb-4161-8237-b62b25400e68",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Punidha A Angusamy",
+    "role": "",
+    "affiliation": "KPR Institute of Engineering and Technology",
+    "photo_url": "",
+    "order_index": 261
+  },
+  {
+    "id": "a07e1ad3-bdde-4e7e-9b44-9cbc568c8ac9",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Rahul Ranjan",
+    "role": "",
+    "affiliation": "SAP Labs",
+    "photo_url": "",
+    "order_index": 262
+  },
+  {
+    "id": "cdf7bd2f-ccc7-43ea-b23b-b066b2b4b8cf",
+    "category_id": "technical-and-advisory-committee",
+    "name": "RAJAVEL V",
+    "role": "",
+    "affiliation": "Mepco Schlenk Engineering College Sivakasi",
+    "photo_url": "",
+    "order_index": 263
+  },
+  {
+    "id": "1902e56d-30ca-4568-8ef0-2b37b19e761e",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Rajeev Arora",
+    "role": "",
+    "affiliation": "Nicklaus Children s Hospital",
+    "photo_url": "",
+    "order_index": 264
+  },
+  {
+    "id": "502ab0fb-7e09-4fb0-b79b-7f550580ab80",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Rajesh Tanti",
+    "role": "",
+    "affiliation": "ITM University",
+    "photo_url": "",
+    "order_index": 265
+  },
+  {
+    "id": "c509f3ff-a244-417d-a4fe-f76b4e183196",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Rajesh Kumar Butteddi",
+    "role": "",
+    "affiliation": "Microsoft Corporation",
+    "photo_url": "",
+    "order_index": 266
+  },
+  {
+    "id": "d8bd8a19-1074-4951-97c7-b96e0ee62b63",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Rajinder Vir",
+    "role": "",
+    "affiliation": "Lovely Professional University",
+    "photo_url": "",
+    "order_index": 267
+  },
+  {
+    "id": "1b5792b7-0399-42e6-8ac7-24eb82f111c9",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Rajkishur Mudoi",
+    "role": "",
+    "affiliation": "North-Eastern Hill University",
+    "photo_url": "",
+    "order_index": 268
+  },
+  {
+    "id": "130eb646-6927-4883-a99f-199b704dd694",
+    "category_id": "technical-and-advisory-committee",
+    "name": "RAKESH MANILAL PATEL",
+    "role": "",
+    "affiliation": "d. Department of Mathematics, Gujarat Arts & Science College, Ahmedabad, Gujarat",
+    "photo_url": "",
+    "order_index": 269
+  },
+  {
+    "id": "41becdf7-1faa-4f8b-a3a4-4808302bd1e6",
+    "category_id": "technical-and-advisory-committee",
+    "name": "ram sekhar bodala",
+    "role": "",
+    "affiliation": "AMTRAK",
+    "photo_url": "",
+    "order_index": 270
+  },
+  {
+    "id": "f8d8ca7d-ed9b-4591-aaf8-6cf529b0582a",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ramadile I Moletsane",
+    "role": "",
+    "affiliation": "Vaal Universuty of Technology",
+    "photo_url": "",
+    "order_index": 271
+  },
+  {
+    "id": "b2a2757e-5c90-4ece-b53f-6ef6a4987366",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ramesh Kumar Ramu",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 272
+  },
+  {
+    "id": "342165c8-9a2c-4999-b391-6be60d1fec4d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ramreddy Meka",
+    "role": "",
+    "affiliation": "Fresenius Medical Care",
+    "photo_url": "",
+    "order_index": 273
+  },
+  {
+    "id": "bc4cd51e-4052-4439-889b-1b052f37be9d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "RAMVISWESHVAR PRABAKARAN",
+    "role": "",
+    "affiliation": "BENNETT UNIVERSITY",
+    "photo_url": "",
+    "order_index": 274
+  },
+  {
+    "id": "f40ef5d3-19d5-4522-b048-da3a0e866443",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Raul Campilho",
+    "role": "",
+    "affiliation": "INEGI",
+    "photo_url": "",
+    "order_index": 275
+  },
+  {
+    "id": "d55221bb-c8a4-4619-90e1-1b6e448749d4",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ravi Kumar",
+    "role": "",
+    "affiliation": "Amazon Web Services Inc",
+    "photo_url": "",
+    "order_index": 276
+  },
+  {
+    "id": "4d074e92-3e78-4381-9061-663e1ac750cd",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ravi Theja Kambhampati",
+    "role": "",
+    "affiliation": "Sirona Medical Inc",
+    "photo_url": "",
+    "order_index": 277
+  },
+  {
+    "id": "b052c14e-96ee-4511-afd1-083de97738c8",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ravikanth Reddy Malyala",
+    "role": "",
+    "affiliation": "JPMorgan Chase",
+    "photo_url": "",
+    "order_index": 278
+  },
+  {
+    "id": "96add029-bec5-40f0-b893-64f00cc7f4ea",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Rohini v",
+    "role": "",
+    "affiliation": "CHRIST University",
+    "photo_url": "",
+    "order_index": 279
+  },
+  {
+    "id": "97169d22-bcb1-4c92-88a4-c2b1913cadf1",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Rohit Sharma",
+    "role": "",
+    "affiliation": "Informatica LLC",
+    "photo_url": "",
+    "order_index": 280
+  },
+  {
+    "id": "b7a06bf0-4a79-4183-bfbf-978fff0883e6",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Rohith Vangalla",
+    "role": "",
+    "affiliation": "Optum Services, Inc",
+    "photo_url": "",
+    "order_index": 281
+  },
+  {
+    "id": "3562897b-d520-4fd4-afed-baa0a3aca609",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sairaj Kommera",
+    "role": "",
+    "affiliation": "JP Morgan Chase",
+    "photo_url": "",
+    "order_index": 282
+  },
+  {
+    "id": "8a330b16-24f3-4978-b277-cbec7cb4e9b0",
+    "category_id": "technical-and-advisory-committee",
+    "name": "SAMPATH KUMAR MUCHERLA",
+    "role": "",
+    "affiliation": "ENCLOUD SERVICES LLC",
+    "photo_url": "",
+    "order_index": 283
+  },
+  {
+    "id": "2a3fcb6a-54fe-4fb4-a75e-682299dbe4c7",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sampath Kumar Mucherla",
+    "role": "",
+    "affiliation": "eNcloud Services LLC",
+    "photo_url": "",
+    "order_index": 284
+  },
+  {
+    "id": "f2d1cee1-cf9b-45e6-bbbb-c4d2c305af0d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sandeep Shivam",
+    "role": "",
+    "affiliation": "Tavant",
+    "photo_url": "",
+    "order_index": 285
+  },
+  {
+    "id": "c5f2f953-5cac-4eba-b3f3-18ae5bfbef27",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sandeep Bharadwaj Mannapur",
+    "role": "",
+    "affiliation": "ServiceNow",
+    "photo_url": "",
+    "order_index": 286
+  },
+  {
+    "id": "db74a187-0b15-4fce-948c-92f7c82902ec",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sandip J. Gami",
+    "role": "",
+    "affiliation": "Marriott International, Inc.",
+    "photo_url": "",
+    "order_index": 287
+  },
+  {
+    "id": "c348d0d2-ef59-4bea-bcc5-0be123902dbe",
+    "category_id": "technical-and-advisory-committee",
+    "name": "SANGEETA MANGESH",
+    "role": "",
+    "affiliation": "Dronacharya Group of Institutions, Greater Noida",
+    "photo_url": "",
+    "order_index": 288
+  },
+  {
+    "id": "29f6d425-bc20-42b0-b43f-49fc8e155de6",
+    "category_id": "technical-and-advisory-committee",
+    "name": "SANTHOSH KUMAR ANCHOORI",
+    "role": "",
+    "affiliation": "Chime Financials",
+    "photo_url": "",
+    "order_index": 289
+  },
+  {
+    "id": "68097971-7dea-401c-9210-b5c15b772afb",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sarat Kiran Andhavarapu",
+    "role": "",
+    "affiliation": "Apple Inc",
+    "photo_url": "",
+    "order_index": 290
+  },
+  {
+    "id": "dc149371-7fcc-4dc0-b999-9ea1e1b16864",
+    "category_id": "technical-and-advisory-committee",
+    "name": "SASANK SAI KANDIMALLA",
+    "role": "",
+    "affiliation": "Dhanekula Institute of Engineering and technology",
+    "photo_url": "",
+    "order_index": 291
+  },
+  {
+    "id": "77f3407a-1427-41d9-a24a-d48577d85171",
+    "category_id": "technical-and-advisory-committee",
+    "name": "SATHEESH KUMAR NENDRAMBAKA",
+    "role": "",
+    "affiliation": "NIKE Inc",
+    "photo_url": "",
+    "order_index": 292
+  },
+  {
+    "id": "ad829798-c51b-4086-824f-6aa6b605778c",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Satya Sukumar Makkapati",
+    "role": "",
+    "affiliation": "Acharya Nagarjuna University",
+    "photo_url": "",
+    "order_index": 293
+  },
+  {
+    "id": "d3a64a70-b7d6-4115-970a-1831e5b2395e",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Satyanarayana Varma Gadiraju",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 294
+  },
+  {
+    "id": "f9c5ea5a-8257-4627-9f8c-493dbca6958b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Saurabh Garg",
+    "role": "",
+    "affiliation": "Ernst & Young US LLP",
+    "photo_url": "",
+    "order_index": 295
+  },
+  {
+    "id": "73e7dc64-39b5-4570-9014-092dfc8fd1e9",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Saurabh Yadav",
+    "role": "",
+    "affiliation": "Amazon Web Services (AWS)",
+    "photo_url": "",
+    "order_index": 296
+  },
+  {
+    "id": "4f6bfda6-402b-4835-9f9e-3be1bed94c94",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Savita R Bhosale",
+    "role": "",
+    "affiliation": "Ramrao Adik Institute of Technology",
+    "photo_url": "",
+    "order_index": 297
+  },
+  {
+    "id": "2243cc89-b31c-4945-b15b-ac4242d99779",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sekhar Chittala",
+    "role": "",
+    "affiliation": "SALESFORCE INC",
+    "photo_url": "",
+    "order_index": 298
+  },
+  {
+    "id": "fbdd23bd-ca6d-4aab-b169-7c54e08cae7b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "SESHA KIRAN GONABOYINA",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 299
+  },
+  {
+    "id": "4642b9fa-d256-44a9-b239-95f05af96841",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Seshendranath Balla Venkata",
+    "role": "",
+    "affiliation": "Comcast Cable",
+    "photo_url": "",
+    "order_index": 300
+  },
+  {
+    "id": "38fcdd6c-e4ec-4d96-b62b-636fbd2774c2",
+    "category_id": "technical-and-advisory-committee",
+    "name": "SHAHNAWAZ KHAN",
+    "role": "",
+    "affiliation": "GBTG US LLC",
+    "photo_url": "",
+    "order_index": 301
+  },
+  {
+    "id": "3414fcf7-bb9f-42dd-8787-c7cb7691b5a5",
+    "category_id": "technical-and-advisory-committee",
+    "name": "SHASHANK GUPTA",
+    "role": "",
+    "affiliation": "Dr. B R Ambedkar National Institute of Technology, Jalandhar",
+    "photo_url": "",
+    "order_index": 302
+  },
+  {
+    "id": "14cd718d-64eb-4671-ae14-f3ac9be87ae2",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Shashank Reddy Beeravelly",
+    "role": "",
+    "affiliation": "WAL-MART ASSOCIATES INC",
+    "photo_url": "",
+    "order_index": 303
+  },
+  {
+    "id": "bd6727e5-26df-43c4-96d3-8c6e21e27e91",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sheetal S Shevkari",
+    "role": "",
+    "affiliation": "M.I.T ACSC,Alandi",
+    "photo_url": "",
+    "order_index": 304
+  },
+  {
+    "id": "760c53a0-97a3-408c-8ab3-1efd3c8444df",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Shrinwantu Raha",
+    "role": "",
+    "affiliation": "BHAIRAB GANGULY COLLEGE",
+    "photo_url": "",
+    "order_index": 305
+  },
+  {
+    "id": "e9a45149-695c-4d63-b8b5-3fb1b2e2da8b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sinchan Banerjee",
+    "role": "",
+    "affiliation": "IEEE",
+    "photo_url": "",
+    "order_index": 306
+  },
+  {
+    "id": "6acd3f36-79d6-47b5-a4b5-284b29ba4de8",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sindhura K",
+    "role": "",
+    "affiliation": "MEASI Institute of Management",
+    "photo_url": "",
+    "order_index": 307
+  },
+  {
+    "id": "82a2f1ad-d047-4328-bd63-e1ea73da7ef9",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sitaram Srivatsavai",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 308
+  },
+  {
+    "id": "297190ff-9296-4a63-8a00-f4658abb0b01",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Somnath Banerjee",
+    "role": "",
+    "affiliation": "Elevance Health",
+    "photo_url": "",
+    "order_index": 309
+  },
+  {
+    "id": "d2b8a1e7-0534-416a-ac1f-7eba5958aefc",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sourabh Singh",
+    "role": "",
+    "affiliation": "Lakshmi Narain College of Technology",
+    "photo_url": "",
+    "order_index": 310
+  },
+  {
+    "id": "5f7bec7e-4cfa-4a2a-9bc0-328f19efe5a9",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Spandan Brahmbhatt",
+    "role": "",
+    "affiliation": "Akamai Technologies Ltd",
+    "photo_url": "",
+    "order_index": 311
+  },
+  {
+    "id": "8842eb0d-1679-4820-8bd8-906513664753",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sreejith Sreekandan Nair",
+    "role": "",
+    "affiliation": "JPMorgan and Chase",
+    "photo_url": "",
+    "order_index": 312
+  },
+  {
+    "id": "db6a7fc0-dd76-438b-a756-97fa356002e3",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sreenivas Reddy Sagili",
+    "role": "",
+    "affiliation": "Rochester Institute Of Technology",
+    "photo_url": "",
+    "order_index": 313
+  },
+  {
+    "id": "b03ee2cd-9b05-4ad9-9bfa-f7d2dc894523",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Srihari Kumar Pendyala",
+    "role": "",
+    "affiliation": "T-mobile Inc",
+    "photo_url": "",
+    "order_index": 314
+  },
+  {
+    "id": "6c2e62e4-b11c-4e32-a9c2-bc78258e3c28",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sriharsha Anand Pushkala",
+    "role": "",
+    "affiliation": "Atlanticus",
+    "photo_url": "",
+    "order_index": 315
+  },
+  {
+    "id": "b542953f-3dd6-473f-977b-f3633f084f3a",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Srikanth Perla",
+    "role": "",
+    "affiliation": "Wimington University",
+    "photo_url": "",
+    "order_index": 316
+  },
+  {
+    "id": "f3157b25-10a2-4180-918c-4a22c69b907c",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Srinagesh Ayyagari",
+    "role": "",
+    "affiliation": "RVR & JC College of Engineering",
+    "photo_url": "",
+    "order_index": 317
+  },
+  {
+    "id": "69f7e83b-ba45-491e-a028-af9ccdb33609",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Srinivas Chippagiri",
+    "role": "",
+    "affiliation": "University of Utah",
+    "photo_url": "",
+    "order_index": 318
+  },
+  {
+    "id": "3f008d13-57c0-42e6-8b81-a1fca41f2c20",
+    "category_id": "technical-and-advisory-committee",
+    "name": "SRIRAMPRABHU RAJENDRAN",
+    "role": "",
+    "affiliation": "IEEE",
+    "photo_url": "",
+    "order_index": 319
+  },
+  {
+    "id": "5458f305-4242-4df8-a909-823fdf1dbdb2",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Suganthi J",
+    "role": "",
+    "affiliation": "christ (Deemed to be) University",
+    "photo_url": "",
+    "order_index": 320
+  },
+  {
+    "id": "87572a4a-ce58-4cd6-ada0-1a99b055aaac",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Suhas Malempati",
+    "role": "",
+    "affiliation": "The Cato Corporation",
+    "photo_url": "",
+    "order_index": 321
+  },
+  {
+    "id": "7b1c02e9-20f2-4e01-b6bd-c58c68bb87c1",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sukhpreet Singh",
+    "role": "",
+    "affiliation": "Guru Kashi University",
+    "photo_url": "",
+    "order_index": 322
+  },
+  {
+    "id": "18205ef9-7f2f-4dc8-a6dc-e517d045dbac",
+    "category_id": "technical-and-advisory-committee",
+    "name": "SUNAYANA v JADHAV",
+    "role": "",
+    "affiliation": "KJSCE",
+    "photo_url": "",
+    "order_index": 323
+  },
+  {
+    "id": "8c57a783-e6d3-47a4-87f3-2d5bf0b5cb34",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sunayana Kundan Shivthare",
+    "role": "",
+    "affiliation": "MIT Arts, Commerce, and Science College, Alandi(D), Pune, Maharashtra",
+    "photo_url": "",
+    "order_index": 324
+  },
+  {
+    "id": "9f924d32-89a9-4a76-ac26-9abaf20f85be",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sunil Netra",
+    "role": "",
+    "affiliation": "FINRA",
+    "photo_url": "",
+    "order_index": 325
+  },
+  {
+    "id": "d1fe8815-e184-4735-ade8-51619f2fc50b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Suresh Vakkalanka",
+    "role": "",
+    "affiliation": "Meta Platforms Inc",
+    "photo_url": "",
+    "order_index": 326
+  },
+  {
+    "id": "4933dc63-d4f5-497d-9455-7a1f022cd6b5",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sureshkumar Somayajula",
+    "role": "",
+    "affiliation": "Long View Systems",
+    "photo_url": "",
+    "order_index": 327
+  },
+  {
+    "id": "4b8d8d71-af7d-44df-b072-5cc1015b63dd",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sushma Kukkadapu",
+    "role": "",
+    "affiliation": "Walmart",
+    "photo_url": "",
+    "order_index": 328
+  },
+  {
+    "id": "0e00f900-e004-4cc1-8fee-cce892e2cc61",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Swathi Suddala",
+    "role": "",
+    "affiliation": "SP Teks INC",
+    "photo_url": "",
+    "order_index": 329
+  },
+  {
+    "id": "40132306-51b4-4b78-9805-2b646f102295",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Swati Vishnoi",
+    "role": "",
+    "affiliation": "Banasthali Vidyapith",
+    "photo_url": "",
+    "order_index": 330
+  },
+  {
+    "id": "5ce8e29e-75d4-4ad8-8099-a90932d99c17",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Swimpy Pahuja",
+    "role": "",
+    "affiliation": "REVA University, Bengaluru",
+    "photo_url": "",
+    "order_index": 331
+  },
+  {
+    "id": "e9c55048-49db-41e0-9ab8-cffdb5b65fb6",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Syed Wajahat Abbas Rizvi",
+    "role": "",
+    "affiliation": "Amity University Uttar Pradesh",
+    "photo_url": "",
+    "order_index": 332
+  },
+  {
+    "id": "31f4889c-d706-4ef8-ae93-24c3dc4cacab",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Tejas Pravinbhai Patel",
+    "role": "",
+    "affiliation": "Independent Researcher, IEEE",
+    "photo_url": "",
+    "order_index": 333
+  },
+  {
+    "id": "0580f008-2d90-42c2-8729-32f5a182947a",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Tejinder Kaur",
+    "role": "",
+    "affiliation": "Chandigarh university",
+    "photo_url": "",
+    "order_index": 334
+  },
+  {
+    "id": "58b5e384-f775-48f9-acd3-65923e45e88c",
+    "category_id": "technical-and-advisory-committee",
+    "name": "TEJINDER kaur",
+    "role": "",
+    "affiliation": "Massachusetts university",
+    "photo_url": "",
+    "order_index": 335
+  },
+  {
+    "id": "3fb49079-67d8-4976-8f6b-52da2a4d4c6a",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Tenny Enoch Devadas Chandrasegar",
+    "role": "",
+    "affiliation": "Achieve",
+    "photo_url": "",
+    "order_index": 336
+  },
+  {
+    "id": "2d57bb87-d048-4951-9f17-5944d888f3ed",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Thangavel Murugan",
+    "role": "",
+    "affiliation": "United Arab Emirates University",
+    "photo_url": "",
+    "order_index": 337
+  },
+  {
+    "id": "2a186c7c-6856-4bfe-8561-9fa0ef44586d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "UMA JOTHI",
+    "role": "",
+    "affiliation": "AMRITA VISHWA VIDYAPEETHAM",
+    "photo_url": "",
+    "order_index": 338
+  },
+  {
+    "id": "3e137706-1358-411d-9d26-2ab57b7995fa",
+    "category_id": "technical-and-advisory-committee",
+    "name": "UMESH PAL",
+    "role": "",
+    "affiliation": "Haldia Institute of Technology",
+    "photo_url": "",
+    "order_index": 339
+  },
+  {
+    "id": "58566e11-2454-435a-8328-4939efd1641a",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Uttam Kumar",
+    "role": "",
+    "affiliation": "American Eagle Outfitters",
+    "photo_url": "",
+    "order_index": 340
+  },
+  {
+    "id": "8bb8fa24-fc21-4ed9-9565-9df4a862b525",
+    "category_id": "technical-and-advisory-committee",
+    "name": "v Srinivasa rao",
+    "role": "",
+    "affiliation": "shri vishnu engineering college for women",
+    "photo_url": "",
+    "order_index": 341
+  },
+  {
+    "id": "314ccaba-2026-4055-9a9c-980b4f430cbf",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Vaibhav P Vasani",
+    "role": "",
+    "affiliation": "K. J. Somaiya School of Engineering, Somaiya Vidyavihar University",
+    "photo_url": "",
+    "order_index": 342
+  },
+  {
+    "id": "2ca8124a-2146-4385-8f89-37cffb39bd26",
+    "category_id": "technical-and-advisory-committee",
+    "name": "vandana kollati",
+    "role": "",
+    "affiliation": "capgemini america inc",
+    "photo_url": "",
+    "order_index": 343
+  },
+  {
+    "id": "46000820-1944-477f-99a1-33d37d7ed457",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Varun Joshi",
+    "role": "",
+    "affiliation": "IEEE",
+    "photo_url": "",
+    "order_index": 344
+  },
+  {
+    "id": "9b3ab3e7-f212-423c-ad8e-d14e658b36e4",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Varun Tamminedi",
+    "role": "",
+    "affiliation": "NVIDIA",
+    "photo_url": "",
+    "order_index": 345
+  },
+  {
+    "id": "210befdb-47c8-4600-a64b-89c8edd9a541",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Vedant Agarwal",
+    "role": "",
+    "affiliation": "Walmart Associates Inc",
+    "photo_url": "",
+    "order_index": 346
+  },
+  {
+    "id": "d0ef7159-a2ca-4b02-86db-1e3fd3c1791b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Veera Venkata Ramana Murthy Bokka",
+    "role": "",
+    "affiliation": "Gensis 10",
+    "photo_url": "",
+    "order_index": 347
+  },
+  {
+    "id": "ddcbbb70-40fb-408c-b91e-664c8e95164b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Venkata Krishna Reddy Kovvuri",
+    "role": "",
+    "affiliation": "KEEN INFO TEK INC.",
+    "photo_url": "",
+    "order_index": 348
+  },
+  {
+    "id": "b1697354-da3a-4598-846b-801a114687c6",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Venkata Nagendra Kumar Kundavaram",
+    "role": "",
+    "affiliation": "GOODWILL EASTER SEALS MINNESOTA",
+    "photo_url": "",
+    "order_index": 349
+  },
+  {
+    "id": "51a3f9a4-3893-4169-adb7-2cb12718f5d9",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Venkata Raja Ravi Kumar Gelle",
+    "role": "",
+    "affiliation": "Ikonsys",
+    "photo_url": "",
+    "order_index": 350
+  },
+  {
+    "id": "a45c933a-2f6f-4b21-a8fa-c93d43078b4c",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Venkata Rajesh Krishna Adapa",
+    "role": "",
+    "affiliation": "Idexcel Inc",
+    "photo_url": "",
+    "order_index": 351
+  },
+  {
+    "id": "46b26e92-4aaa-49a1-8c13-df462de14292",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Venkata Reddy Mulam",
+    "role": "",
+    "affiliation": "MIO Partners Inc.",
+    "photo_url": "",
+    "order_index": 352
+  },
+  {
+    "id": "0982f2a8-323d-4412-873d-132e9a85072a",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Vigneshwaran Jagadeesan Pugazhenthi",
+    "role": "",
+    "affiliation": "IEEE",
+    "photo_url": "",
+    "order_index": 353
+  },
+  {
+    "id": "61a38f11-74f8-4a98-aaf0-510371999eda",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Vijayakumar Venganti",
+    "role": "",
+    "affiliation": "Cisco Systems, Inc.",
+    "photo_url": "",
+    "order_index": 354
+  },
+  {
+    "id": "7176665b-bd33-41bd-8d54-81c59119ce19",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Vinay Vasanth",
+    "role": "",
+    "affiliation": "The Home Depot",
+    "photo_url": "",
+    "order_index": 355
+  },
+  {
+    "id": "b871941f-7fff-4cd5-bcf5-de483e79a302",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Vinoth Punniyamoorthy",
+    "role": "",
+    "affiliation": "JPMorgan Chase",
+    "photo_url": "",
+    "order_index": 356
+  },
+  {
+    "id": "a374be9b-e818-4aa7-b9bd-19c60ae0e50b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Vipin Kalra",
+    "role": "",
+    "affiliation": "Docusign Inc",
+    "photo_url": "",
+    "order_index": 357
+  },
+  {
+    "id": "71ba4a4b-352f-49a2-8a97-11fd9b319e75",
+    "category_id": "technical-and-advisory-committee",
+    "name": "vipin kumar chaudhary",
+    "role": "",
+    "affiliation": "Galgotias College of Engineering and Technology",
+    "photo_url": "",
+    "order_index": 358
+  },
+  {
+    "id": "edd0594e-cc89-4d51-a54d-d59b531e73a5",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Viralkumar Ahire",
+    "role": "",
+    "affiliation": "Adobe Inc",
+    "photo_url": "",
+    "order_index": 359
+  },
+  {
+    "id": "91872e3b-5aec-4198-8e6d-dfd644c5b4b4",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Vishnu Ramineni",
+    "role": "",
+    "affiliation": "Albertsons Companies",
+    "photo_url": "",
+    "order_index": 360
+  },
+  {
+    "id": "e125b4d0-a3b0-4bef-b67e-fc5f83669a89",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Vishnu Vardhan P",
+    "role": "",
+    "affiliation": "SRM University AP",
+    "photo_url": "",
+    "order_index": 361
+  },
+  {
+    "id": "15156343-121b-4860-9fa9-119cb5b9aa99",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Shiju George",
+    "role": "",
+    "affiliation": "Christ University",
+    "photo_url": "",
+    "order_index": 362
+  },
+  {
+    "id": "ec174dcc-fde7-4103-8fa4-61c0e838bcf5",
+    "category_id": "technical-and-advisory-committee",
+    "name": "ALOKA NATHA",
+    "role": "",
+    "affiliation": "C V RAMAN GLOBAL UNIVERSITY",
+    "photo_url": "",
+    "order_index": 363
+  },
+  {
+    "id": "a5187ee8-24cb-471c-a9e2-9a8ce605006d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "AMIT DUTTA",
+    "role": "",
+    "affiliation": "Assam Don Bosco University",
+    "photo_url": "",
+    "order_index": 364
+  },
+  {
+    "id": "28d04dfb-bec5-4bc1-b991-4be2db5e00c8",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Anand Kumar Vedantham",
+    "role": "",
+    "affiliation": "UST",
+    "photo_url": "",
+    "order_index": 365
+  },
+  {
+    "id": "ab9190b3-5744-4ce7-98fb-3d7e7964ebab",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Anbarasu Aladiyan",
+    "role": "",
+    "affiliation": "Compunnel, Inc.",
+    "photo_url": "",
+    "order_index": 366
+  },
+  {
+    "id": "6e471522-6013-439e-9650-0f8c0533e7e6",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Aniruddh Tiwari",
+    "role": "",
+    "affiliation": "GSSR Inc",
+    "photo_url": "",
+    "order_index": 367
+  },
+  {
+    "id": "d3fd039a-37e7-4fa0-895e-5442457fbf3b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Anita Choudhary",
+    "role": "",
+    "affiliation": "Sri Karan Narendra Agriculture University, Jobner- Jaipur",
+    "photo_url": "",
+    "order_index": 368
+  },
+  {
+    "id": "fe2accb2-ef68-4425-ac01-ba7ccedc99c9",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Anurag Kumar",
+    "role": "",
+    "affiliation": "Cisco Inc",
+    "photo_url": "",
+    "order_index": 369
+  },
+  {
+    "id": "b4d38073-b24e-4f33-94c1-43de613c7b17",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dipak Dabhi",
+    "role": "",
+    "affiliation": "Gujarat Technological University",
+    "photo_url": "",
+    "order_index": 370
+  },
+  {
+    "id": "ed4e780d-5d9b-4149-9bf8-b1f224a103b7",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr Kavita M Kelkar",
+    "role": "",
+    "affiliation": "K J Somaiya College of Engineering",
+    "photo_url": "",
+    "order_index": 371
+  },
+  {
+    "id": "dd3b73f9-02db-4f30-8810-272bca29bd90",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr P RIZWAN AHMED",
+    "role": "",
+    "affiliation": "Mazharul Uloom College Ambur Tamil Nadu",
+    "photo_url": "",
+    "order_index": 372
+  },
+  {
+    "id": "068a9fe4-978b-4b21-a9be-add00a95a32c",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Gobi N",
+    "role": "",
+    "affiliation": "Jain University",
+    "photo_url": "",
+    "order_index": 373
+  },
+  {
+    "id": "a38dd2f1-a0de-4aae-aca0-c53da9dca916",
+    "category_id": "technical-and-advisory-committee",
+    "name": "GOPALAKRISHNAN VENKATASUBBU",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 374
+  },
+  {
+    "id": "2a844c9a-23e7-4c4f-a252-22df501ceeaf",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Harshavardhan Yedla",
+    "role": "",
+    "affiliation": "Wipro LLC",
+    "photo_url": "",
+    "order_index": 375
+  },
+  {
+    "id": "dbd01ae7-b014-4519-8ba6-3f8745438e70",
+    "category_id": "technical-and-advisory-committee",
+    "name": "JYOTHI GUPTA",
+    "role": "",
+    "affiliation": "CHRIST UNIVERSITY",
+    "photo_url": "",
+    "order_index": 376
+  },
+  {
+    "id": "9297d791-549a-4e0f-988c-8e9ff57d07c8",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Kalyani Nakul Satone",
+    "role": "",
+    "affiliation": "SVPCET",
+    "photo_url": "",
+    "order_index": 377
+  },
+  {
+    "id": "bf00e970-122d-4ac2-8d43-75a36286046b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Karan Gupta",
+    "role": "",
+    "affiliation": "SunPower Corporation",
+    "photo_url": "",
+    "order_index": 378
+  },
+  {
+    "id": "4126d991-17c3-4276-a928-15ca44091595",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Nihal Kumar",
+    "role": "",
+    "affiliation": "Amity Centre for Artificial Intelligence, Amity University, Noida",
+    "photo_url": "",
+    "order_index": 379
+  },
+  {
+    "id": "edb3b19c-debd-47e4-a37d-a7bdf1490675",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Pranav Ravindrannair",
+    "role": "",
+    "affiliation": "Osmania University College of Engineering",
+    "photo_url": "",
+    "order_index": 380
+  },
+  {
+    "id": "dd9067dc-3399-4463-941a-2c3782075a5e",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Shinu Pushpan",
+    "role": "",
+    "affiliation": "Expedia Group",
+    "photo_url": "",
+    "order_index": 381
+  },
+  {
+    "id": "d7198412-2ac4-4281-a34c-06b092c33d4a",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Siva Krishna Jampani",
+    "role": "",
+    "affiliation": "Asurion LLC",
+    "photo_url": "",
+    "order_index": 382
+  },
+  {
+    "id": "8f3f6862-6f70-4e7e-8117-3c4b0f520e27",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Syed Zabiulla SK",
+    "role": "",
+    "affiliation": "Christ (Deemed to be ) University, Kengeri Campus, Bangalore",
+    "photo_url": "",
+    "order_index": 383
+  },
+  {
+    "id": "754d795f-214c-4ef0-879d-354cc1561db0",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Venkateswarlu Poka",
+    "role": "",
+    "affiliation": "Microsoft Corporation",
+    "photo_url": "",
+    "order_index": 384
+  },
+  {
+    "id": "907f5bd1-7a14-4ba6-bb61-21820fca4128",
+    "category_id": "technical-and-advisory-committee",
+    "name": "VISHAL VIJAY MAHALE",
+    "role": "",
+    "affiliation": "Pune Vidyarthi Griha's College of Engineering & S. S. Dhamankar Institute of Management, Nashik",
+    "photo_url": "",
+    "order_index": 385
+  },
+  {
+    "id": "1c96d931-a583-475a-a284-f1112f3a9b6c",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Aarti ...",
+    "role": "",
+    "affiliation": "Birla Institute of Technology and Science, Pilani",
+    "photo_url": "",
+    "order_index": 386
+  },
+  {
+    "id": "4532c43e-16c7-493b-a314-be8d5613a522",
+    "category_id": "technical-and-advisory-committee",
+    "name": "abhijeet dada mote",
+    "role": "",
+    "affiliation": "Independent Researcher",
+    "photo_url": "",
+    "order_index": 387
+  },
+  {
+    "id": "df4f4535-8638-40b0-8b11-46c04c8fa5de",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Abhiram reddy bommareddy",
+    "role": "",
+    "affiliation": "University of cumberlands, PHD, USA",
+    "photo_url": "",
+    "order_index": 388
+  },
+  {
+    "id": "65a07ad1-2222-4d1c-ae01-4792ee0c0382",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Abhishek Shukla",
+    "role": "",
+    "affiliation": "Syracuse University",
+    "photo_url": "",
+    "order_index": 389
+  },
+  {
+    "id": "447ced81-ee86-4c9d-b36f-3827cbac8902",
+    "category_id": "technical-and-advisory-committee",
+    "name": "ASHISH MISHRA",
+    "role": "",
+    "affiliation": "Jaypee Institute of Information Technology",
+    "photo_url": "",
+    "order_index": 390
+  },
+  {
+    "id": "e288ea72-88e2-411d-b7e9-b86c64e1b24b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dishant Banga",
+    "role": "",
+    "affiliation": "Bridgetree",
+    "photo_url": "",
+    "order_index": 391
+  },
+  {
+    "id": "2e14e450-2dab-4c71-b9f9-13238acf77a1",
+    "category_id": "technical-and-advisory-committee",
+    "name": "DR. HIRENKUMAR KUKADIYA",
+    "role": "",
+    "affiliation": "MARWADI UNIVERISTY",
+    "photo_url": "",
+    "order_index": 392
+  },
+  {
+    "id": "d051585a-cf3b-4767-b091-3b25cc07e33f",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. R. Ashok Kumar",
+    "role": "",
+    "affiliation": "BMS College of Engineering",
+    "photo_url": "",
+    "order_index": 393
+  },
+  {
+    "id": "9171ccef-e4b5-401d-a2ec-e3e86e443a1b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. VISHAL SHRIVASTAVA",
+    "role": "",
+    "affiliation": "ARYA COLLEGE OF ENGINEERING AND IT, JAIPUR",
+    "photo_url": "",
+    "order_index": 394
+  },
+  {
+    "id": "24ff97e1-7b83-48e5-8623-48c404500ec9",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ishaan Dawar",
+    "role": "",
+    "affiliation": "DIT UNIVERSITY",
+    "photo_url": "",
+    "order_index": 395
+  },
+  {
+    "id": "c3cdb17e-e9dc-4335-9729-bc54152f283d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "JAVVAJI VENKATARAO",
+    "role": "",
+    "affiliation": "SRM Institute of Science and Technology",
+    "photo_url": "",
+    "order_index": 396
+  },
+  {
+    "id": "c2e334f7-d785-4011-b33f-70acc5f28a9d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Jugnu Misal",
+    "role": "",
+    "affiliation": "Amazon Web Services",
+    "photo_url": "",
+    "order_index": 397
+  },
+  {
+    "id": "7dd8ec28-7cf4-48bc-9abe-d0eb0ba4fbd4",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ketan Sarvakar",
+    "role": "",
+    "affiliation": "Ganpat University",
+    "photo_url": "",
+    "order_index": 398
+  },
+  {
+    "id": "d1d19e7a-37a4-4774-93da-e43c17e1aa4c",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Lakshmi Ayyappan",
+    "role": "",
+    "affiliation": "Paramount",
+    "photo_url": "",
+    "order_index": 399
+  },
+  {
+    "id": "f86823ca-73bc-4d84-a763-f77ffae406b0",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Monali Chaudhary",
+    "role": "",
+    "affiliation": "Vivekanand Education Society's Institute of Technology",
+    "photo_url": "",
+    "order_index": 400
+  },
+  {
+    "id": "84319c2c-7864-4a31-b152-f19346d0660a",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Naga Satya Praveen Kumar Yadati",
+    "role": "",
+    "affiliation": "IEEE",
+    "photo_url": "",
+    "order_index": 401
+  },
+  {
+    "id": "e912ee59-f8a7-4274-b8a3-c19a36e99fbe",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Nayan Goel",
+    "role": "",
+    "affiliation": "Upgrade Inc",
+    "photo_url": "",
+    "order_index": 402
+  },
+  {
+    "id": "2dcfa591-fd93-49da-8891-63ed652d44ad",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Pankaj Kumar",
+    "role": "",
+    "affiliation": "Dr. D.Y.Patil institute of Technology, Pimpri, Pune",
+    "photo_url": "",
+    "order_index": 403
+  },
+  {
+    "id": "3fbf0a96-b248-4a07-930e-9d187848111f",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Rajkumar Sukumar",
+    "role": "",
+    "affiliation": "AT&T Services Inc.,",
+    "photo_url": "",
+    "order_index": 404
+  },
+  {
+    "id": "d6a617f1-6f46-4f27-b4d8-54ccb21826d7",
+    "category_id": "technical-and-advisory-committee",
+    "name": "S Sujatha",
+    "role": "",
+    "affiliation": "christ",
+    "photo_url": "",
+    "order_index": 405
+  },
+  {
+    "id": "3626ac6c-3e75-4b1f-b854-c0f343706a3c",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sandeep Shivam",
+    "role": "",
+    "affiliation": "Tavant",
+    "photo_url": "",
+    "order_index": 406
+  },
+  {
+    "id": "80d08562-36f9-4b66-85f9-0ffa7ace6df1",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Selva Kumar Chandrasekar",
+    "role": "",
+    "affiliation": "Thiagarajar College of Engineering",
+    "photo_url": "",
+    "order_index": 407
+  },
+  {
+    "id": "40463520-9234-4b0d-83e5-67b98b265d0b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "shiv kumar Verma",
+    "role": "",
+    "affiliation": "Sharda University",
+    "photo_url": "",
+    "order_index": 408
+  },
+  {
+    "id": "07e93dd9-a484-4662-b88c-1084cc2ed937",
+    "category_id": "technical-and-advisory-committee",
+    "name": "ShivaKrishna Deepak",
+    "role": "",
+    "affiliation": "Benchling",
+    "photo_url": "",
+    "order_index": 409
+  },
+  {
+    "id": "df02f357-58a7-4874-a468-3660af77e3b9",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sreekanth Muktevi",
+    "role": "",
+    "affiliation": "YASH Technologies Inc.",
+    "photo_url": "",
+    "order_index": 410
+  },
+  {
+    "id": "2081eae3-22fa-413e-934e-9caca46cfb34",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sridevi Palepu",
+    "role": "",
+    "affiliation": "Hyma LLC",
+    "photo_url": "",
+    "order_index": 411
+  },
+  {
+    "id": "52caf9df-e5a0-46aa-a465-af88ec9e4bc3",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Venkata Durga Ganesh Nandigam",
+    "role": "",
+    "affiliation": "Nordtstrom",
+    "photo_url": "",
+    "order_index": 412
+  },
+  {
+    "id": "10490df5-927f-4598-9e19-27ef0014ecb0",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Venkata Ramaiah Turlapati",
+    "role": "",
+    "affiliation": "IBM",
+    "photo_url": "",
+    "order_index": 413
+  },
+  {
+    "id": "c3dd7f0a-780b-41bb-8152-729c76b0cc68",
+    "category_id": "technical-and-advisory-committee",
+    "name": "VINEETA SIDDHARTH CHAUHAN",
+    "role": "",
+    "affiliation": "INDUS UNIVERSITY",
+    "photo_url": "",
+    "order_index": 414
+  },
+  {
+    "id": "71bad231-74a6-4d5b-aa5d-c12c4e930abe",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Viswaprakash Yammanur",
+    "role": "",
+    "affiliation": "PCB Apps LLC",
+    "photo_url": "",
+    "order_index": 415
+  },
+  {
+    "id": "231465ae-5a01-4ced-87b1-ce7bee8e0034",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Devesh Kumar Gupta",
+    "role": "",
+    "affiliation": "Amplitude",
+    "photo_url": "",
+    "order_index": 416
+  },
+  {
+    "id": "1fdfff18-6a3e-44e4-9a55-fff41222d6d3",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. Bimal Patel",
+    "role": "",
+    "affiliation": "KDPIT,CSPIT,CHARUSAT",
+    "photo_url": "",
+    "order_index": 417
+  },
+  {
+    "id": "0f930264-791b-4b68-a109-dce34c329099",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Alfoni K Jose",
+    "role": "",
+    "affiliation": "Dadi Institute of Engineering & Technology",
+    "photo_url": "",
+    "order_index": 418
+  },
+  {
+    "id": "03575dbf-fcb4-4d9b-a094-099215bffe10",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Anoop Sagar Pradhan",
+    "role": "",
+    "affiliation": "Oracle America Inc",
+    "photo_url": "",
+    "order_index": 419
+  },
+  {
+    "id": "8d8d036e-5a4e-47f5-888a-2a76248a73a9",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Bharath Srinivasaiah",
+    "role": "",
+    "affiliation": "Elevance Health",
+    "photo_url": "",
+    "order_index": 420
+  },
+  {
+    "id": "73035cc8-bdb3-4847-919f-e87ebc109a53",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Bhushan Vijay Inje",
+    "role": "",
+    "affiliation": "NMIMS University",
+    "photo_url": "",
+    "order_index": 421
+  },
+  {
+    "id": "c7d26291-5bb1-43a6-a729-ee93ba883b4f",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Chandrasekhar Rao Katru",
+    "role": "",
+    "affiliation": "Wells Fargo",
+    "photo_url": "",
+    "order_index": 422
+  },
+  {
+    "id": "c9810324-0589-49b6-8004-032f3f3476f1",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr DHANANJAYA REDDY",
+    "role": "",
+    "affiliation": "Government Degree College, Karvetinagaram, Andhra Pradesh",
+    "photo_url": "",
+    "order_index": 423
+  },
+  {
+    "id": "904ac602-8940-4151-8968-71bd1a874896",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. Ishaan Tamhankar",
+    "role": "",
+    "affiliation": "Vimal Tormal Poddar BCA College",
+    "photo_url": "",
+    "order_index": 424
+  },
+  {
+    "id": "e72b9319-ca9b-40f7-b36c-3802a1d41b3d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. Poli Lokeshwara Reddy",
+    "role": "",
+    "affiliation": "Anurag University, Hyderabad, Telangana",
+    "photo_url": "",
+    "order_index": 425
+  },
+  {
+    "id": "7e23b449-be16-4830-82b8-ece984a1dfc8",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. Prerna Agrawal",
+    "role": "",
+    "affiliation": "GLS University",
+    "photo_url": "",
+    "order_index": 426
+  },
+  {
+    "id": "8383014e-769d-45f4-9435-fd7dc3b8b3fe",
+    "category_id": "technical-and-advisory-committee",
+    "name": "E Ravi Kumar",
+    "role": "",
+    "affiliation": "Vardhaman College of Engineering",
+    "photo_url": "",
+    "order_index": 427
+  },
+  {
+    "id": "5d42ef90-b1f8-411c-92d2-b8652506202c",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ehab Saleh",
+    "role": "",
+    "affiliation": "Leibniz Supercomputing Centre of the Bavarian Academy of Sciences and Humanities",
+    "photo_url": "",
+    "order_index": 428
+  },
+  {
+    "id": "94af5adc-4ace-4e0e-9bdc-bc4f73a23343",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Krupa Mehta",
+    "role": "",
+    "affiliation": "FCAIT, GLS University",
+    "photo_url": "",
+    "order_index": 429
+  },
+  {
+    "id": "87c1ecf7-0d54-44ad-9de9-07ef8dace810",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Madhusudhanarao Chebrolu",
+    "role": "",
+    "affiliation": "Dynata",
+    "photo_url": "",
+    "order_index": 430
+  },
+  {
+    "id": "f5c685c2-7640-4124-96b5-5a73d2719b46",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Merin Meleet",
+    "role": "",
+    "affiliation": "RV College of Engineering",
+    "photo_url": "",
+    "order_index": 431
+  },
+  {
+    "id": "b7c79beb-a2ca-439d-9e5b-2ece6fe6ecbe",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Mohanraj Varatharaj",
+    "role": "",
+    "affiliation": "Lowe’s companies Inc.",
+    "photo_url": "",
+    "order_index": 432
+  },
+  {
+    "id": "77a81578-9742-4ab6-8a83-a45df75a6e68",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Nizar Banu P K",
+    "role": "",
+    "affiliation": "CHRIST (Deemed to be University)",
+    "photo_url": "",
+    "order_index": 433
+  },
+  {
+    "id": "e04b5f0d-0935-4935-a93b-254785ac8915",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Prakasam Venkatachalam",
+    "role": "",
+    "affiliation": "LPL Financial",
+    "photo_url": "",
+    "order_index": 434
+  },
+  {
+    "id": "384e9bcb-7a96-4af7-ac58-fd7eceb99f9d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Raja Rao Budaraju",
+    "role": "",
+    "affiliation": "Oracle",
+    "photo_url": "",
+    "order_index": 435
+  },
+  {
+    "id": "e412e1f1-8ba3-4a1c-97f7-83b48df34ff8",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ravindra Babu Karanam",
+    "role": "",
+    "affiliation": "SMBC Manubank",
+    "photo_url": "",
+    "order_index": 436
+  },
+  {
+    "id": "9eed0b2e-c0a9-47cb-bbb5-1894c2ddbe34",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sanjay R Mate",
+    "role": "",
+    "affiliation": "Government Polytechnic Daman",
+    "photo_url": "",
+    "order_index": 437
+  },
+  {
+    "id": "3b687285-b19c-40bf-a083-a8cb703722a2",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sarita Prashant Ambadekar",
+    "role": "",
+    "affiliation": "K J Somaiya Institute of Engineering and Information Technology",
+    "photo_url": "",
+    "order_index": 438
+  },
+  {
+    "id": "8d730180-5fde-4c99-9c7a-2a3d01ef8852",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Satish Reddy Budati",
+    "role": "",
+    "affiliation": "RICEFW Tech",
+    "photo_url": "",
+    "order_index": 439
+  },
+  {
+    "id": "a0fce5bf-dd94-425c-a979-fafb4a25e561",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Selvakumar Alagarsamy",
+    "role": "",
+    "affiliation": "Wellsfargo",
+    "photo_url": "",
+    "order_index": 440
+  },
+  {
+    "id": "5e6165aa-b39d-4ceb-84d0-6e87fb0ab211",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Shalini Sudarsan",
+    "role": "",
+    "affiliation": "Kindercare Learning Companies",
+    "photo_url": "",
+    "order_index": 441
+  },
+  {
+    "id": "7a08489a-8621-41ac-b477-06b8706dad5f",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sincy John",
+    "role": "",
+    "affiliation": "Christ University",
+    "photo_url": "",
+    "order_index": 442
+  },
+  {
+    "id": "3a7bd36e-2393-4fd7-bf67-ea7f0c399977",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Siva Kumar Chintham",
+    "role": "",
+    "affiliation": "LTM",
+    "photo_url": "",
+    "order_index": 443
+  },
+  {
+    "id": "1edf6a44-ec86-45ea-9a70-c9268ecff2e3",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Siva Rama Krishna Varma Bayyavarapu",
+    "role": "",
+    "affiliation": "Docusign Inc",
+    "photo_url": "",
+    "order_index": 444
+  },
+  {
+    "id": "e03e9789-4477-4db8-b887-76db7a5fc92c",
+    "category_id": "technical-and-advisory-committee",
+    "name": "srinivas maddela",
+    "role": "",
+    "affiliation": "Safety and Efficacy IT Solutions",
+    "photo_url": "",
+    "order_index": 445
+  },
+  {
+    "id": "664fec2d-8646-4d96-99b4-1b2dc4c4eba2",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Suchitra Balasubramanian",
+    "role": "",
+    "affiliation": "Sri Krishna Arts and Science College",
+    "photo_url": "",
+    "order_index": 446
+  },
+  {
+    "id": "e6da611a-2a2b-44f3-b770-8fccf0304c47",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sudhakar Reddy Narra",
+    "role": "",
+    "affiliation": "ServiceNow",
+    "photo_url": "",
+    "order_index": 447
+  },
+  {
+    "id": "10cb6cb9-f40b-422c-a188-60f1aa1b15bf",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Surabhi Sinha",
+    "role": "",
+    "affiliation": "Adobe",
+    "photo_url": "",
+    "order_index": 448
+  },
+  {
+    "id": "6dbb6dcd-4351-4d7e-a609-16141f768a68",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Anshul Bansal",
+    "role": "",
+    "affiliation": "Accenture",
+    "photo_url": "",
+    "order_index": 449
+  },
+  {
+    "id": "2b5825a4-0b68-4ed5-b789-99d58f63b23e",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Yugandhar YK Karuturi",
+    "role": "",
+    "affiliation": "SAP",
+    "photo_url": "",
+    "order_index": 450
+  },
+  {
+    "id": "047e97ac-ef69-4076-a8af-88c472c1371d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Nandakishore Leburu",
+    "role": "",
+    "affiliation": "Independent",
+    "photo_url": "",
+    "order_index": 451
+  },
+  {
+    "id": "5b64a845-82e5-4ed2-942e-65e8e767ff90",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Anil K Gupta",
+    "role": "",
+    "affiliation": "cdac",
+    "photo_url": "",
+    "order_index": 452
+  },
+  {
+    "id": "435aa395-35d4-43c5-98e0-75e98d76b7ef",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Rohit Gupta",
+    "role": "",
+    "affiliation": "TIET",
+    "photo_url": "",
+    "order_index": 453
+  },
+  {
+    "id": "ecf4f7de-45c4-4fce-91ec-50b1a5a3dfe0",
+    "category_id": "technical-and-advisory-committee",
+    "name": "JATIN JOSHI",
+    "role": "",
+    "affiliation": "U.S. Bancorp",
+    "photo_url": "",
+    "order_index": 454
+  },
+  {
+    "id": "b9e6dd8c-b008-4960-b9ab-46efdced216a",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Archana Sasi",
+    "role": "",
+    "affiliation": "JAIN (Deemed-to-be University)",
+    "photo_url": "",
+    "order_index": 455
+  },
+  {
+    "id": "f7d6b332-e6e9-4451-adb0-3c21b6855063",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Purnimanand Peram",
+    "role": "",
+    "affiliation": "Unified Tech Group Inc",
+    "photo_url": "",
+    "order_index": 456
+  },
+  {
+    "id": "7a0aafd8-2f06-47ff-8414-390c391f70f2",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Abhishek Dr Shukla",
+    "role": "",
+    "affiliation": "R D Engineering College Ghaziabad",
+    "photo_url": "",
+    "order_index": 457
+  },
+  {
+    "id": "2aa65260-7ab9-4c3c-9402-1532106aef30",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Alex Thomas Thomas",
+    "role": "",
+    "affiliation": "Saransh Inc",
+    "photo_url": "",
+    "order_index": 458
+  },
+  {
+    "id": "ca023525-151b-4a70-923b-870aef6ba163",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Ambily Babu",
+    "role": "",
+    "affiliation": "CHRIST Deemed to be University",
+    "photo_url": "",
+    "order_index": 459
+  },
+  {
+    "id": "8440c635-6bec-4084-a969-4ffcb6f80dd5",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Bibhya Sharma",
+    "role": "",
+    "affiliation": "The University of the South Pacific",
+    "photo_url": "",
+    "order_index": 460
+  },
+  {
+    "id": "5a06cf68-a1be-4de3-bcfe-b5081100bff3",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Bihag Karnani",
+    "role": "",
+    "affiliation": "Google",
+    "photo_url": "",
+    "order_index": 461
+  },
+  {
+    "id": "f7d2a1cc-225e-40a2-8f14-b364358d50a6",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dinesh Kumar Garg",
+    "role": "",
+    "affiliation": "Honeywell",
+    "photo_url": "",
+    "order_index": 462
+  },
+  {
+    "id": "47fbb9f2-e8b9-426b-8a08-ee4948394fa3",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr Pramod Sharma",
+    "role": "",
+    "affiliation": "Principal, Regional College for Education Research and Technology, Jaipur",
+    "photo_url": "",
+    "order_index": 463
+  },
+  {
+    "id": "2d468b67-4439-4d28-b354-5589b21222b4",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr. Sarabjeet Kaur Kakar",
+    "role": "",
+    "affiliation": "NIET",
+    "photo_url": "",
+    "order_index": 464
+  },
+  {
+    "id": "d2c0748c-959d-4fd9-b6aa-af47d53fa1c5",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Dr.APARITOSH U GAHANKARI",
+    "role": "",
+    "affiliation": "St. Vincent Pallotti College of Engineering & Technology, Gavsi Manapur, Wardha Road, Nagpur",
+    "photo_url": "",
+    "order_index": 465
+  },
+  {
+    "id": "681c995b-c1e4-4b1e-8454-996a64f5a929",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Gowri Ganesh N S",
+    "role": "",
+    "affiliation": "Saveetha Engineering College",
+    "photo_url": "",
+    "order_index": 466
+  },
+  {
+    "id": "caa5cf26-64a4-48ec-9227-5662dd074a29",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Jai Govind",
+    "role": "",
+    "affiliation": "CHRIST University",
+    "photo_url": "",
+    "order_index": 467
+  },
+  {
+    "id": "19638841-ba02-43f0-bc5e-f6ee09199f44",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Jose Jr. C. Agoylo",
+    "role": "",
+    "affiliation": "Southern Leyte State University - Tomas Oppus Campus",
+    "photo_url": "",
+    "order_index": 468
+  },
+  {
+    "id": "82f6b879-8b4c-46c0-858a-994655e3fe52",
+    "category_id": "technical-and-advisory-committee",
+    "name": "K Berwal",
+    "role": "",
+    "affiliation": "MCTE",
+    "photo_url": "",
+    "order_index": 469
+  },
+  {
+    "id": "a8d97db7-d2e2-45a3-a339-cbbbf73f129d",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Kabilan Kannan",
+    "role": "",
+    "affiliation": "AMD Inc",
+    "photo_url": "",
+    "order_index": 470
+  },
+  {
+    "id": "189dac38-5314-4eb3-85ab-5cf82eb1238b",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Madan Kumar Sharma",
+    "role": "",
+    "affiliation": "University of Buraimi, Oman",
+    "photo_url": "",
+    "order_index": 471
+  },
+  {
+    "id": "60cf6804-b610-4589-aa69-375585910152",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Mythili Annamalai Sekar",
+    "role": "",
+    "affiliation": "Amazon.com",
+    "photo_url": "",
+    "order_index": 472
+  },
+  {
+    "id": "701dc18a-e927-4611-952b-f01cc20e75f8",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Navjot Singh",
+    "role": "",
+    "affiliation": "Chandigarh University",
+    "photo_url": "",
+    "order_index": 473
+  },
+  {
+    "id": "683fe83d-1502-4a99-9514-697bd1e1e50a",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Rajiv Avacharmal",
+    "role": "",
+    "affiliation": "New York Life Insurance Company",
+    "photo_url": "",
+    "order_index": 474
+  },
+  {
+    "id": "116cf3ba-4b54-42f2-b50c-98c1b829b6c9",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Sachin Gadiyar",
+    "role": "",
+    "affiliation": "JPMC",
+    "photo_url": "",
+    "order_index": 475
+  },
+  {
+    "id": "6b2496b9-65f7-4f8d-bfad-a72e9bbd2271",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Supriya M S",
+    "role": "",
+    "affiliation": "RAMAIAH UNIVERSITY OF APPLIED SCIENCES",
+    "photo_url": "",
+    "order_index": 476
+  },
+  {
+    "id": "644ebd19-9bf4-42f9-a1f5-e2e6cce96863",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Tarika S Sikarwar",
+    "role": "",
+    "affiliation": "Prestige Institute of Management, Gwalior",
+    "photo_url": "",
+    "order_index": 477
+  },
+  {
+    "id": "826164cc-d2b5-46c5-b792-644a70e53cd7",
+    "category_id": "technical-and-advisory-committee",
+    "name": "Nilesh Kumar",
+    "role": "",
+    "affiliation": "Senior Software Engineer, USA",
+    "photo_url": "",
+    "order_index": 478
+  }
+]

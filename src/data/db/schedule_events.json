@@ -1,0 +1,563 @@
+[
+  {
+    "id": "897e00a6-7366-49ad-b2f5-40c2a7e65260",
+    "day_id": "0ff31215-1d42-4936-8b9f-ef6699df2f36",
+    "time_start": "09:00",
+    "time_end": "11:00",
+    "title": "Paper Session: CCS5",
+    "event_type": "session",
+    "location": "B1 Panel Room",
+    "session_chair": [
+      "Dr Mithun B N, A P S College of Engineering, Bengaluru",
+      "Dr. Sujatha  A K"
+    ],
+    "sort_order": 100,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": [
+      "Dr. Euijoon Ahn, James Cook University, Australia"
+    ],
+    "keynote_speakers": null
+  },
+  {
+    "id": "ab96b6f6-aa0a-42dc-b801-5f3a72139f71",
+    "day_id": "31923ef4-9168-4aac-8760-def8246f859d",
+    "time_start": "14:00",
+    "time_end": "16:30",
+    "title": "Paper Session: CCS1",
+    "event_type": "session",
+    "location": "B1 Panel Room",
+    "session_chair": [
+      "Dr Pooja Agarwal, PES University Bangalore",
+      "Dr. Sujatha  A K"
+    ],
+    "sort_order": 100,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": null,
+    "keynote_speakers": null
+  },
+  {
+    "id": "3ee77c77-0356-49dd-b394-56e2c1c335fa",
+    "day_id": "0ff31215-1d42-4936-8b9f-ef6699df2f36",
+    "time_start": "09:00",
+    "time_end": "11:00",
+    "title": "Paper Session: CCS6",
+    "event_type": "session",
+    "location": "B1 Conference Room",
+    "session_chair": [
+      "Dr. Sudhamani M J, PES University, Bengaluru, Karnataka, India",
+      "Dr. Amos Bortiew"
+    ],
+    "sort_order": 101,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": [
+      "Dr. Jay Bagga and Dr. Adithya Kulkarni, Ball State University, Muncie, Indiana, USA"
+    ],
+    "keynote_speakers": null
+  },
+  {
+    "id": "903c7837-a266-4f0e-b90a-a75fdfa2c9fc",
+    "day_id": "31923ef4-9168-4aac-8760-def8246f859d",
+    "time_start": "14:00",
+    "time_end": "16:30",
+    "title": "Paper Session: CCS2",
+    "event_type": "session",
+    "location": "B2 3F Seminar Hall",
+    "session_chair": [
+      "SMRITI SRIVASTAVA, RV College of Engineering Bangalore",
+      "Dr. Amos Bortiew",
+      "Dr. Manju, PES University Bangalore"
+    ],
+    "sort_order": 101,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": null,
+    "keynote_speakers": null
+  },
+  {
+    "id": "0f4c9a15-3e5c-4100-9e7f-469f8ab363f4",
+    "day_id": "31923ef4-9168-4aac-8760-def8246f859d",
+    "time_start": "14:00",
+    "time_end": "16:30",
+    "title": "Paper Session: CCS3",
+    "event_type": "session",
+    "location": "B2 3F Lab 242",
+    "session_chair": [
+      "Dr. R RAJKUMAR, Global Academy of Technology, Bengaluru, India",
+      "Dr. Mausumi  Goswami"
+    ],
+    "sort_order": 102,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": null,
+    "keynote_speakers": null
+  },
+  {
+    "id": "9f66ecdd-45c9-4ff2-a79b-a99d96bedb60",
+    "day_id": "0ff31215-1d42-4936-8b9f-ef6699df2f36",
+    "time_start": "09:00",
+    "time_end": "11:00",
+    "title": "Paper Session: InA5",
+    "event_type": "session",
+    "location": "B2 3F Seminar Hall",
+    "session_chair": [
+      "Dr. Deepa Nagalavi, St Joseph’s University Bangalore",
+      "Dr. Mausumi  Goswami"
+    ],
+    "sort_order": 102,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": [
+      "Mtro. Sabel Alejandro Barrón García, Director of the Applied Engineering Department, UAG Campus Tabasco, Mexico"
+    ],
+    "keynote_speakers": null
+  },
+  {
+    "id": "0136b85f-670a-43a3-9f13-8d5160b108bb",
+    "day_id": "0ff31215-1d42-4936-8b9f-ef6699df2f36",
+    "time_start": "09:00",
+    "time_end": "11:00",
+    "title": "Paper Session: InA6",
+    "event_type": "session",
+    "location": "B2 4F Seminar Hall",
+    "session_chair": [
+      "Dr. Gurudas V R, MIT Bengaluru",
+      "Dr. Praveen Kulkarni, Dayananda Sagar University Bangalore",
+      "Dr. Jayapandian N"
+    ],
+    "sort_order": 103,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": [
+      "Prof. Manuel Balderas Victoria, Associate Professor, UAG Campus Tabasco, Mexico"
+    ],
+    "keynote_speakers": null
+  },
+  {
+    "id": "a55b8ddb-2f44-41f0-9bec-9ada0b6b51ad",
+    "day_id": "31923ef4-9168-4aac-8760-def8246f859d",
+    "time_start": "14:00",
+    "time_end": "16:30",
+    "title": "Paper Session: InA1",
+    "event_type": "session",
+    "location": "B2 4F Seminar Hall",
+    "session_chair": [
+      "Dr. Shaleen Bhatnagar, Manipal Institute of Technology, Bengaluru",
+      "Dr. Aruna S K"
+    ],
+    "sort_order": 103,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": null,
+    "keynote_speakers": null
+  },
+  {
+    "id": "26748d99-905b-401a-8a48-121c9809d4be",
+    "day_id": "0ff31215-1d42-4936-8b9f-ef6699df2f36",
+    "time_start": "09:00",
+    "time_end": "11:00",
+    "title": "Paper Session: IDA2",
+    "event_type": "session",
+    "location": "B2 GF Conference Hall",
+    "session_chair": [
+      "Dr. P Naresh, Dayananda Sagar University Bangalore",
+      "Dr. Jyothi Mandala"
+    ],
+    "sort_order": 104,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": [
+      "Mtro. Manuel Enrique García Hernández, Lecturer, UAG Campus Tabasco, México"
+    ],
+    "keynote_speakers": null
+  },
+  {
+    "id": "bf685047-f603-40b4-9ee7-c1845158432b",
+    "day_id": "31923ef4-9168-4aac-8760-def8246f859d",
+    "time_start": "14:00",
+    "time_end": "16:30",
+    "title": "Paper Session: InA2",
+    "event_type": "session",
+    "location": "B2 GF Conference Hall",
+    "session_chair": [
+      "Dr. Venugopal.N, PES University Bangalore",
+      "Dr. Jyothi Mandala"
+    ],
+    "sort_order": 104,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": null,
+    "keynote_speakers": null
+  },
+  {
+    "id": "32356ba8-ac61-4134-975e-2029d90a92b0",
+    "day_id": "31923ef4-9168-4aac-8760-def8246f859d",
+    "time_start": "14:00",
+    "time_end": "16:30",
+    "title": "Paper Session: InS1",
+    "event_type": "session",
+    "location": "B5 3F CDI Conference Hall",
+    "session_chair": [
+      "Dr. JYOTI SHETTY, RV COLLEGE OF ENGINEERING Bangalore",
+      "Dr. Rathi Devi T"
+    ],
+    "sort_order": 105,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": null,
+    "keynote_speakers": null
+  },
+  {
+    "id": "85a26694-0fa8-4f3e-889f-561a7b918fe2",
+    "day_id": "0ff31215-1d42-4936-8b9f-ef6699df2f36",
+    "time_start": "09:00",
+    "time_end": "11:00",
+    "title": "Paper Session: IDA3",
+    "event_type": "session",
+    "location": "B5 3F CDI Conference Hall",
+    "session_chair": [
+      "Dr. Deepak N R, Atria Institute of Technology Bangalore",
+      "Dr. Rathi Devi T"
+    ],
+    "sort_order": 105,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": [
+      "Mtro. Sebastian Ledesma Alvarez, Director of Engineering Programs, UAG Campus Tabasco, Mexico"
+    ],
+    "keynote_speakers": null
+  },
+  {
+    "id": "98eedd95-95b5-4077-8015-69fb099bae0a",
+    "day_id": "0ff31215-1d42-4936-8b9f-ef6699df2f36",
+    "time_start": "09:00",
+    "time_end": "11:00",
+    "title": "Paper Session: IDA4",
+    "event_type": "session",
+    "location": "B5 3F Conference Room (Opp Lift)",
+    "session_chair": [
+      "Dr. K Saravanan, Kathir College of Engineering, Neelambur, Tamil Nadu",
+      "Dr. Aruna S K",
+      "Ambika J, Finastra Bangalore",
+      "Dr. Karthik S A, MIT Bengaluru"
+    ],
+    "sort_order": 106,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": [
+      "Mtro. José Guadalupe Santiago Ovando, Associate Professor, UAG Campus Tabasco, Mexico"
+    ],
+    "keynote_speakers": null
+  },
+  {
+    "id": "b13b9c42-4f3a-4844-8e06-402ef8729341",
+    "day_id": "31923ef4-9168-4aac-8760-def8246f859d",
+    "time_start": "14:00",
+    "time_end": "16:30",
+    "title": "Paper Session: InS2",
+    "event_type": "session",
+    "location": "B5 3F Conference Room (Opp Lift)",
+    "session_chair": [
+      "Dr. Prapulla S B, R V College of Engineering",
+      "Dr. Jayapandian N"
+    ],
+    "sort_order": 106,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": null,
+    "keynote_speakers": null
+  },
+  {
+    "id": "23273543-4408-4870-82c2-871b6f1c1ece",
+    "day_id": "0ff31215-1d42-4936-8b9f-ef6699df2f36",
+    "time_start": "09:00",
+    "time_end": "11:00",
+    "title": "Paper Session: InS4",
+    "event_type": "session",
+    "location": "B1 Audi",
+    "session_chair": [
+      "Dr. SHEBA SELVAM, BNM INSTITUTE OF TECHNOLOGY BANGALORE",
+      "Dr. Manjunatha Swamy C"
+    ],
+    "sort_order": 107,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": [
+      "Mtro. Richard Pérez Izquierdo, Lecturer, UAG Campus Tabasco, Mexico"
+    ],
+    "keynote_speakers": null
+  },
+  {
+    "id": "3c32a589-23f5-4c3c-8a60-133d66c50f88",
+    "day_id": "31923ef4-9168-4aac-8760-def8246f859d",
+    "time_start": "18:30",
+    "time_end": "20:30",
+    "title": "Paper Session: CCS4",
+    "event_type": "session",
+    "location": "B1 Panel Room",
+    "session_chair": [
+      "Dr. Harish Sharma",
+      "Rajesh Balaji"
+    ],
+    "sort_order": 107,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": [
+      "Raji Reddy",
+      "Ranjith Singhu Ganapathy",
+      "Aneri Shah"
+    ],
+    "keynote_speakers": null
+  },
+  {
+    "id": "667b01d1-f25f-40f6-b7cb-5cdb6dc51cd2",
+    "day_id": "31923ef4-9168-4aac-8760-def8246f859d",
+    "time_start": "18:30",
+    "time_end": "20:30",
+    "title": "Paper Session: InA3",
+    "event_type": "session",
+    "location": "Lab 242",
+    "session_chair": [
+      "Dr. Mukesh Saraswat",
+      "Dr. Manjunath Ramanna Lamani, Moodlakatte Institute of Technology, Kundapura, India"
+    ],
+    "sort_order": 108,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": [
+      "Paras Patel",
+      "Niraj Shrikhande",
+      "Spandan Brahmbhatt"
+    ],
+    "keynote_speakers": null
+  },
+  {
+    "id": "f3a56979-b8b3-43b1-8d64-263b711b12ad",
+    "day_id": "0ff31215-1d42-4936-8b9f-ef6699df2f36",
+    "time_start": "14:00",
+    "time_end": "16:00",
+    "title": "Paper Session: CCS7",
+    "event_type": "session",
+    "location": "B1 Panel Room",
+    "session_chair": [
+      "Dr. Ramakrishna Hegde, RV University, Mysuru, India",
+      "Dr. Sincy John"
+    ],
+    "sort_order": 108,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": null,
+    "keynote_speakers": null
+  },
+  {
+    "id": "a01d60cc-7d6a-44a5-b4ad-dd7df791b683",
+    "day_id": "0ff31215-1d42-4936-8b9f-ef6699df2f36",
+    "time_start": "14:00",
+    "time_end": "16:00",
+    "title": "Paper Session: InA7",
+    "event_type": "session",
+    "location": "B1 Conference Room",
+    "session_chair": [
+      "Dr Samiksha Shukla, Professor & Dean, Computer Science Engineering, Global Academy of Technology, Bengaluru",
+      "Dr. Sujatha  A K"
+    ],
+    "sort_order": 109,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": null,
+    "keynote_speakers": null
+  },
+  {
+    "id": "f03815f4-0111-47c9-9da2-1a186889f365",
+    "day_id": "31923ef4-9168-4aac-8760-def8246f859d",
+    "time_start": "18:30",
+    "time_end": "20:30",
+    "title": "Paper Session: InA4",
+    "event_type": "session",
+    "location": "B2 3F Seminar Hall",
+    "session_chair": [
+      "Dr. P S Rana",
+      "Ravindra Rajasekhar Kavuru"
+    ],
+    "sort_order": 109,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": [
+      "Deep Patel",
+      "Sidharth Gopakumar",
+      "Krishna Ravichandran"
+    ],
+    "keynote_speakers": null
+  },
+  {
+    "id": "ab88d20b-7805-4bde-948a-04c81585424b",
+    "day_id": "0ff31215-1d42-4936-8b9f-ef6699df2f36",
+    "time_start": "14:00",
+    "time_end": "16:00",
+    "title": "Paper Session: IDA5",
+    "event_type": "session",
+    "location": "B2 3F Seminar Hall",
+    "session_chair": [
+      "Dr. Alok Ranjan, Senior Expert and Research Architect, Bosch, Bengaluru",
+      "Dr. Mausumi  Goswami",
+      "Dr. Aruna S K",
+      "Dr. Sonal Sharma, Associate Professor, HoD of Cyber Security and Mobile Applicatons, JAIN (Deemed-to-be University) Bangalore"
+    ],
+    "sort_order": 110,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": null,
+    "keynote_speakers": null
+  },
+  {
+    "id": "cefa601b-dc29-472a-8c07-d0a17202b738",
+    "day_id": "31923ef4-9168-4aac-8760-def8246f859d",
+    "time_start": "18:30",
+    "time_end": "20:30",
+    "title": "Paper Session: IDA1",
+    "event_type": "session",
+    "location": "B2 4F Seminar Hall",
+    "session_chair": [
+      "Dr. Ambily Balaram",
+      "Dr. Deepak Panwar, Manipal University Jaipur"
+    ],
+    "sort_order": 110,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": [
+      "Rajesh Balaji",
+      "Ravindra Rajasekhar Kavuru",
+      "Sunil Netra"
+    ],
+    "keynote_speakers": null
+  },
+  {
+    "id": "d3bb5bc8-bfc2-483a-9b09-4b2d034800e3",
+    "day_id": "31923ef4-9168-4aac-8760-def8246f859d",
+    "time_start": "18:30",
+    "time_end": "20:30",
+    "title": "Paper Session: InS3",
+    "event_type": "session",
+    "location": "B5 3F Conference Room (Opp Lift)",
+    "session_chair": [
+      "Dr. Amos Bortiew",
+      "Krishna Ravichandran"
+    ],
+    "sort_order": 111,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": [
+      "Pareshkumar Gandhi",
+      "Rahul Prathikantam"
+    ],
+    "keynote_speakers": null
+  },
+  {
+    "id": "d5a2e805-ea7b-4b62-af2b-2db9fcb12acf",
+    "day_id": "0ff31215-1d42-4936-8b9f-ef6699df2f36",
+    "time_start": "14:00",
+    "time_end": "16:00",
+    "title": "Paper Session: IDA6",
+    "event_type": "session",
+    "location": "B2 4F Seminar Hall",
+    "session_chair": [
+      "Dilip Kumar Dalei, Scientist, Centre for Artificial Intelligence and Robotics (CAIR), DRDO, Bengaluru",
+      "Dr. Alpha Vijayan",
+      "Dr. Ambily Balaram",
+      "Dr. P. Mano Paul, Professor, Dayananda Sagar Academy of Technology and Management, Bangalore"
+    ],
+    "sort_order": 111,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": null,
+    "keynote_speakers": null
+  },
+  {
+    "id": "5f47efa5-aaad-4210-8495-7205ec9a4432",
+    "day_id": "0ff31215-1d42-4936-8b9f-ef6699df2f36",
+    "time_start": "14:00",
+    "time_end": "16:00",
+    "title": "Paper Session: IDA7",
+    "event_type": "session",
+    "location": "B2 GF Conference Hall",
+    "session_chair": [
+      "Dr. Rohit Verma, Research Scientist Intel Labs, Bengaluru",
+      "Dr. Jyothi Mandala",
+      "Prof..  Athulya S"
+    ],
+    "sort_order": 112,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": null,
+    "keynote_speakers": null
+  },
+  {
+    "id": "1207639a-b839-41aa-b31d-7a3b74060749",
+    "day_id": "0ff31215-1d42-4936-8b9f-ef6699df2f36",
+    "time_start": "14:00",
+    "time_end": "16:00",
+    "title": "Paper Session: InS5",
+    "event_type": "session",
+    "location": "B5 3F CDI Conference Hall",
+    "session_chair": [
+      "Dr. Smita Agrawal, Associate Professor, Dept. of Artificial Intelligence and Machine Learning, Rajarajeshwari College of Engineering",
+      "Dr. Rathi Devi T"
+    ],
+    "sort_order": 113,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": null,
+    "keynote_speakers": null
+  },
+  {
+    "id": "7160181f-b597-4912-a202-fadd5a9ad991",
+    "day_id": "0ff31215-1d42-4936-8b9f-ef6699df2f36",
+    "time_start": "14:00",
+    "time_end": "16:00",
+    "title": "Paper Session: InS6",
+    "event_type": "session",
+    "location": "B5 3F Conference Room (Opp Lift)",
+    "session_chair": [
+      "Kishan J, Advance Technical Leader",
+      "Gaurav Pathak, Cisco Bangalore",
+      "Dr. Jayapandian N",
+      "Dr. Rajat, Amity University, Bengaluru"
+    ],
+    "sort_order": 114,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "invited_speakers": null,
+    "keynote_speakers": null
+  },
+  {
+    "id": "afe2cf05-f960-4bcf-beef-9d0383a574c6",
+    "day_id": "31923ef4-9168-4aac-8760-def8246f859d",
+    "time_start": "09:00 AM",
+    "time_end": "10:00 AM",
+    "title": "Registration",
+    "event_type": "other",
+    "location": null,
+    "session_chair": null,
+    "sort_order": 900,
+    "created_at": "2026-08-03T16:46:36.065651+00:00",
+    "invited_speakers": null,
+    "keynote_speakers": null
+  },
+  {
+    "id": "c93fb1c3-d537-4a82-baf2-f661875d8fae",
+    "day_id": "31923ef4-9168-4aac-8760-def8246f859d",
+    "time_start": "10:00 AM",
+    "time_end": "11:00 AM",
+    "title": "Inauguration",
+    "event_type": "inauguration",
+    "location": null,
+    "session_chair": null,
+    "sort_order": 1000,
+    "created_at": "2026-08-03T16:46:36.179767+00:00",
+    "invited_speakers": null,
+    "keynote_speakers": null
+  },
+  {
+    "id": "656a73b7-ac96-4c07-9cf5-fb06b64b1b45",
+    "day_id": "31923ef4-9168-4aac-8760-def8246f859d",
+    "time_start": "11:00 AM",
+    "time_end": "01:00 PM",
+    "title": "Keynote Talk",
+    "event_type": "keynote",
+    "location": null,
+    "session_chair": null,
+    "sort_order": 1100,
+    "created_at": "2026-08-03T16:46:36.42803+00:00",
+    "invited_speakers": null,
+    "keynote_speakers": null
+  },
+  {
+    "id": "27eb276c-a74b-4ff1-b13c-af08d9789e5c",
+    "day_id": "0ff31215-1d42-4936-8b9f-ef6699df2f36",
+    "time_start": "04:00 PM",
+    "time_end": "05:00 PM",
+    "title": "Valedictory Ceremony",
+    "event_type": "valedictory",
+    "location": null,
+    "session_chair": null,
+    "sort_order": 1600,
+    "created_at": "2026-08-03T16:46:35.554267+00:00",
+    "invited_speakers": null,
+    "keynote_speakers": null
+  }
+]

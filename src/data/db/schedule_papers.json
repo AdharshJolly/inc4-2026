@@ -1,0 +1,1226 @@
+[
+  {
+    "id": "044115be-0e84-4ebc-94a1-70b0677afabc",
+    "event_id": "667b01d1-f25f-40f6-b7cb-5cdb6dc51cd2",
+    "title": "The Connected Campus and Mission: Architecting the Unified Agentforce, MCP, and Data Cloud Triad for Higher Ed Scale",
+    "authors": "Niraj Shrikhande",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3260"
+  },
+  {
+    "id": "0d47c5e6-fce9-46bd-9812-c3220fa4a93a",
+    "event_id": "bf685047-f603-40b4-9ee7-c1845158432b",
+    "title": "Energy-Efficient Data Processing on Edge Devices for Sustainable Monitoring in Smart Agriculture and Wildlife Environments",
+    "authors": "Busetty Sai Swaroop, K K Baseer, Chandana G M, Chimbili Karthik and Cheruvupalli Shanmukha Teja",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "608"
+  },
+  {
+    "id": "1179b076-ccac-4361-9e64-5710e25941ec",
+    "event_id": "23273543-4408-4870-82c2-871b6f1c1ece",
+    "title": "Hybrid Semantic–Structural Scoring Mechanism for Lightweight Internship Recommendation Systems",
+    "authors": "Mahindra L Shetty, A R Likith, Prajwal P and Alamelu Mangai J",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "1371"
+  },
+  {
+    "id": "1b3c5aea-6cb3-4742-b460-1004e77094a9",
+    "event_id": "0f4c9a15-3e5c-4100-9e7f-469f8ab363f4",
+    "title": "Hybrid Ambient Backscatter Communication for Energy-Efficient IoT Networks",
+    "authors": "Ratheesh Yadav, P Baskar, Choukiker Yogesh Kumar, Bhowmick Abhijit, Arya Sudhanshu",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "696"
+  },
+  {
+    "id": "21ad9081-d457-4123-9c0f-570e73c60fa2",
+    "event_id": "7160181f-b597-4912-a202-fadd5a9ad991",
+    "title": "RadarVision: Intelligent Real-Time Radar Signal Analysis for Surveillance Applications",
+    "authors": "Dinesh Babu H, Jayachandra Harsith J and Kavitha G",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2437"
+  },
+  {
+    "id": "232fea29-8a90-46f2-bb48-c2b617f60aa3",
+    "event_id": "f03815f4-0111-47c9-9da2-1a186889f365",
+    "title": "SCPSS: A Multi-Layered Secure Cyber-Physical Surveillance Architecture with Closed-Loop AI-Driven Threat Detection for Smart City Public Safety",
+    "authors": "Kiran Deep Singh, Narinder Kaur, Prabh Deep Singh and G. L. Saini",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3242"
+  },
+  {
+    "id": "26d31b93-9aff-4ca6-9c36-6e221fc16eed",
+    "event_id": "903c7837-a266-4f0e-b90a-a75fdfa2c9fc",
+    "title": "Dynamic Scheduling of Traffic Signal in Real-Time Metro Cities Using Edge-AI",
+    "authors": "Syed Thouheed Ahmed, L Sai Pavan Preetham, Rahul Kumar Dutta, Kore Ranga Akshaya and Harini Vattikuti",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "1555"
+  },
+  {
+    "id": "39388810-0cdd-41c9-b0ab-c87a8e892df7",
+    "event_id": "3ee77c77-0356-49dd-b394-56e2c1c335fa",
+    "title": "Stability-Aware Inter-Satellite Link Routing in LEO Constellations Using Proximal Policy Optimization",
+    "authors": "Aishwarya Nalla and Naresh Kar",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2743"
+  },
+  {
+    "id": "395a9f7e-f8d3-4ea9-8129-f24f06524874",
+    "event_id": "26748d99-905b-401a-8a48-121c9809d4be",
+    "title": "Detection of Vegetation Stress in Riparian Zones using Satellite Imagery",
+    "authors": "Bhakti Takale, Pratham Kallayyanavar, Naman Karadennavar, Satish Chikkamath and Suneeta V Budihal",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "1766"
+  },
+  {
+    "id": "3f3893ab-7ad0-453f-9199-86e91d8961ec",
+    "event_id": "5f47efa5-aaad-4210-8495-7205ec9a4432",
+    "title": "TOXISCOPE: Toxic Meme Classification Using Machine Learning",
+    "authors": "Noell Michael, Fabeela Ali Rawther and Geevarghese Titus",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3061"
+  },
+  {
+    "id": "4502d9d0-4ab6-40dd-98c0-80dc76abf5c8",
+    "event_id": "f3a56979-b8b3-43b1-8d64-263b711b12ad",
+    "title": "Miniaturized Hexagonal Novel Slot Antenna Using Substrate Integrated Waveguide Technology for 5 GHz Applications",
+    "authors": "Ashutosh Srivastava and Venkateswaran K",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3010"
+  },
+  {
+    "id": "466996ec-6184-4334-8b19-3f9a99082668",
+    "event_id": "85a26694-0fa8-4f3e-889f-561a7b918fe2",
+    "title": "Robust Federated learning for Cervical Cancer Classification in Heterogeneous Environments",
+    "authors": "Gayathri A and M DEEPA",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "1917"
+  },
+  {
+    "id": "4bd090ac-ee93-4a62-a13d-b7683096c600",
+    "event_id": "d5a2e805-ea7b-4b62-af2b-2db9fcb12acf",
+    "title": "Mamba State Space Model for Automated ADHD Detection from EEG Signals",
+    "authors": "Sanjith V, Pradeep Kumar D and Sowmya BJ",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "76"
+  },
+  {
+    "id": "4f3af768-de5c-4f0f-8822-2e162a653934",
+    "event_id": "9f66ecdd-45c9-4ff2-a79b-a99d96bedb60",
+    "title": "A patient centric decentralized multimedia ehr framework for secure data sharing and governance",
+    "authors": "Shruthi K and Raman Nag N",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "931"
+  },
+  {
+    "id": "55f21bad-58f2-47ad-bae7-a117564490f0",
+    "event_id": "98eedd95-95b5-4077-8015-69fb099bae0a",
+    "title": "An Intelligent Optimization Model for Strategic Oil Reserve Response During Strait of Hormuz Disruption",
+    "authors": "Eshan Pereira, Shashank B S, Shankar Narayan S, Kanishk Upadhyay and Arun K",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3122"
+  },
+  {
+    "id": "63b5a49b-caab-4f4d-be3c-10d985c9dc60",
+    "event_id": "a55b8ddb-2f44-41f0-9bec-9ada0b6b51ad",
+    "title": "Preprocessing and Mean Shift Clustering Approach for Lung Region Segmentation in CT Images",
+    "authors": "Surekha Kamath, sonal D Patrina Almeida and Srilaxmi",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "1905"
+  },
+  {
+    "id": "7fee21e0-e638-44e9-aa58-bb5588f42bf5",
+    "event_id": "cefa601b-dc29-472a-8c07-d0a17202b738",
+    "title": "Enhancing Network Intrusion Detection with Ensemble Learning and Explainable AI",
+    "authors": "Muhmmad Shaban, Tanishqpreet Kaur, Akshay Juneja, Parveen Siwach, Priyanka Kumari and Vijay Kumar",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3044"
+  },
+  {
+    "id": "824a31ac-2f3e-4f9d-92ed-3305322adeac",
+    "event_id": "3c32a589-23f5-4c3c-8a60-133d66c50f88",
+    "title": "Maximizing Coverage with Minimal LEO Satellites: Optimization Strategies for Next-Generation Space Networks",
+    "authors": "Kumar Choudhary and Hritesh Chowdhury",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2646"
+  },
+  {
+    "id": "8db8a53e-7c24-4f8b-8db5-34ce2682ef68",
+    "event_id": "ab96b6f6-aa0a-42dc-b801-5f3a72139f71",
+    "title": "BlindOS: Privacy-Preserving On-Device Mobile Automation via DP-LoRA",
+    "authors": "Irene Joseph, Aswin Sidharthan, Jyothi Mandala and Sandeep J",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3187"
+  },
+  {
+    "id": "bd93d7d9-91c6-4e2e-b3e0-d5c909ad9093",
+    "event_id": "1207639a-b839-41aa-b31d-7a3b74060749",
+    "title": "Intelligent Call Transition: An AI-Driven Framework for Autonomous Audio Route Switching and Contextual Application Launching",
+    "authors": "Naveen Verma, Dheerendra Kumar, Himanshu Sharma",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2428"
+  },
+  {
+    "id": "bfa0c27b-d341-45c1-be58-1d9cc6917afc",
+    "event_id": "d3bb5bc8-bfc2-483a-9b09-4b2d034800e3",
+    "title": "NeuroTrace: A Machine Learning Pipeline for Speech-Based Dementia Screening in Resource-Constrained Settings",
+    "authors": "Sheron Xalxo and Chitra R",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2031"
+  },
+  {
+    "id": "c041096d-cd4b-4dbc-b5f0-764784b9f38b",
+    "event_id": "a01d60cc-7d6a-44a5-b4ad-dd7df791b683",
+    "title": "Noise-Robust ECG Arrhythmia Detection with Explainable 1D-CNN",
+    "authors": "Mayank Sharma, Manushree G, Devipriya K and Megha Arakeri",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3050"
+  },
+  {
+    "id": "c1d87486-d3ac-49b3-8f62-010e8a38f880",
+    "event_id": "897e00a6-7366-49ad-b2f5-40c2a7e65260",
+    "title": "GSEL: A Closed-Loop AI Framework for Datacenter Qualification via Test Optimization and Bug Efficacy",
+    "authors": "Shilpi Gupta, Chockalingam Arumugam, George Kingsley Deva Arul David Asirvatharaj and Mihir Gagpalliwar",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2270"
+  },
+  {
+    "id": "c5961d22-43aa-4380-9fc1-9b8afb2e1a00",
+    "event_id": "32356ba8-ac61-4134-975e-2029d90a92b0",
+    "title": "Intelligent Smart Farming Framework for Climate Prediction and Crop Optimization Using Machine Learning",
+    "authors": "Sanjay P, Yugapriyan K and Dr. Vijayalakshmi J",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2464"
+  },
+  {
+    "id": "ca56aba7-1040-4698-a15c-23dc244543e2",
+    "event_id": "0136b85f-670a-43a3-9f13-8d5160b108bb",
+    "title": "A Novel Approach on AI-Based Decision Support System for Predicting Mental Health Disorders in Patients with Non-Communicable Diseases",
+    "authors": "Ashwini Rayannavar and Kiran P",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2505"
+  },
+  {
+    "id": "e24f2d6a-459f-4b84-859e-561f0f482808",
+    "event_id": "ab88d20b-7805-4bde-948a-04c81585424b",
+    "title": "A Framework for Data Poisoning Detection in Machine Learning",
+    "authors": "D. K. Sreekantha, Aisha Banu",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "1922"
+  },
+  {
+    "id": "f26d1198-8fcd-425b-b221-cc70322f7087",
+    "event_id": "b13b9c42-4f3a-4844-8e06-402ef8729341",
+    "title": "Time-Series EEG-Based Personalized Sentiment Tracking Framework for Assistive Emotional Understanding in Autism Spectrum Disorder",
+    "authors": "Reya Josephine H, Amalroja F and Dr. Nisha A. S.",
+    "sort_order": 0,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2393"
+  },
+  {
+    "id": "04eb7a53-305e-4267-8723-9f2c5114a3b9",
+    "event_id": "0136b85f-670a-43a3-9f13-8d5160b108bb",
+    "title": "Real-Time Threat Detection and Human-in-the-Loop Response for Low-Cost SOC Automation",
+    "authors": "Anusha Sriram, Spurthi Raghothama, Swetha P and Prasad B Honnavalli",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "978"
+  },
+  {
+    "id": "08540c57-3ece-4522-b437-da480b24d189",
+    "event_id": "ab88d20b-7805-4bde-948a-04c81585424b",
+    "title": "Contract IQ : A Secure Contract Management System with AI-Based Analysis and Auditability",
+    "authors": "SAHIL SUTHAR and TAMAL DEY",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2995"
+  },
+  {
+    "id": "18e3470a-6598-4029-b538-822a74628a5f",
+    "event_id": "85a26694-0fa8-4f3e-889f-561a7b918fe2",
+    "title": "Decoding Public Artisan Welfare: A Validated Multilingual NLP Framework for Sentiment and Topic Analysis of Kerala Traditional Craft Communities",
+    "authors": "Antony Davis, Md Shaik Amzad Basha, Lakshmy Priya K",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2369"
+  },
+  {
+    "id": "1ed5bc23-185f-40ae-b120-07c3ddaa8129",
+    "event_id": "23273543-4408-4870-82c2-871b6f1c1ece",
+    "title": "Towards Generalizable Deepfake Image Detection with Vision Transformers",
+    "authors": "Srinanda V Kaliki, M Manvith Prabhu, Hemanth Kumar Mogilipalem, Abhinai S Jayavarapu, Vaibhav Santhosh, Aryan N Herur and Deepu Vijayasenan",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2545"
+  },
+  {
+    "id": "30479b0d-ce3a-4514-8a01-70d6c4fc8ad0",
+    "event_id": "b13b9c42-4f3a-4844-8e06-402ef8729341",
+    "title": "K-PERMIT (Knowledge + Persona Enhanced Response Model with Integrated Template)",
+    "authors": "Harihar Pai, Nilay Shekhar and Nagendra Devireddy",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2407"
+  },
+  {
+    "id": "3ec92698-7d6f-4ad9-9717-cc76cb9549d5",
+    "event_id": "9f66ecdd-45c9-4ff2-a79b-a99d96bedb60",
+    "title": "AutoDine: A Low-Cost IoT-Based Smart Restaurant Automation Platform with Autonomous Waiter Robot",
+    "authors": "Pusuluri Jathin Chowdary, Kailasam Shanmugam, Ramkiran B, Yuvasree Thupalli and Chukka Sri Vishnu Siddarth",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "1850"
+  },
+  {
+    "id": "400b2697-0125-44ce-b823-d792401e4980",
+    "event_id": "32356ba8-ac61-4134-975e-2029d90a92b0",
+    "title": "SE-Attention Augmented EfficientNetB0 for Explainable Breast Cancer Histopathology Classification with Grad-CAM Visualization",
+    "authors": "Sharron Teena J and Mariammal K",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3216"
+  },
+  {
+    "id": "49212f49-0b72-442c-814a-619108262231",
+    "event_id": "d5a2e805-ea7b-4b62-af2b-2db9fcb12acf",
+    "title": "DriftGuard: An Autonomous Self-Adaptive Framework for Cyber Threat Detection in Anonymous Dark Web Networks",
+    "authors": "Prema S , Dr. Thirumal",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "832"
+  },
+  {
+    "id": "52df7c82-d813-42ca-97ff-e06f3dae3fc0",
+    "event_id": "d3bb5bc8-bfc2-483a-9b09-4b2d034800e3",
+    "title": "Intelligent Adaptive Source Selection for Hybrid CDN–P2P Content Delivery Using Lightweight Machine Learning",
+    "authors": "Sunny Kathait, Ruchira Rawat and Swati Devliyal",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2257"
+  },
+  {
+    "id": "5a5c289b-05b9-4018-b6cb-8fde30a7f091",
+    "event_id": "1207639a-b839-41aa-b31d-7a3b74060749",
+    "title": "PII Guard: Real-Time Multimodal Privacy Protection for Screenshots",
+    "authors": "Sathish Devuni, Srilakshmi V, Nadendla Lokesh and Karthik Kolla",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2168"
+  },
+  {
+    "id": "604ce855-b5e6-4235-a732-daced5e7c2b7",
+    "event_id": "f3a56979-b8b3-43b1-8d64-263b711b12ad",
+    "title": "Named Entity Recognition Based Resume Parsing and Summarization System",
+    "authors": "Aman Kumar and Dr.C. Bagyalakshmi",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3078"
+  },
+  {
+    "id": "6bdeb4a0-e946-4cb6-854e-58ee44e46fea",
+    "event_id": "903c7837-a266-4f0e-b90a-a75fdfa2c9fc",
+    "title": "Decision-Driven Cross-Cloud Disaster Recovery with Fail-Safe Restoration for Object Storage",
+    "authors": "R Keerthana Prasad, N Sukhitha Bhushan and Aparna R",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3215"
+  },
+  {
+    "id": "75bb9a84-dd80-4d05-a6ba-96357eda64f6",
+    "event_id": "a01d60cc-7d6a-44a5-b4ad-dd7df791b683",
+    "title": "An ML Based Colorimetric Sensor for Water Quality Sensing Applications",
+    "authors": "D Mohanapriya, S.Vinoth Kumar and G. R. Kanagachidambaresan",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3267"
+  },
+  {
+    "id": "76e112b9-904f-4d6f-ad19-7fde0fdc1b74",
+    "event_id": "98eedd95-95b5-4077-8015-69fb099bae0a",
+    "title": "Ethical AI-Enabled Sensitive Data Classification: Decomposing Fairness and Explainability Costs in Multi-Model Ensemble Systems",
+    "authors": "Amarendra Behera, Linesh Raja and C. S. Lamba",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3269"
+  },
+  {
+    "id": "8aaa3d2b-4216-4c83-8397-31a878fd9baa",
+    "event_id": "26748d99-905b-401a-8a48-121c9809d4be",
+    "title": "Adaptive Phishing Defense: An Ensemble and Feedback-Driven Learning Framework for Multi-Variant Email Attack Detection",
+    "authors": "Mohit Pal and Archana A",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "108"
+  },
+  {
+    "id": "8d0fa56e-e72f-46d3-98bf-971d1f7612a7",
+    "event_id": "667b01d1-f25f-40f6-b7cb-5cdb6dc51cd2",
+    "title": "Stress Classification from Multimodal Biometrics: Implications for Learning and Cognitive Well-being",
+    "authors": "Surekha Yashodharan, Vijayanand KS and Shiju George",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2242"
+  },
+  {
+    "id": "97c11954-1f80-49f5-a21c-c1f8fb25c8a8",
+    "event_id": "f03815f4-0111-47c9-9da2-1a186889f365",
+    "title": "Comparative Analysis of Machine Learning and Deep Learning Models for Multi-Cancer Detection",
+    "authors": "Kumar Choudhary, Hritesh Chowdhury, S Kirthika and Aurpan Majumder",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2647"
+  },
+  {
+    "id": "a2341653-be41-4fbe-8fef-f7bb66438215",
+    "event_id": "3c32a589-23f5-4c3c-8a60-133d66c50f88",
+    "title": "VR-Aware Polar-Domain Sparse Channel Estimation for XL-MIMO with Coarse-to-Fine Refinement",
+    "authors": "Sukanya R. Kolate, Amit Anand, Juan Vidal Alegr´ıa and Prabhat Thakur",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2132"
+  },
+  {
+    "id": "b001b177-bf9b-4792-85c8-6dcea0c92702",
+    "event_id": "a55b8ddb-2f44-41f0-9bec-9ada0b6b51ad",
+    "title": "A Unified Transformer-Based Pipeline for Multi-Domain Threat Detection: Hate Speech and Phishing",
+    "authors": "Arshia Shaik and BEEBI NASEEBA",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2758"
+  },
+  {
+    "id": "bb62c56e-98b5-43db-bb15-142efea5236e",
+    "event_id": "cefa601b-dc29-472a-8c07-d0a17202b738",
+    "title": "Enhancing Microservice Observability Using Event-Driven Audit Pipelines and Intelligent Observability Analysis Under Stress Conditions",
+    "authors": "Vinothkumar Arputharaj",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3106"
+  },
+  {
+    "id": "c6a16bac-3950-4277-8b03-a68c59190de3",
+    "event_id": "3ee77c77-0356-49dd-b394-56e2c1c335fa",
+    "title": "Near-Field Passive Authentication using Spatial Signatures in XL-MIMO Systems",
+    "authors": "A. Kasi Vishwanathan, R.P. Nirmal Kumar, R.P. Niranjan Kumar and M. Sakthivel",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3125"
+  },
+  {
+    "id": "c72618e4-23df-4854-9042-ae25684897dc",
+    "event_id": "ab96b6f6-aa0a-42dc-b801-5f3a72139f71",
+    "title": "A Novel VSS Horse Herd Optimization-Based IC Controller for Tracking the MPP Position of the PV with Boost DC Converter",
+    "authors": "Rayini Nagarani, CH Hussaian Basha and Md Mujahid Irfan",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3250"
+  },
+  {
+    "id": "ce117197-0974-4a05-a83a-f3acca264327",
+    "event_id": "5f47efa5-aaad-4210-8495-7205ec9a4432",
+    "title": "LLM-BASED AGENTIC CONTROLLERS FOR CARBON-AWARE CONTAINER ROUTING IN KUBERNETES",
+    "authors": "Anjana A R K, Pavithiran P, Rafsal Rahim and Ajay Victor",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3135"
+  },
+  {
+    "id": "d528b308-4612-47aa-b668-eed46ffa3d3e",
+    "event_id": "0f4c9a15-3e5c-4100-9e7f-469f8ab363f4",
+    "title": "MediscopeAI: A Multimodal Deep Learning Framework for Brain Tumor Classification, Stage Prediction, and Prognostic Analysis",
+    "authors": "Sinchana S R",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2316"
+  },
+  {
+    "id": "e757bcdb-326a-4820-9325-911ac686e068",
+    "event_id": "7160181f-b597-4912-a202-fadd5a9ad991",
+    "title": "Loco-Net: A LiDAR-to-Image Conversion Based Neural Model for Railway Track Hazard Detection",
+    "authors": "SUMUKH L, T BHANU PRABHAS, K SAIRAM, LEENA K S and SHYLAJA S S",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2453"
+  },
+  {
+    "id": "ed768f56-d1fd-43c0-bfee-fab57d70b8be",
+    "event_id": "bf685047-f603-40b4-9ee7-c1845158432b",
+    "title": "Secure and Transparent Aid Distribution Framework using Blockchain and Zero Knowledge Proofs",
+    "authors": "Thejeesh G, Srivarsha S and Anubha Pearline S",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3208"
+  },
+  {
+    "id": "ffcb0cdc-832d-428e-a865-98b78e980060",
+    "event_id": "897e00a6-7366-49ad-b2f5-40c2a7e65260",
+    "title": "VeloGuard: Adaptive AI-Driven API Rate Limiting Using Bidirectional LSTM with Temporal Attention",
+    "authors": "Yuvaraj Natarajan and Hardik Ahuja",
+    "sort_order": 1,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2344"
+  },
+  {
+    "id": "0d428c88-486e-4d4f-867b-2647b67e05b1",
+    "event_id": "98eedd95-95b5-4077-8015-69fb099bae0a",
+    "title": "Automated IV Bag Fluid Level Monitoring and Alert System for Enhanced Patient Safety",
+    "authors": "Santhosh R, Mathan N, Sherin Joannah, Subiksha D and Ravi T",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2803"
+  },
+  {
+    "id": "113443c4-daa5-44da-a585-7a72d2265b87",
+    "event_id": "903c7837-a266-4f0e-b90a-a75fdfa2c9fc",
+    "title": "Intelligent Anomaly Detection in Ultraviolet Wireless Sensor Networks using Multi-Task Learning Autoencoders",
+    "authors": "Soham Khare, Kaushik Haran, Baskar P, Abhijit Bhowmick, Yogesh Kumar Choukiker and Sudhanshu Arya",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "1296"
+  },
+  {
+    "id": "29696066-346d-4980-9f95-6515c749647c",
+    "event_id": "b13b9c42-4f3a-4844-8e06-402ef8729341",
+    "title": "A Synergistic CNN and LGBM Hybrid for Advanced Intracranial Hemorrhage Prognosis",
+    "authors": "Karol Roy, Jossy George and Nimitha John",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3257"
+  },
+  {
+    "id": "2c74adb1-823c-4a44-b584-e9db6cdacb67",
+    "event_id": "a01d60cc-7d6a-44a5-b4ad-dd7df791b683",
+    "title": "Cryptographically Verifiable AI-Driven Redaction: Zero-Knowledge Proofs for Auditable Privacy Preservation in Multi-Modal Sensitive Data Systems",
+    "authors": "Amarendra Behera, Linesh Raja and C. S. Lamba",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3268"
+  },
+  {
+    "id": "322fa227-806a-4943-a296-1fc31e00eea3",
+    "event_id": "26748d99-905b-401a-8a48-121c9809d4be",
+    "title": "SenseCalm: A Companion for Monitoring Stress and Restoring Calm",
+    "authors": "Sunitha R, Pavithra H C, Abhilasha P Kumar, Dhone Vaishnavi, Disha V Kumar, Lakshmi G C",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "1646"
+  },
+  {
+    "id": "33c869ee-ded4-4a6c-8a24-ee3d0530c377",
+    "event_id": "f03815f4-0111-47c9-9da2-1a186889f365",
+    "title": "An ETL Pipeline with Rule-Based Validation, Imputation, and Monitoring for Large-Scale Transportation Data",
+    "authors": "Brumancia Easpin, Syed Mujeebuddin, Annette Nellyet and Amala Jayanthi",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3173"
+  },
+  {
+    "id": "3650eea8-8ef4-494c-a692-6e7561389af0",
+    "event_id": "0f4c9a15-3e5c-4100-9e7f-469f8ab363f4",
+    "title": "Intelligent Facial Recognition Framework for Enhancing Security in Modern Educational Institutions",
+    "authors": "Rehana Begum",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2187"
+  },
+  {
+    "id": "3bd0e0d1-2eec-486c-b03a-b091a5369e49",
+    "event_id": "cefa601b-dc29-472a-8c07-d0a17202b738",
+    "title": "An Explainable Machine Learning Framework for Network Intrusion Detection and Cybersecurity",
+    "authors": "Rachana Phuyal",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "1048"
+  },
+  {
+    "id": "4577444f-9e20-46dd-9330-b9840d39bed7",
+    "event_id": "1207639a-b839-41aa-b31d-7a3b74060749",
+    "title": "AI-Enabled Augmented Reality Learning Assistant for Interactive and Personalized Education",
+    "authors": "Md. Tauseef, Ankitha Y Nayak, S Rowan Reynold, Devika Sreeraj, Ajay Krishna and Sunil D M",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2146"
+  },
+  {
+    "id": "46723301-0caa-4bf4-bc5a-2c4776acf066",
+    "event_id": "ab96b6f6-aa0a-42dc-b801-5f3a72139f71",
+    "title": "Energy-Efficient Hybrid VLC/IR Uplink for 6G IoT using Sectorized Active Transmitter Selection",
+    "authors": "Abel Binu Mathew, Jossy George and Bosco Paul Alapatt",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3258"
+  },
+  {
+    "id": "48949b66-aa3e-4483-ae98-71d2f998a7d6",
+    "event_id": "0136b85f-670a-43a3-9f13-8d5160b108bb",
+    "title": "Resource-Aware Federated Learning with Spark-on-YARN Aggregation",
+    "authors": "Anandha Kumar J, Jothisai M, Nitish P, Pandidurai B and Malin Bruntha P",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "335"
+  },
+  {
+    "id": "5211fd8c-1ee2-4cbe-b3cc-0edd5e4380a2",
+    "event_id": "bf685047-f603-40b4-9ee7-c1845158432b",
+    "title": "Coverage Optimization in Wireless Sensor Networks using Q-Learning-Driven Multi-Strategic Differential Evolution Algorithm",
+    "authors": "Deepak Sahu, Shubham Gupta, Balkrishna Dwivedi , Vinay Kumar and Kuldeep Gautam",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2359"
+  },
+  {
+    "id": "6d11f078-e179-4268-ad1c-b50bb0e3fe24",
+    "event_id": "3c32a589-23f5-4c3c-8a60-133d66c50f88",
+    "title": "Priority-Aware Resource Scheduling and Adaptive Data Routing in Fog-Cloud Smart Agriculture Networks",
+    "authors": "Sneha, Prabh Deep Singh, Vikas Tripathi and G.L. Saini",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3238"
+  },
+  {
+    "id": "71455b4b-5771-4db0-82aa-2eec620adcd7",
+    "event_id": "9f66ecdd-45c9-4ff2-a79b-a99d96bedb60",
+    "title": "GAN-based Adversarial Attacks on SLM- based Agentic Intrusion Detection Systems",
+    "authors": "Rakshitha and Sannidhan M S",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2937"
+  },
+  {
+    "id": "778297c8-4409-43ed-a873-4331ac8a20b3",
+    "event_id": "3ee77c77-0356-49dd-b394-56e2c1c335fa",
+    "title": "Leakage-Aware CMOS Oscillator for IoT and Portable Applications",
+    "authors": "Sheetal Belaldavar, T S Sai Likhith, Preethi M D and Sakshi N Patted",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3168"
+  },
+  {
+    "id": "88b30b60-f3ec-483e-9c39-4d828e226ddd",
+    "event_id": "a55b8ddb-2f44-41f0-9bec-9ada0b6b51ad",
+    "title": "Application of Adaptive Neural Networks for Rapid Variation of the PV Irradiation Conditions",
+    "authors": "Rayini Nagarani, CH Hussaian Basha and Md Mujahid Irfan",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3251"
+  },
+  {
+    "id": "8e6f0364-c8c0-4691-af1d-dccdc5610903",
+    "event_id": "ab88d20b-7805-4bde-948a-04c81585424b",
+    "title": "HTA-Net: A Hybrid Transformer-Attention Network for Robust Multi-Modal Brain Tumor Segmentation",
+    "authors": "Neha Verma, Vijay Kumar Bohat",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3047"
+  },
+  {
+    "id": "a91f5fed-22a6-46ae-b64d-a5874b268293",
+    "event_id": "d5a2e805-ea7b-4b62-af2b-2db9fcb12acf",
+    "title": "Intervexa: A Context-Aware Multimodal AI Platform for Fair and Scalable Automated Candidate Assessment",
+    "authors": "Aswin Asokan, Abin A C, Albin Binu Sebastian, Aaron Stephen Cherian and Jisha G",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "863"
+  },
+  {
+    "id": "acce3d0a-13fc-46f5-b42e-31602ed618d2",
+    "event_id": "667b01d1-f25f-40f6-b7cb-5cdb6dc51cd2",
+    "title": "A Hybrid Approach for Brain Tumor Detection Using VGG19 and ResNet50 with Feature Fusion and Imbalance Correction",
+    "authors": "K VARUN KUMAR REDDY and B ESWARA REDDY",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2699"
+  },
+  {
+    "id": "b7e151eb-2bef-4d28-9f9c-292cbb510d34",
+    "event_id": "7160181f-b597-4912-a202-fadd5a9ad991",
+    "title": "A Novel Automatic Grading and Feedback System for Assignments using NLP",
+    "authors": "Marie Kesy Alizé Moutou, Roopesh Kevin Sungkur and Loovesh Sharma Ramwodin",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3241"
+  },
+  {
+    "id": "c2e7b128-2d1e-4651-83ea-e3aec033bcd4",
+    "event_id": "85a26694-0fa8-4f3e-889f-561a7b918fe2",
+    "title": "ResidualBoost: Explainable Cardiovascular Risk Quantification Using a Dual-Stage Ensemble Regression Pipeline",
+    "authors": "Dipesh Kumar M, Saravanan Parthasarathy and Vaishnavi Jayaraman",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2568"
+  },
+  {
+    "id": "c62c09ff-5dd0-46ba-9d26-9f61f1425816",
+    "event_id": "23273543-4408-4870-82c2-871b6f1c1ece",
+    "title": "Detecting and Analyzing Social Media Bias using TF-IDF Features",
+    "authors": "Prasanth Rao, Harsha Chigurupathi, Krish Hashia, Thriveni J, Deepa Shenoy and Venugopal K R",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2554"
+  },
+  {
+    "id": "e4099084-32e0-4bb2-aeba-991134826651",
+    "event_id": "32356ba8-ac61-4134-975e-2029d90a92b0",
+    "title": "AI-Based Multimodal Stress Detection System Using Speech and Text Data",
+    "authors": "P SREE LAKSHMI, C Aparna, M L Nagaraju",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "1043"
+  },
+  {
+    "id": "e8e86659-6f19-4d19-8533-c9c6f69c72b3",
+    "event_id": "897e00a6-7366-49ad-b2f5-40c2a7e65260",
+    "title": "ESP32 based Remote Controlled Robotic Rover for Hazardous Environment Monitoring and Sample Collection",
+    "authors": "Martin Babu T R, Vijayalakshmi C, Awasth A B and Harisepranesh S",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2373"
+  },
+  {
+    "id": "edf04d13-4c30-416d-baf6-2ae799e234ce",
+    "event_id": "5f47efa5-aaad-4210-8495-7205ec9a4432",
+    "title": "Heartbeat Sound Classification Using CNN with MFCC Features and Grad-CAM Interpretability",
+    "authors": "Yash Inani, Aditya Tulsyan, Shaleen Bhatnagar and Shilpa Ankalaki",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3213"
+  },
+  {
+    "id": "f6c9f4ec-c9d8-4a5b-987c-59c995f6af61",
+    "event_id": "f3a56979-b8b3-43b1-8d64-263b711b12ad",
+    "title": "Sparse Channel Estimation using Alternating Minimization in Fluid Antenna System",
+    "authors": "Angana Malik, Dr. Aurpan Majumder, Dr. Anirban Bose and Dr. Subhankar Chatterjee",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3161"
+  },
+  {
+    "id": "feee421a-243a-4009-81b2-5487d51c8904",
+    "event_id": "d3bb5bc8-bfc2-483a-9b09-4b2d034800e3",
+    "title": "Symplectic Shadow Forensics Network: Deepfake Detection via Shadow-Consistent Hamiltonian Dynamics",
+    "authors": "Pawan Kumar, Tanupriya Choudhury, Gagan Deep Singh and Minakshi.",
+    "sort_order": 2,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3236"
+  },
+  {
+    "id": "0e721059-8e52-4dc2-b79c-e94d6ece02d9",
+    "event_id": "cefa601b-dc29-472a-8c07-d0a17202b738",
+    "title": "Multi-Objective Prompt Optimization of Small Language Models via DSPy-GEPA for Domain-Specific RAG",
+    "authors": "Taha Elsayed, Mohamed Mostafa and Mohammed Asaad",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3245"
+  },
+  {
+    "id": "15cf75d1-f13c-4345-8df4-874e249964c4",
+    "event_id": "9f66ecdd-45c9-4ff2-a79b-a99d96bedb60",
+    "title": "A Robust Deep Learning Framework for On-Tree Coffee Maturity Detection under Illumination and Occlusion Variability",
+    "authors": "Lavanya Achhanala, Megha Arakeri and Ambika B J",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3046"
+  },
+  {
+    "id": "165523e2-66f3-4302-aeeb-81047f768247",
+    "event_id": "32356ba8-ac61-4134-975e-2029d90a92b0",
+    "title": "Tap2Speak: A Tap-Based Assistive Communication and Environmental Awareness System for Visually and Speech-Impaired Users",
+    "authors": "Sahanaa V, Banupriya V, Maithili R G, Priyadharshini S and Subhiksha S",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2127"
+  },
+  {
+    "id": "2e89af33-801b-4321-b011-6dbb49c06e5b",
+    "event_id": "7160181f-b597-4912-a202-fadd5a9ad991",
+    "title": "Edge-Optimized Multilingual Audio Deepfake Detection and Robustness Under Cross-Platform Compression",
+    "authors": "Madhumitha Kodeboina, Mantradi Sameeksha Rao, Pravallika Kodeboina, Sneha V and Jyoti Shetty",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3254"
+  },
+  {
+    "id": "303a2ad9-4333-424d-8f4b-0506b13b63ee",
+    "event_id": "b13b9c42-4f3a-4844-8e06-402ef8729341",
+    "title": "An n8n-Orchestrated Agentic LLM Framework for Smart Agricultural Finance for Indian Smallholder Farmers",
+    "authors": "Sailaja Thota, Deekshitha Prabhakar, Vinay Sai S, Bharathan M, GJ Gautham and Pranav Kandukuru",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2312"
+  },
+  {
+    "id": "30d2e5ae-1578-43f0-a99b-c577f70f80ec",
+    "event_id": "f03815f4-0111-47c9-9da2-1a186889f365",
+    "title": "REACT: Region-Conditioned Adaptive Cascade with Uncertainty-AwareGating for Contextual Reasoning in E-Commerce Video Analytics",
+    "authors": "Gaurang Munje, Nishank Soni and Neelakshi Soni",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "336"
+  },
+  {
+    "id": "34e74fd8-526f-4d1f-9c4e-eeb5cdd19d53",
+    "event_id": "d5a2e805-ea7b-4b62-af2b-2db9fcb12acf",
+    "title": "Evaluating C-Flat++ as a Plug-in Optimizer for Elastic Weight Consolidation on Split-CIFAR-100",
+    "authors": "Devang Choudhari, Shilpa Ankalaki and Shaleen Bhatnagar",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3220"
+  },
+  {
+    "id": "5022e158-34bf-412b-99b3-1ba4e5c4ae04",
+    "event_id": "85a26694-0fa8-4f3e-889f-561a7b918fe2",
+    "title": "Automated Badminton Match Analysis via Unified Detection, Tracking, and Event Understanding",
+    "authors": "Varagani Pavan Krishna , Dr. K. Gunasekaran, Thanniru Sudarshan and Rajulapati Dhanush",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2569"
+  },
+  {
+    "id": "507986cb-baa8-4b3f-a48f-8984a18f9297",
+    "event_id": "5f47efa5-aaad-4210-8495-7205ec9a4432",
+    "title": "NoiseFormer - Noise Diffused Symmetric Attention Transformer",
+    "authors": "Phani Kumar Nyshadham and Jyothendra Varma Polisetty",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2960"
+  },
+  {
+    "id": "54e0ee91-103f-40bf-b5bd-a7db213902bf",
+    "event_id": "a55b8ddb-2f44-41f0-9bec-9ada0b6b51ad",
+    "title": "Power Efficient 6T SRAM for Wearable Devices Using NMOS Footer Technique",
+    "authors": "Sheetal Belaldavar, Sangamesh S N, Suhas G, Yashwanth H S and Shridhar S K",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3075"
+  },
+  {
+    "id": "61f55c07-ad06-4a39-9d2b-aa00290f31b0",
+    "event_id": "bf685047-f603-40b4-9ee7-c1845158432b",
+    "title": "Privacy-Preserving Machine Learning in Smart Transportation Systems",
+    "authors": "Rachel George and Dr. Umadevi Ramamoorthy",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2966"
+  },
+  {
+    "id": "668382ae-3694-4ea3-bbb7-b266f78f2d1f",
+    "event_id": "ab96b6f6-aa0a-42dc-b801-5f3a72139f71",
+    "title": "Design and Implementation of a Secure, Scalable Smart Campus Network Using VLANs, OSPF, and Dual-Layered Security",
+    "authors": "Thanmai, Sambit Manna, Namrata Chacko and Sahana Roshan",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3109"
+  },
+  {
+    "id": "7b6c8b64-4986-48c1-8d91-9ae9957b69b3",
+    "event_id": "f3a56979-b8b3-43b1-8d64-263b711b12ad",
+    "title": "A Comprehensive Analysis of Attacks on Elliptic Curve Digital Signature Algorithm and their Countermeasures",
+    "authors": "K Marina Singha and Chukhu Chunka",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3162"
+  },
+  {
+    "id": "7f4b9a51-cb07-41a1-925b-bbc84b853445",
+    "event_id": "ab88d20b-7805-4bde-948a-04c81585424b",
+    "title": "Evaluating Compiler Optimisation and Timing Behaviour of Lightweight Cryptography on RV32IMC IoT Platforms",
+    "authors": "Mohana Sundari L, Akshara Siddharthan and Rogith R Johan",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3195"
+  },
+  {
+    "id": "840b0866-d043-4f5f-aab6-dca5ebff9790",
+    "event_id": "897e00a6-7366-49ad-b2f5-40c2a7e65260",
+    "title": "Design and Implementation of a Multi-Layer Biometric Access Control System with Integrated Intrusion Detection and Tamper-Aware Security for Real-World Critical Applications",
+    "authors": "Anuchinmayee C, Priyadarshini K Desai and K J Shreesha",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2452"
+  },
+  {
+    "id": "911b7cdb-0c24-493c-81ea-a17b83ce24e7",
+    "event_id": "23273543-4408-4870-82c2-871b6f1c1ece",
+    "title": "A Unified Evaluation Framework for Multi-Agent and Interconnected AI Systems",
+    "authors": "Sanchi Shukla and Sumit Goswami",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3074"
+  },
+  {
+    "id": "941ef5c9-9fed-4664-bf22-004062638c85",
+    "event_id": "0136b85f-670a-43a3-9f13-8d5160b108bb",
+    "title": "Deep Learning-Based Multi-Crop Disease Detection Using MobileNetV2",
+    "authors": "Darshan M, Shruti Jalapur and Ganesh Kumar",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "256"
+  },
+  {
+    "id": "9743d206-6a9e-4a23-925a-cadbabd23427",
+    "event_id": "903c7837-a266-4f0e-b90a-a75fdfa2c9fc",
+    "title": "Design and Simulation of a Dipole Antenna for FM Band Communication Using MATLAB",
+    "authors": "R S Hoysala, Sarvagya Mrinal, D H Punith Kumar",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "382"
+  },
+  {
+    "id": "977f841a-9d35-4c68-a632-b9bda0c73891",
+    "event_id": "1207639a-b839-41aa-b31d-7a3b74060749",
+    "title": "Design and analysis robust authentication frameworks for DICOM medical images",
+    "authors": "Anisha sheikh and Amit Kumar Dewangan",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "1170"
+  },
+  {
+    "id": "98a7aad7-4d5c-4ec2-ad0c-b60ae3e7ae47",
+    "event_id": "3ee77c77-0356-49dd-b394-56e2c1c335fa",
+    "title": "A Secure and Intelligent Feature-as-a-Service (FaaS) Framework for Cost and Latency Optimization in Cloud Computing",
+    "authors": "Maheshwari Dasar, Nandika S S, Supreeth S, Chetana R Jakate, Prakash G L and Veerasagar S S",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3219"
+  },
+  {
+    "id": "9e805efe-d543-4b23-afc6-42e43a336733",
+    "event_id": "26748d99-905b-401a-8a48-121c9809d4be",
+    "title": "An Assistive Multimodal System for Real-Time Food Freshness and Expiry Date Detection for Visually Impaired Users Using YOLOv8 and OCR",
+    "authors": "Ajith K V, Fakruddin, Kavitha N",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "1728"
+  },
+  {
+    "id": "a4b22871-149f-48fc-9bf9-9c0e5ddd6f0b",
+    "event_id": "0f4c9a15-3e5c-4100-9e7f-469f8ab363f4",
+    "title": "Lightweight Deep Learning-Based Intrusion Detection for CAN-Enabled Secure V2X Communication",
+    "authors": "Harsh Kumar, Nishant Sharma, P K Gupta and Sudhanshu Saurabh",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3064"
+  },
+  {
+    "id": "ae617567-c3be-4b2e-9461-658f1790b305",
+    "event_id": "98eedd95-95b5-4077-8015-69fb099bae0a",
+    "title": "Comprehensive Brain CT Analysis System: Automated Detection and Classification of Intracranial Hemorrhages with Integrated Clinical Risk Assessment",
+    "authors": "Aruna K S and Dr. Shamshekhar S Patil",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3199"
+  },
+  {
+    "id": "bb705698-d861-42f7-bef1-02e5abb27d1d",
+    "event_id": "a01d60cc-7d6a-44a5-b4ad-dd7df791b683",
+    "title": "IoT based low-cost smart energy meter for domestic consumption monitoring and forecasting using Deep Learning in Smart-grid Cyber Physical System",
+    "authors": "Ayaskanta Mishra and Sruti Suvadarsini Singh",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3133"
+  },
+  {
+    "id": "d2dbddfc-286c-486a-89f1-635eab093fe2",
+    "event_id": "667b01d1-f25f-40f6-b7cb-5cdb6dc51cd2",
+    "title": "STREAM-BSG: A Streaming Graph Architecture for Real-Time Fraud Detection in B2B Payment Networks",
+    "authors": "Abhishek Sharma",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3092"
+  },
+  {
+    "id": "d86f426b-53a5-4779-9e2e-dce9a465000a",
+    "event_id": "3c32a589-23f5-4c3c-8a60-133d66c50f88",
+    "title": "Distinguishing Human from Automated Agents Using Account Behavior and Interaction Features",
+    "authors": "Spandan Brahmbhatt",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3259"
+  },
+  {
+    "id": "e163654b-1914-4817-9f49-b32fda3f8f67",
+    "event_id": "d3bb5bc8-bfc2-483a-9b09-4b2d034800e3",
+    "title": "Art Museum Feedback Sentiment Analysis: A Self-Trained Word2Vec, LightGBM and Chaotic Genetic Variable Neighbourhood Search Approach",
+    "authors": "Samson O. Offorjindu, Miodrag Zivkovic, Marina Milovanovic, Milos Antonijevic, Komplen Lalovic, Srdjan Milic, Valentine Thomas, Marko Vukicevic and Nebojsa Bacanin",
+    "sort_order": 3,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3252"
+  },
+  {
+    "id": "0c31ad1f-3a4e-4eb6-b7ba-5d4755744e6f",
+    "event_id": "3c32a589-23f5-4c3c-8a60-133d66c50f88",
+    "title": "A Unified PI–VSM Control Approach for Stable Operation of Hybrid Microgrids Under Severe Transients",
+    "authors": "Shafna Meethale Purayil, Abdul Haleem M I, Nirmal Mukundan C M, Baburaj P and Jerin James",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2178"
+  },
+  {
+    "id": "0df83373-dbd2-4c37-8426-8b83d35f64ef",
+    "event_id": "0f4c9a15-3e5c-4100-9e7f-469f8ab363f4",
+    "title": "REANet: Retinex-Guided U-Net with Efficient Attention for Low-Light Image and Video Enhancement",
+    "authors": "Samriddhi Kathayat, Aditya Bora, Sneha Tanwar, Syed Nisar Hussain Bukhari, Suresh Raikwar and Prashant Singh Rana",
+    "sort_order": 4,
+    "created_at": "2026-08-12T03:24:06.56217+00:00",
+    "paper_id": "3265"
+  },
+  {
+    "id": "12ab9def-0651-4df6-9770-08bda91ac8cd",
+    "event_id": "ab96b6f6-aa0a-42dc-b801-5f3a72139f71",
+    "title": "Secure Crypto-Ransomware Detection and Data Protection Using Logarithmic Differential Convolutional Neural Networks and Paillier Cryptosystem",
+    "authors": "Sree Pranathi Pallela, Chandrakanth Reddy Borra, Chaitanya Devella and Somnath Banerjee",
+    "sort_order": 4,
+    "created_at": "2026-08-12T03:24:05.776269+00:00",
+    "paper_id": "3261"
+  },
+  {
+    "id": "16f27cfd-a3df-44b2-a396-0343b6149b81",
+    "event_id": "5f47efa5-aaad-4210-8495-7205ec9a4432",
+    "title": "Python Code Snippet Generation from Natural Language Description using LSTM Model with Attention Mechanism",
+    "authors": "Moble Jacob and Philip Samuel",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2487"
+  },
+  {
+    "id": "19f77add-4a87-4bc9-b71e-717a9674f122",
+    "event_id": "32356ba8-ac61-4134-975e-2029d90a92b0",
+    "title": "Digital Dravyaguna: A Graph-Based Framework for Ayurvedic Herb Synergy Prediction",
+    "authors": "Abhishek V Jadav, Abhishek Kashyap J and M R Anjan",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2258"
+  },
+  {
+    "id": "1b817f0b-f3ae-4e45-aa8b-42efe542e2e1",
+    "event_id": "85a26694-0fa8-4f3e-889f-561a7b918fe2",
+    "title": "Real-Time Fall and Fatigue Detection System for Elderly People",
+    "authors": "Misba Touheed and Santosh Katti",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2605"
+  },
+  {
+    "id": "1befd0fc-8d98-4edf-94d5-57c3a22ba7d9",
+    "event_id": "26748d99-905b-401a-8a48-121c9809d4be",
+    "title": "A Hybrid AI-Driven Multi-Agent Framework for Proactive Cyber Defense",
+    "authors": "SREE LAKSHMI P, Alsaa Fatima, Hemagirish S G",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "1781"
+  },
+  {
+    "id": "25651c5c-604c-4f76-8315-955fd2d6b802",
+    "event_id": "3ee77c77-0356-49dd-b394-56e2c1c335fa",
+    "title": "A Gradient Ascent framework for Real-Time RIS phase Optimization for Mobile NOMA systems",
+    "authors": "Sagnik Saha, Agnisom Mahanty, Baskar P, Abhijit Bhowmick, Yogesh Kumar Choukiker and Sudhanshu Arya",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "667"
+  },
+  {
+    "id": "2e31b82d-14bd-42af-a51b-3d402723aedb",
+    "event_id": "903c7837-a266-4f0e-b90a-a75fdfa2c9fc",
+    "title": "Benchmarking Time-Series Clustering Algorithms Under Different Data Preprocessing Strategies",
+    "authors": "Anuska ., Sneha Tanwar, Samruddhi Maheshkumar Kolekar, Vivek Sangwan and Prashant Singh Rana",
+    "sort_order": 4,
+    "created_at": "2026-08-12T03:24:06.347743+00:00",
+    "paper_id": "3264"
+  },
+  {
+    "id": "3a5337e9-9c0c-4da9-9f18-4fa2dd88b3fd",
+    "event_id": "cefa601b-dc29-472a-8c07-d0a17202b738",
+    "title": "GPU-Enabled Function-as-a-Service for Scalable Inference Using Optimized Efficient Predefined-Time Adaptive Neural Network",
+    "authors": "Karthik Juluri, Pranayachandanreddy Gottimukkala and Chetali Pushkarna",
+    "sort_order": 4,
+    "created_at": "2026-08-12T03:24:06.993222+00:00",
+    "paper_id": "3272"
+  },
+  {
+    "id": "3cbeff7a-a860-475c-9ed0-220077b22276",
+    "event_id": "0136b85f-670a-43a3-9f13-8d5160b108bb",
+    "title": "Evaluating Deep Sequential Approaches for Real-Time Air Quality Monitoring",
+    "authors": "Kapil Ratan, Akshata Gadagin",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "1457"
+  },
+  {
+    "id": "5440f61d-f162-48f7-bf3f-b411d3e1cbf0",
+    "event_id": "b13b9c42-4f3a-4844-8e06-402ef8729341",
+    "title": "Two-Stage Deep Learning Framework for Improved License Plate Detection via Bounding Box Refinement",
+    "authors": "Mrinalini Tapadia, Jossy George, Nimitha John and Mrinalini Tapadia",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3256"
+  },
+  {
+    "id": "5a685a61-3bdf-412b-87e0-3da3f693ea73",
+    "event_id": "897e00a6-7366-49ad-b2f5-40c2a7e65260",
+    "title": "Deep Joint Source-Channel Coding for Robust Image Transmission Over Multipath OFDM Channels",
+    "authors": "BHINIT ROUT and M Monica Subashini",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2670"
+  },
+  {
+    "id": "6892c832-0934-4308-9354-c0f80ce1f7b1",
+    "event_id": "bf685047-f603-40b4-9ee7-c1845158432b",
+    "title": "MedTruthGuard: Clinically Governed Medical Hallucination Detection along with Human-in-the-Loop Framework",
+    "authors": "Ankita Kundgir and Vaishali Kolhe",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3212"
+  },
+  {
+    "id": "78e02242-8052-4739-b3f5-dc84597c385d",
+    "event_id": "23273543-4408-4870-82c2-871b6f1c1ece",
+    "title": "Generative AI in learning and educational settings - Multimodal Learning Experiences",
+    "authors": "Peshal Singh Unmole, Roopesh Kevin Sungkur and Jorge Marx Gómez",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3240"
+  },
+  {
+    "id": "7f77c85d-e778-48f2-a2b3-141b3b457ebc",
+    "event_id": "667b01d1-f25f-40f6-b7cb-5cdb6dc51cd2",
+    "title": "Design, Development and Field Validation of a Portable AI-Integrated On-Board Diagnostic Device for Transmission Health Monitoring of Legacy Armoured Fighting Vehicles",
+    "authors": "Rohit Gupta, Devender Kumar, Prashant Singh Rana",
+    "sort_order": 4,
+    "created_at": "2026-08-12T03:24:06.883383+00:00",
+    "paper_id": "3270"
+  },
+  {
+    "id": "816e9cc1-9004-4283-9fad-a7a34a9bff3b",
+    "event_id": "7160181f-b597-4912-a202-fadd5a9ad991",
+    "title": "TRUE VISION : An Intelligent Computer Vision Framework for Trustworthy Utility Readings",
+    "authors": "Prabhpreet Singh, Gurshaan Bajwa, Ashpreet Singh, Harsaihaj Singh, Prashant Singh Rana",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3271"
+  },
+  {
+    "id": "8e4db156-353d-42a1-a375-241dd1b2ce22",
+    "event_id": "d5a2e805-ea7b-4b62-af2b-2db9fcb12acf",
+    "title": "On Reconstruction Behaviour Under Heterogeneous Corruption Distributions in Remote Sensing Imagery",
+    "authors": "Prabhjot Kaur, Aditya Bhateja and Bhumika Vij",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2539"
+  },
+  {
+    "id": "90254f1c-3cf7-4464-b6c0-64d1e20b24cb",
+    "event_id": "9f66ecdd-45c9-4ff2-a79b-a99d96bedb60",
+    "title": "Design and Implementation of Serverless Architectures for Modern Cloud Systems",
+    "authors": "Srilekha Janagam, Vijay Dachepally, Padma Rama Divya Achanta and Dona Mukherjee",
+    "sort_order": 4,
+    "created_at": "2026-08-11T18:46:25.65126+00:00",
+    "paper_id": "3263"
+  },
+  {
+    "id": "97544282-815f-4b84-a8cd-8c347c620390",
+    "event_id": "1207639a-b839-41aa-b31d-7a3b74060749",
+    "title": "BillBuster: An AI-Powered Multi-Agent Framework for Intelligent Electricity Consumption Analysis Using LangGraph and RAG",
+    "authors": "M. Anuradha, Hrushi kesava reddy Pothireddy, Nithin Gajula, Upendar Para, Srinivas Lingampelli and Narendra Vardhan Vadnala",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2396"
+  },
+  {
+    "id": "a8f6362f-a4d2-45fa-9475-e94e77b9ea39",
+    "event_id": "f03815f4-0111-47c9-9da2-1a186889f365",
+    "title": "Security-Aware Collaborative Edge Caching for IoT Networks Using Multi-Agent RL",
+    "authors": "Abdul Tawab Akrami, Girija Attigeri and Manjula C Belavagi",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2782"
+  },
+  {
+    "id": "c6813aee-72ca-4adb-88e3-ee8753af106c",
+    "event_id": "a55b8ddb-2f44-41f0-9bec-9ada0b6b51ad",
+    "title": "Power-Efficient CMOS Schmitt Trigger Design with Power Gating for Biomedical Signal Processing",
+    "authors": "Sheetal Belaldavar, Shahid M D, Nithin Kumar K S, Shreyas V and Rajath S G",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3080"
+  },
+  {
+    "id": "d6ecd5a8-8d04-44f4-bc94-358afa695902",
+    "event_id": "f3a56979-b8b3-43b1-8d64-263b711b12ad",
+    "title": "ATSF: Adaptive Temporal-Structural Fusion for Demand Forecasting",
+    "authors": "S.Sandeep Kumar, Sree Shiva R, Viraj Vishwas Nandalikar and Dr. Leelambika K.V",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "1543"
+  },
+  {
+    "id": "d91a9854-00d3-4439-9f36-b5212691b245",
+    "event_id": "ab88d20b-7805-4bde-948a-04c81585424b",
+    "title": "Smart IoT based Indoor Air Quality Monitoring and Prediction in Multiple Indoor Environments",
+    "authors": "Sivasankari. S . and Arun C. A",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "3266"
+  },
+  {
+    "id": "df5f698a-bf54-41dc-bb30-d72c47d9c2ee",
+    "event_id": "98eedd95-95b5-4077-8015-69fb099bae0a",
+    "title": "A Hybrid AI Framework for Real-Time Intrusion Detection in Web Applications Using Deep Learning, Explainable AI, and Blockchain Audit Logging",
+    "authors": "Avinash Kachchawa, Yogesh Joshi and SHILPA SHARMA",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "1204"
+  },
+  {
+    "id": "e9153007-ff93-4b97-b48b-2e31f6cb6c59",
+    "event_id": "d3bb5bc8-bfc2-483a-9b09-4b2d034800e3",
+    "title": "Terminal Sliding Mode Control for Trajectory Tracking of Nonlinear Systems: Application to an Unmanned Surface Vehicle with Input Constraints",
+    "authors": "Madhumita Pal, Sanjoy Mondal, Amal Barman, Debabrata Bhattacharya, Nirban Kumar Saha and Santosh Sonar",
+    "sort_order": 4,
+    "created_at": "2026-08-04T14:00:04.220541+00:00",
+    "paper_id": "2486"
+  },
+  {
+    "id": "fc201f51-c269-43a1-8f6a-c677becfafc3",
+    "event_id": "a01d60cc-7d6a-44a5-b4ad-dd7df791b683",
+    "title": "Next-Generation Serverless Engineering for Intelligent and Sustainable Cloud Computing",
+    "authors": "Sai Vamsi Chennupati, Sravan Chittimalla, Sai Charan Chittimalla, Venkata Narendra Kode and Sanatya Singh",
+    "sort_order": 4,
+    "created_at": "2026-08-11T18:44:56.241175+00:00",
+    "paper_id": "3262"
+  },
+  {
+    "id": "fdd2899f-a1a3-4bf4-b20a-fac51b456301",
+    "event_id": "903c7837-a266-4f0e-b90a-a75fdfa2c9fc",
+    "title": "Interpretable Generalized Additive Neural Networks for Software Security Analysis and Automated Malware Detection",
+    "authors": "Pranayachandanreddy Gottimukkala, Karthik Juluri and Chetali Pushkarna",
+    "sort_order": 5,
+    "created_at": "2026-08-12T03:27:46.223989+00:00",
+    "paper_id": "3273"
+  }
+]

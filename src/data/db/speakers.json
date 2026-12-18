@@ -1,0 +1,272 @@
+[
+  {
+    "id": "919194cb-0bc5-4153-9910-53bfd1656e8f",
+    "name": "Dr G K Patra",
+    "role": "Director",
+    "affiliation": "CSIR Lab, Bangalore",
+    "topic": null,
+    "linkedin": "https://www.linkedin.com/in/gkpatra/",
+    "photo_url": "/images/speakers/gk patra.jpg",
+    "order_index": 1
+  },
+  {
+    "id": "69b98542-7463-4da0-a0cd-03b611644880",
+    "name": "KiranKumar Doreswamy",
+    "role": "Vice President and Center Head",
+    "affiliation": "UST Bengaluru",
+    "topic": null,
+    "linkedin": "https://www.linkedin.com/in/kirankumar-doreswamy-a4b18368/",
+    "photo_url": "/images/speakers/kiran kumar.jpg",
+    "order_index": 2
+  },
+  {
+    "id": "e26e4bf9-2b9d-4ae7-aa3f-2a285407179b",
+    "name": "Pratibha Moogi",
+    "role": "Senior Manager and STSM ",
+    "affiliation": "IBM",
+    "topic": "",
+    "linkedin": "https://www.linkedin.com/in/pratibha-m-714a24248/",
+    "photo_url": "/images/speakers/pratibha-moogi.jpg",
+    "order_index": 3
+  },
+  {
+    "id": "e7cef81f-569b-40a3-a2f4-5a4997a117bb",
+    "name": "Dr. Euijoon Ahn",
+    "role": "Professor",
+    "affiliation": "James Cook University, Australia",
+    "topic": null,
+    "linkedin": "https://www.linkedin.com/in/euijoon-ahn-0819102b/",
+    "photo_url": "/images/speakers/euijoon_ahn.jpg",
+    "order_index": 4
+  },
+  {
+    "id": "87959b67-63cd-4887-8bde-34d3bd3cdda9",
+    "name": "Dr. Jay Bagga",
+    "role": "Professor",
+    "affiliation": "Ball State University, Muncie, Indiana, USA",
+    "topic": "Beyond Open Problems: AI, Hypothesis Generation, and the Future of Research",
+    "linkedin": "https://www.linkedin.com/in/jaybagga/",
+    "photo_url": "/images/speakers/jay_bagga.jpg",
+    "order_index": 5
+  },
+  {
+    "id": "0dc9ac39-ed71-43ea-aad4-511bdd17aed4",
+    "name": "Dr. Adithya Kulkarni",
+    "role": "Professor",
+    "affiliation": "Ball State University, Muncie, Indiana, USA",
+    "topic": "Beyond Open Problems: AI, Hypothesis Generation, and the Future of Research",
+    "linkedin": "https://www.linkedin.com/in/adithya-kulkarni-581943a0",
+    "photo_url": "/images/speakers/adithya_kulkarni.jpg",
+    "order_index": 6
+  },
+  {
+    "id": "bb222488-ec53-4e51-9952-979db6ea2804",
+    "name": "Mtro. Sabel Alejandro Barrón García",
+    "role": "Director of the Applied Engineering Department",
+    "affiliation": "UAG Campus Tabasco, Mexico",
+    "topic": "Computer Vision Algorithms Applied to the Detection of Pests and Diseases in Plants: From Traditional Image Processing to Deep Learning Architectures",
+    "linkedin": "https://www.linkedin.com/in/sabel-alejandro-barr%C3%B3n-garc%C3%ADa-a06664245/",
+    "photo_url": "/images/speakers/sabel_barron.jpg",
+    "order_index": 7
+  },
+  {
+    "id": "d1690090-3e91-4793-9338-a4e4a9c472a8",
+    "name": "Prof. Manuel Balderas Victoria",
+    "role": "Associate Professor",
+    "affiliation": "UAG Campus Tabasco, Mexico",
+    "topic": "Augmented Reality (AR) in Education and Industrial Training: Challenges and Best Practices",
+    "linkedin": "",
+    "photo_url": "/images/speakers/prof-manuel-balderas-victoria.jpg",
+    "order_index": 8
+  },
+  {
+    "id": "738e7055-0286-4e1c-910a-16978cd33de3",
+    "name": "Mtro. Manuel Enrique García Hernández",
+    "role": "Lecturer",
+    "affiliation": "UAG Campus Tabasco, Mexico",
+    "topic": "Optimization of Recycled Aluminum Alloys Modified with Zinc and Copper Using Design of Experiments (DoE) for High-Performance Mechanical Applications",
+    "linkedin": "",
+    "photo_url": "/images/speakers/mtro-manuel-enrique-garcia-hernandez.jpg",
+    "order_index": 9
+  },
+  {
+    "id": "6cf97e4f-001f-4dc7-979f-a35b0038ab4c",
+    "name": "Mtro. Sebastian Ledesma Alvarez",
+    "role": "Director of Engineering Programs",
+    "affiliation": "UAG Campus Tabasco, Mexico",
+    "topic": "Integrating Artificial Intelligence in Industrial Engineering: Transforming Operational Data into Decision-Support Systems for Process Improvement",
+    "linkedin": null,
+    "photo_url": null,
+    "order_index": 10
+  },
+  {
+    "id": "868e0519-65db-458a-9563-1745f3483b8b",
+    "name": "Mtro. José Guadalupe Santiago Ovando",
+    "role": "Associate Professor",
+    "affiliation": "UAG Campus Tabasco, Mexico",
+    "topic": "Mechatronic Design and Autonomous Navigation Challenges for Spraying Robots in Irregular Tropical Terrains",
+    "linkedin": "https://www.linkedin.com/in/jos%C3%A9-guadalupe-santiago-ovando-7ba96524a/",
+    "photo_url": "/images/speakers/jose_santiago.jpg",
+    "order_index": 11
+  },
+  {
+    "id": "53ee1c56-772c-40bd-9399-2b5f2c42cbba",
+    "name": "Mtro. Richard Pérez Izquierdo",
+    "role": "Lecturer",
+    "affiliation": "UAG Campus Tabasco, Mexico",
+    "topic": "Determinants of Hand Prosthesis Abandonment: A Systematic Integrative Review",
+    "linkedin": "https://www.linkedin.com/in/richardperezizquierdo/",
+    "photo_url": "/images/speakers/richard_perez.jpg",
+    "order_index": 12
+  },
+  {
+    "id": "eb37154b-616c-47da-b476-534cd2372456",
+    "name": "Pragathi Prabhu",
+    "role": "Strategic Account Executive",
+    "affiliation": "Salesforce",
+    "topic": "",
+    "linkedin": "https://www.linkedin.com/in/pragathi-prabhu/",
+    "photo_url": "/images/speakers/pragathi-prabhu.jpg",
+    "order_index": 13
+  },
+  {
+    "id": "a201e0f2-6048-44e5-a78c-2b1c2f91b3f9",
+    "name": "Aneri Shah",
+    "role": "",
+    "affiliation": "",
+    "topic": "Automated Ad Creative Enrichment at Production Scale",
+    "linkedin": null,
+    "photo_url": "/images/speakers/Aneri Shah.jpeg",
+    "order_index": 14
+  },
+  {
+    "id": "a8492a9d-e0f7-4799-8277-c38e0e5b94b3",
+    "name": "Ranjith Singhu Ganapathy",
+    "role": "",
+    "affiliation": "",
+    "topic": "",
+    "linkedin": null,
+    "photo_url": "/images/speakers/Ranjith Singhu Ganapathy.jpeg",
+    "order_index": 15
+  },
+  {
+    "id": "2b788f76-fc78-4093-b8d0-56711b1fbdce",
+    "name": "Rajesh Balaji",
+    "role": "",
+    "affiliation": "",
+    "topic": "Building Secure, AI-Driven Cloud-Native Enterprise Platforms: From Zero Trust to Autonomous Operations",
+    "linkedin": null,
+    "photo_url": "/images/speakers/RajeshBalaji.png",
+    "order_index": 16
+  },
+  {
+    "id": "f5f4e453-2404-4118-bbdd-6d7b375a7855",
+    "name": "Ravindra Rajasekhar Kavuru",
+    "role": "",
+    "affiliation": "",
+    "topic": "Architecting the Future Fintech: AI, Trust, and Compliance by Design",
+    "linkedin": null,
+    "photo_url": "/images/speakers/Ravindra Rajasekhar Kavuru.png",
+    "order_index": 17
+  },
+  {
+    "id": "1d36c2f9-8e9f-4039-8e8d-8862858983ba",
+    "name": "Sunil Netra",
+    "role": "Principal Developer and Director",
+    "affiliation": "FINRA",
+    "topic": "Building Secure AI Applications for Financial Services",
+    "linkedin": null,
+    "photo_url": "/images/speakers/Sunil Netra.png",
+    "order_index": 18
+  },
+  {
+    "id": "cd9084ac-a009-4cf7-a3cc-4de4fd515656",
+    "name": "Niraj Shrikhande",
+    "role": "",
+    "affiliation": "",
+    "topic": "Designing Enterprise-Scale Salesforce Architectures for Large Data Volumes",
+    "linkedin": null,
+    "photo_url": "/images/speakers/Niraj Shrikhande.jpeg",
+    "order_index": 19
+  },
+  {
+    "id": "b5767c66-dc74-4ebd-ad61-e24e004ed7a8",
+    "name": "Paras Patel",
+    "role": "",
+    "affiliation": "",
+    "topic": "AI-Native Platform Engineering: Connecting LLMs to Live Kubernetes State via MCP",
+    "linkedin": null,
+    "photo_url": "/images/speakers/Paras Patel.jpeg",
+    "order_index": 20
+  },
+  {
+    "id": "7bec13bd-da5d-4d77-bb36-38b505f2349c",
+    "name": "Spandan Brahmbhatt",
+    "role": "",
+    "affiliation": "",
+    "topic": "The Future of Scraper Protection in an AI-Agent-Driven Internet",
+    "linkedin": null,
+    "photo_url": "/images/speakers/Spandan Brahmbhatt.jpeg",
+    "order_index": 21
+  },
+  {
+    "id": "b5a9935d-c804-4a4c-9302-725e050a5abd",
+    "name": "Deep Patel",
+    "role": "",
+    "affiliation": "",
+    "topic": "Architecting Real-Time Analytics for Regulated Financial Systems at Scale",
+    "linkedin": null,
+    "photo_url": "/images/speakers/Deep Patel.jpeg",
+    "order_index": 22
+  },
+  {
+    "id": "3d15551f-7e71-4ab2-a293-487c1c7ca86c",
+    "name": "Pareshkumar Gandhi",
+    "role": "",
+    "affiliation": "",
+    "topic": "The Next Frontier of Software Quality Engineering",
+    "linkedin": null,
+    "photo_url": "/images/speakers/Pareshkumar Gandhi.jpeg",
+    "order_index": 23
+  },
+  {
+    "id": "ce50d2ca-4f88-4866-9fd7-8a2415f58853",
+    "name": "Rahul Prathikantam",
+    "role": "",
+    "affiliation": "",
+    "topic": "Architecting Enterprise Customer 360 Platforms for AI-Driven Personalization",
+    "linkedin": null,
+    "photo_url": "/images/speakers/Rahul Prathikantam.jpeg",
+    "order_index": 24
+  },
+  {
+    "id": "4c672c64-8ed5-4a88-b9e0-e732753e5336",
+    "name": "Raji Reddy",
+    "role": "",
+    "affiliation": "",
+    "topic": "Engine Maintenance enabled by predictive analytics and AI solutions",
+    "linkedin": null,
+    "photo_url": "/images/speakers/Raji Reddy.jpeg",
+    "order_index": 25
+  },
+  {
+    "id": "98ad62e7-7d94-40d6-9817-8b36aa7c2db3",
+    "name": "Sidharth Gopakumar",
+    "role": "Product Manager",
+    "affiliation": "Molecule",
+    "topic": "From Prediction to Prescription: An AI Framework for Proactive Customer Retention in Enterprise SaaS",
+    "linkedin": "",
+    "photo_url": "/images/speakers/sidharth-gopakumar.jpg",
+    "order_index": 26
+  },
+  {
+    "id": "2a2c63f8-6170-429c-8ecb-b6ce03d6e86b",
+    "name": "Gopinathan Rathinavelu",
+    "role": "Data Architect",
+    "affiliation": "Arizona, USA",
+    "topic": "AI Governance for Anti-Money Laundering at Global Scale",
+    "linkedin": "",
+    "photo_url": "/images/speakers/gopinathan-rathinavelu.jpg",
+    "order_index": 27
+  }
+]

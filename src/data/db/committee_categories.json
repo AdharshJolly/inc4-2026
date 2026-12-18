@@ -1,0 +1,74 @@
+[
+  {
+    "id": "fc8ece83-1bf1-41c6-8686-84c0abfc3631",
+    "label": "Chief Patron",
+    "order_index": 0,
+    "created_at": "2026-07-20T18:05:46.517866+00:00"
+  },
+  {
+    "id": "e5a5992d-877e-429e-9d5e-a25fa64df8d7",
+    "label": "Patrons",
+    "order_index": 1,
+    "created_at": "2026-07-20T18:05:46.517866+00:00"
+  },
+  {
+    "id": "85d5beb8-0fbe-40c3-99a9-7f17a5d00092",
+    "label": "Honorary Chairs",
+    "order_index": 2,
+    "created_at": "2026-07-20T18:05:46.517866+00:00"
+  },
+  {
+    "id": "0a16b6da-0ed3-4232-9291-56f91b118268",
+    "label": "General Chairs",
+    "order_index": 3,
+    "created_at": "2026-07-20T18:05:46.517866+00:00"
+  },
+  {
+    "id": "b3e55343-8541-4b0c-ae50-8202e3a447f9",
+    "label": "Program Chairs",
+    "order_index": 4,
+    "created_at": "2026-07-20T18:05:46.517866+00:00"
+  },
+  {
+    "id": "51b2ed23-35a0-43ca-9e79-9978c7ce64b5",
+    "label": "Organizing Chairs",
+    "order_index": 5,
+    "created_at": "2026-07-20T18:05:46.517866+00:00"
+  },
+  {
+    "id": "23fdb5a6-c1cd-4d37-af17-3a8f3d592c06",
+    "label": "Technical Program Committee",
+    "order_index": 6,
+    "created_at": "2026-07-20T18:05:46.517866+00:00"
+  },
+  {
+    "id": "91a01d63-be42-47e1-b244-5db919f1c11c",
+    "label": "Publicity Chairs",
+    "order_index": 7,
+    "created_at": "2026-07-20T18:05:46.517866+00:00"
+  },
+  {
+    "id": "5a94095d-fa61-4f09-a2bc-08795537ce5a",
+    "label": "Publication Chairs",
+    "order_index": 8,
+    "created_at": "2026-07-20T18:05:46.517866+00:00"
+  },
+  {
+    "id": "d77d3841-1ed3-4ef4-9cc8-30ae9e0dc0d6",
+    "label": "Finance Chairs",
+    "order_index": 9,
+    "created_at": "2026-07-20T18:05:46.517866+00:00"
+  },
+  {
+    "id": "11e4e570-8c98-4c84-93c3-fbc8e145077b",
+    "label": "Registration Chairs",
+    "order_index": 10,
+    "created_at": "2026-07-20T18:05:46.517866+00:00"
+  },
+  {
+    "id": "4cb82857-6740-4af3-a1d6-bca9f7959ddb",
+    "label": "Website Chairs",
+    "order_index": 11,
+    "created_at": "2026-07-20T18:05:46.517866+00:00"
+  }
+]
